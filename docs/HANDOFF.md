@@ -1,5 +1,10 @@
 # Collaboration handoff — initial import
 
+## Consolidation checkpoint (2026-12-15)
+
+Two-parent reconciliation of cluster assessment 07059f9e2c2419b022a0f002da3db0c89da22cbf and editorial evidence eee74b227feef6194209336eb5294ca83ff926da (shared ancestor e222bb8396ed1612bb472620d8f1f1ebadc9349d). All nonconflicting editorial/evidence blobs copied byte-exactly; the sole divergent path is HANDOFF.md. Both parent ledgers preserved verbatim in [cluster snapshot](reviews/handoff_cluster_07059f9.md) and [editorial snapshot](reviews/handoff_editorial_eee74b2.md). Active historical handoff below remains the cluster version; consult the new completion contract for current gates. The remote Stage II ref was still e222bb8 at check time; 7409393 is reachable through cluster ancestry. No claims of new fits or permissions. Neither main nor the original research repository is modified. Table 20 trace closed; actual private manuscript and final integration pending. Track P runner not production-ready; no substantive launch.
+
+
 ## Current checkpoint
 
 The repository is a public research companion to arXiv:2611.27009v1, not an official revision or production repository. All original experiment source scripts are available with matching original Git blob hashes. Of 77 archived research artifacts, 50 were imported byte-exactly, 19 were imported as text-extracted copies, and eight detailed/derived result tables remain archive-only. See [IMPORT_MANIFEST.tsv](IMPORT_MANIFEST.tsv) and [IMPORT.md](IMPORT.md). The separately delivered exact restoration ZIP (refinements_exact_artifacts.zip) contains all 77 original files; SHA-256:

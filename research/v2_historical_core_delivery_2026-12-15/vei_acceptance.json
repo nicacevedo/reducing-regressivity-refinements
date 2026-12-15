@@ -1,0 +1,545 @@
+{
+  "conventions": [
+    "native",
+    "mean_oracle",
+    "median_oracle"
+  ],
+  "groups": [
+    {
+      "method": "R7",
+      "cohort": "heldout",
+      "family": "Direct",
+      "n": 82,
+      "point_band": 16,
+      "accepted": 19,
+      "accepted_outside": 3,
+      "point_min": [
+        {
+          "rho": 12.067926406393289,
+          "config_id": "a4b47921cd7c979f",
+          "rmse_change_pct": 1.7244420413737416,
+          "point": -8.562411011707844,
+          "lo": -10.53092078239767,
+          "hi": -6.593901241018019,
+          "status": "within_band"
+        },
+        {
+          "rho": 12.067926406393289,
+          "config_id": "a4b47921cd7c979f",
+          "rmse_change_pct": 2.850301580174741,
+          "point": -8.562411011707844,
+          "lo": -10.53092078239767,
+          "hi": -6.593901241018019,
+          "status": "within_band"
+        },
+        {
+          "rho": 12.067926406393289,
+          "config_id": "a4b47921cd7c979f",
+          "rmse_change_pct": 2.690639615160073,
+          "point": -8.562411011707844,
+          "lo": -10.53092078239767,
+          "hi": -6.593901241018019,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 1.2564888763307414,
+          "point": -10.752172547617633,
+          "lo": -12.731857167689142,
+          "hi": -8.772487927546123,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 2.219540999238556,
+          "point": -10.752172547617633,
+          "lo": -12.731857167689142,
+          "hi": -8.772487927546123,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 2.073304042123536,
+          "point": -10.752172547617633,
+          "lo": -12.731857167689142,
+          "hi": -8.772487927546123,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    },
+    {
+      "method": "R7",
+      "cohort": "heldout",
+      "family": "Surrogate",
+      "n": 82,
+      "point_band": 32,
+      "accepted": 33,
+      "accepted_outside": 1,
+      "point_min": [
+        {
+          "rho": 1.2648552168552958,
+          "config_id": "1101f99c3d8319e0",
+          "rmse_change_pct": 3.8066360371903807,
+          "point": -9.025480538775977,
+          "lo": -10.862477513883096,
+          "hi": -7.1884835636688535,
+          "status": "within_band"
+        },
+        {
+          "rho": 1.2648552168552958,
+          "config_id": "1101f99c3d8319e0",
+          "rmse_change_pct": 2.749229655821628,
+          "point": -9.025480538775977,
+          "lo": -10.862477513883096,
+          "hi": -7.1884835636688535,
+          "status": "within_band"
+        },
+        {
+          "rho": 1.2648552168552958,
+          "config_id": "1101f99c3d8319e0",
+          "rmse_change_pct": 2.561650927195669,
+          "point": -9.025480538775977,
+          "lo": -10.862477513883096,
+          "hi": -7.1884835636688535,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 1.0985411419875584,
+          "config_id": "9a6f0211d614e5d2",
+          "rmse_change_pct": 3.4548556555994203,
+          "point": -11.194497833181575,
+          "lo": -13.06834172397648,
+          "hi": -9.320653942386674,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.0985411419875584,
+          "config_id": "9a6f0211d614e5d2",
+          "rmse_change_pct": 2.4851981159042857,
+          "point": -11.194497833181575,
+          "lo": -13.06834172397648,
+          "hi": -9.320653942386674,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.0985411419875584,
+          "config_id": "9a6f0211d614e5d2",
+          "rmse_change_pct": 2.3044060239109765,
+          "point": -11.194497833181575,
+          "lo": -13.06834172397648,
+          "hi": -9.320653942386674,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    },
+    {
+      "method": "R7",
+      "cohort": "forward_2025",
+      "family": "Direct",
+      "n": 82,
+      "point_band": 13,
+      "accepted": 18,
+      "accepted_outside": 5,
+      "point_min": [
+        {
+          "rho": 18.420699693267164,
+          "config_id": "745f6c212471d3be",
+          "rmse_change_pct": 1.6420365107353785,
+          "point": -9.113693276338324,
+          "lo": -11.35149406427068,
+          "hi": -6.8758924884059685,
+          "status": "within_band"
+        },
+        {
+          "rho": 18.420699693267164,
+          "config_id": "745f6c212471d3be",
+          "rmse_change_pct": 2.375760234254609,
+          "point": -9.113693276338324,
+          "lo": -11.35149406427068,
+          "hi": -6.8758924884059685,
+          "status": "within_band"
+        },
+        {
+          "rho": 18.420699693267164,
+          "config_id": "745f6c212471d3be",
+          "rmse_change_pct": 2.126444428918206,
+          "point": -9.113693276338324,
+          "lo": -11.35149406427068,
+          "hi": -6.8758924884059685,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 0.41136717016403423,
+          "point": -11.88880728372042,
+          "lo": -14.128594130903352,
+          "hi": -9.64902043653749,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 1.0888216490364755,
+          "point": -11.88880728372042,
+          "lo": -14.128594130903352,
+          "hi": -9.64902043653749,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 0.8862850356971652,
+          "point": -11.88880728372042,
+          "lo": -14.128594130903352,
+          "hi": -9.64902043653749,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    },
+    {
+      "method": "R7",
+      "cohort": "forward_2025",
+      "family": "Surrogate",
+      "n": 82,
+      "point_band": 28,
+      "accepted": 30,
+      "accepted_outside": 2,
+      "point_min": [
+        {
+          "rho": 2.559547922699536,
+          "config_id": "668324412c04438f",
+          "rmse_change_pct": 3.7741177985292973,
+          "point": -9.05444460454458,
+          "lo": -11.089736644469046,
+          "hi": -7.019152564620115,
+          "status": "within_band"
+        },
+        {
+          "rho": 2.2229964825261943,
+          "config_id": "b521ee0965e93958",
+          "rmse_change_pct": 3.0525123386253794,
+          "point": -8.230841688462963,
+          "lo": -10.276112985389403,
+          "hi": -6.1855703915365225,
+          "status": "within_band"
+        },
+        {
+          "rho": 2.2229964825261943,
+          "config_id": "b521ee0965e93958",
+          "rmse_change_pct": 2.7503319030515394,
+          "point": -8.230841688462963,
+          "lo": -10.276112985389403,
+          "hi": -6.1855703915365225,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 1.6768329368110082,
+          "config_id": "0dfc699f59228dd9",
+          "rmse_change_pct": 3.221404993911192,
+          "point": -11.82102276191933,
+          "lo": -13.936409428214647,
+          "hi": -9.705636095624014,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.6768329368110082,
+          "config_id": "0dfc699f59228dd9",
+          "rmse_change_pct": 2.617625215398678,
+          "point": -11.82102276191933,
+          "lo": -13.936409428214647,
+          "hi": -9.705636095624014,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.6768329368110082,
+          "config_id": "0dfc699f59228dd9",
+          "rmse_change_pct": 2.3436168380462474,
+          "point": -11.82102276191933,
+          "lo": -13.936409428214647,
+          "hi": -9.705636095624014,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    },
+    {
+      "method": "R6",
+      "cohort": "heldout",
+      "family": "Direct",
+      "n": 82,
+      "point_band": 16,
+      "accepted": 19,
+      "accepted_outside": 3,
+      "point_min": [
+        {
+          "rho": 12.067926406393289,
+          "config_id": "a4b47921cd7c979f",
+          "rmse_change_pct": 1.7244420413737416,
+          "point": -8.562411011707844,
+          "lo": -10.53092078239767,
+          "hi": -6.593901241018019,
+          "status": "within_band"
+        },
+        {
+          "rho": 12.067926406393289,
+          "config_id": "a4b47921cd7c979f",
+          "rmse_change_pct": 2.850301580174741,
+          "point": -8.562411011707844,
+          "lo": -10.53092078239767,
+          "hi": -6.593901241018019,
+          "status": "within_band"
+        },
+        {
+          "rho": 12.067926406393289,
+          "config_id": "a4b47921cd7c979f",
+          "rmse_change_pct": 2.690639615160073,
+          "point": -8.562411011707844,
+          "lo": -10.53092078239767,
+          "hi": -6.593901241018019,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 1.2564888763307414,
+          "point": -10.752172547617633,
+          "lo": -12.731857167689142,
+          "hi": -8.772487927546123,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 2.219540999238556,
+          "point": -10.752172547617633,
+          "lo": -12.731857167689142,
+          "hi": -8.772487927546123,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 2.073304042123536,
+          "point": -10.752172547617633,
+          "lo": -12.731857167689142,
+          "hi": -8.772487927546123,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    },
+    {
+      "method": "R6",
+      "cohort": "heldout",
+      "family": "Surrogate",
+      "n": 82,
+      "point_band": 32,
+      "accepted": 33,
+      "accepted_outside": 1,
+      "point_min": [
+        {
+          "rho": 1.2648552168552958,
+          "config_id": "1101f99c3d8319e0",
+          "rmse_change_pct": 3.8066360371903807,
+          "point": -9.025480538775977,
+          "lo": -10.862477513883096,
+          "hi": -7.1884835636688535,
+          "status": "within_band"
+        },
+        {
+          "rho": 1.2648552168552958,
+          "config_id": "1101f99c3d8319e0",
+          "rmse_change_pct": 2.749229655821628,
+          "point": -9.025480538775977,
+          "lo": -10.862477513883096,
+          "hi": -7.1884835636688535,
+          "status": "within_band"
+        },
+        {
+          "rho": 1.2648552168552958,
+          "config_id": "1101f99c3d8319e0",
+          "rmse_change_pct": 2.561650927195669,
+          "point": -9.025480538775977,
+          "lo": -10.862477513883096,
+          "hi": -7.1884835636688535,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 1.0985411419875584,
+          "config_id": "9a6f0211d614e5d2",
+          "rmse_change_pct": 3.4548556555994203,
+          "point": -11.194497833181575,
+          "lo": -13.06834172397648,
+          "hi": -9.320653942386674,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.0985411419875584,
+          "config_id": "9a6f0211d614e5d2",
+          "rmse_change_pct": 2.4851981159042857,
+          "point": -11.194497833181575,
+          "lo": -13.06834172397648,
+          "hi": -9.320653942386674,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.0985411419875584,
+          "config_id": "9a6f0211d614e5d2",
+          "rmse_change_pct": 2.3044060239109765,
+          "point": -11.194497833181575,
+          "lo": -13.06834172397648,
+          "hi": -9.320653942386674,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    },
+    {
+      "method": "R6",
+      "cohort": "forward_2025",
+      "family": "Direct",
+      "n": 82,
+      "point_band": 13,
+      "accepted": 18,
+      "accepted_outside": 5,
+      "point_min": [
+        {
+          "rho": 18.420699693267164,
+          "config_id": "745f6c212471d3be",
+          "rmse_change_pct": 1.6420365107353785,
+          "point": -9.131674602192222,
+          "lo": -11.370215170778692,
+          "hi": -6.893134033605751,
+          "status": "within_band"
+        },
+        {
+          "rho": 18.420699693267164,
+          "config_id": "745f6c212471d3be",
+          "rmse_change_pct": 2.375760234254609,
+          "point": -9.131674602192222,
+          "lo": -11.370215170778692,
+          "hi": -6.893134033605751,
+          "status": "within_band"
+        },
+        {
+          "rho": 18.420699693267164,
+          "config_id": "745f6c212471d3be",
+          "rmse_change_pct": 2.126444428918206,
+          "point": -9.131674602192222,
+          "lo": -11.370215170778692,
+          "hi": -6.893134033605751,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 0.41136717016403423,
+          "point": -11.933090149590855,
+          "lo": -14.174054431120547,
+          "hi": -9.692125868061163,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 1.0888216490364755,
+          "point": -11.933090149590855,
+          "lo": -14.174054431120547,
+          "hi": -9.692125868061163,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 7.906043210907698,
+          "config_id": "29614c4a33e2a40d",
+          "rmse_change_pct": 0.8862850356971652,
+          "point": -11.933090149590855,
+          "lo": -14.174054431120547,
+          "hi": -9.692125868061163,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    },
+    {
+      "method": "R6",
+      "cohort": "forward_2025",
+      "family": "Surrogate",
+      "n": 82,
+      "point_band": 28,
+      "accepted": 30,
+      "accepted_outside": 2,
+      "point_min": [
+        {
+          "rho": 2.559547922699536,
+          "config_id": "668324412c04438f",
+          "rmse_change_pct": 3.7741177985292973,
+          "point": -9.05676564784997,
+          "lo": -11.090725477664057,
+          "hi": -7.022805818035885,
+          "status": "within_band"
+        },
+        {
+          "rho": 2.2229964825261943,
+          "config_id": "b521ee0965e93958",
+          "rmse_change_pct": 3.0525123386253794,
+          "point": -8.266996074051317,
+          "lo": -10.313370236881283,
+          "hi": -6.22062191122135,
+          "status": "within_band"
+        },
+        {
+          "rho": 2.2229964825261943,
+          "config_id": "b521ee0965e93958",
+          "rmse_change_pct": 2.7503319030515394,
+          "point": -8.266996074051317,
+          "lo": -10.313370236881283,
+          "hi": -6.22062191122135,
+          "status": "within_band"
+        }
+      ],
+      "accept_min": [
+        {
+          "rho": 1.6768329368110082,
+          "config_id": "0dfc699f59228dd9",
+          "rmse_change_pct": 3.221404993911192,
+          "point": -11.760024025847295,
+          "lo": -13.875045698574676,
+          "hi": -9.645002353119915,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.6768329368110082,
+          "config_id": "0dfc699f59228dd9",
+          "rmse_change_pct": 2.617625215398678,
+          "point": -11.760024025847295,
+          "lo": -13.875045698574676,
+          "hi": -9.645002353119915,
+          "status": "outside_point_interval_overlaps_band"
+        },
+        {
+          "rho": 1.6768329368110082,
+          "config_id": "0dfc699f59228dd9",
+          "rmse_change_pct": 2.3436168380462474,
+          "point": -11.760024025847295,
+          "lo": -13.875045698574676,
+          "hi": -9.645002353119915,
+          "status": "outside_point_interval_overlaps_band"
+        }
+      ]
+    }
+  ]
+}
