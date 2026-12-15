@@ -68,6 +68,29 @@ A [review response](reviews/2026-12-14_response.md) (PR #13) answered the critic
   - noise-aware development selection with the full frontier reported;
   - endpoints in this order: realised slope/PRB, |VEI|, COD, price errors, then shape.
 
+## Consolidation checkpoint (2026-12-14)
+
+- [Dated clarifications C1–C6](reviews/2026-12-14_clarifications.md) close the remaining review issues:
+  - T12 scope;
+  - the output-level "binds" check;
+  - signed G;
+  - the ΔNL numerator bounds;
+  - cost-rule scope;
+  - the interpretation rules, which replace second-pass §6.7.
+- The still-open T12 item above is addressed by C1.
+- [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md) v0.1 is the controlling draft for the principal comparison. It is not frozen; [SIGN-OFF] values need the authors.
+- [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS.md) lists what is available and what is blocked for W01/W02/W04.
+
 ## Next research action
 
 Restore exact historical artifacts, audit the 2026 standard and canonical baseline. Then freeze an information × correction comparison on development-only CCAO data while implementing the objective-consistent NN pilot independently. Preserve failed and null results. Revisit the scope only after evidence.
+
+**Superseded 2026-12-14 (consolidation pass).** The parallel NN pilot (W07) is deferred: no new neural or exact-boosting experiments. The next actions are the minimum steps in [CANONICAL_EVIDENCE_STATUS.md §8](CANONICAL_EVIDENCE_STATUS.md#8-minimum-executable-next-steps):
+
+1. Ask the authors about stored predictions, code, cohorts and sign-off.
+2. W01 `assessr` parity and VEI grouping tests.
+3. W02 claim-to-evidence trace.
+4. W04 parity.
+5. Freeze [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md).
+
+The text above is kept for the record.

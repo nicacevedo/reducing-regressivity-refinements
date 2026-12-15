@@ -1,6 +1,6 @@
 # Instructions for collaborative research agents
 
-Read README.md, docs/FINDINGS.md, docs/ROADMAP.md, docs/PROTOCOL.md, docs/THEORY.md and research/consolidated/edit_register.md before changes. This is a public companion workspace, not the authoritative published v1 source. Preserve the original paper and historical evidence; never silently rewrite a previous result.
+Read README.md, docs/HANDOFF.md (latest checkpoint first), docs/FINDINGS.md, docs/ROADMAP.md, docs/PROTOCOL.md, docs/THEORY.md, research/consolidated/edit_register.md, and the latest dated files in docs/reviews/ (currently 2026-12-14_clarifications.md) before changes. For W06/W08/W11/W12, docs/CCAO_V2_PROTOCOL.md is the controlling protocol; docs/CANONICAL_EVIDENCE_STATUS.md lists what is available and blocked. This is a public companion workspace, not the authoritative published v1 source. Preserve the original paper and historical evidence; never silently rewrite a previous result.
 
 - Work on a specific issue or work-package ID. Check the latest branch and open PRs before starting; use an isolated feature branch and small reviewable commits. Do not force-push or merge another agent's work.
 - Record the scientific question, assumptions, source/commit/data hashes, exact command, config, seeds, environment, time cutoffs, test exposure and output schema before running. Put new experiments in a separate run folder, not over archived outputs. If rerunning scripts with fixed output paths, work in a copy.
@@ -10,4 +10,5 @@ Read README.md, docs/FINDINGS.md, docs/ROADMAP.md, docs/PROTOCOL.md, docs/THEORY
 - Match development mean/covariance and calibration conventions for direction comparisons. Separate operational VEI/PRB/accuracy/local constraints, include a no-correction option, and report realized test metrics. Distinguish log and price scales and loss vs RMSE margins.
 - For theory use exact objective coefficients, conditions, degenerate cases and prior art. Proofs and verification tests are not mathematical priority certificates. Check adopted IAAO document and official metric implementation before compliance wording.
 - Every PR: summary, work package, paths, tests run/not run, evidence/status, assumptions, limitations and proposed manuscript changes. Update evidence/roadmap only with actual artifacts. Request independent review of proofs or results.
+- Current scope (2026-12-14, until the authors change it): no further synthetic sweeps, unrestricted methodological exploration, or new neural/exact-boosting experiments. Priority is W01/W02/W04 and then the frozen CCAO_V2_PROTOCOL comparison; the broader backlog in ROADMAP/PROTOCOL is preserved but deferred.
 - Do not manipulate paper scores. Keep the research question and reproducibility central.

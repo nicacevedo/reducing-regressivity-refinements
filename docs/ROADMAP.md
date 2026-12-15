@@ -28,6 +28,13 @@ P0 correctness and provenance, P1 high-value v2 evidence, P2 conditional or foll
 | W22 | P1 | Independent adversarial review | Separate math, ML, stats and assessor reviews; rerun tests and check claims; no overstatement of score or novelty |
 
 ## Critical path
+> **2026-12-14 ordering (supersedes the review priority "decisive ΔNL experiment" below):**
+> 1. W01/W02/W04 per [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS.md).
+> 2. Freeze and execute [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md) (W06/W08/W11/W12). Shape is a mechanism diagnostic, not the primary endpoint.
+> 3. W21/W22.
+>
+> W07/W16 and further synthetic sweeps are deferred. The list below is preserved.
+
 1. W01–04 and W09 in parallel with obtaining W05/W13/W14 data and approvals.
 2. W05–08 on development only, common protocol; W11–12 accompany evaluation, do not run massive grids before baseline quality known.
 3. Freeze and execute W13/14 when available; if unavailable report scope explicitly. Do not delay a defensible applied paper indefinitely.
