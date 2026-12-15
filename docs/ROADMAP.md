@@ -34,7 +34,7 @@ P0 correctness and provenance, P1 high-value v2 evidence, P2 conditional or foll
 4. W21/22 after evidence; separate theoretical/operational/policy work if distinct contribution warrants it.
 
 Review 2026-12-14 ([critical review](reviews/2026-12-14_critical_review.md)) recommends these near-term priorities:
-- P0: wording fixes (price-scale calibration, cost budget, post-hoc in the main table) and W01.
+- P0: wording fixes (cost budget, post-hoc in the main table) and W01. Second pass: the price-scale point is a minor consistency edit only (v1 abstract and Appendix E.8 already attribute price R² stability to valuation level).
 - P1 low effort: theory additions (T02 short theorem, price-of-correction corollary, calibration framing) and the latent sensitivity in noise-SD units.
 - P1 decisive experiment: the W06/W08 ΔNL comparison.
 - Defer: W07, W16 and W18–W20 for v2.

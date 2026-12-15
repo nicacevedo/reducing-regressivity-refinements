@@ -46,6 +46,8 @@
 
 Source: [critical review](reviews/2026-12-14_critical_review.md) and [review checks](../research/review_checks_2026-12-14/). These annotations add caveats; they do not replace any earlier result. R-rows are new review evidence.
 
+**Second-pass corrections to this review (2026-12-14; see `docs/reviews/2026-12-14_second_pass_review.md` §3).** (i) Published Table 17 favours Surrogate not only on ΔNL (5/5 nonzero targets) but also on COD (5/5) and dCor (4/5), and smearing reverses the Surrogate vs post-hoc R²/MAE ordering; "better only on ΔNL" was overstated. (ii) ΔNL = max(0, G)/Var_S(e) divides by each method's own error variance, so inflated error variance mechanically lowers ΔNL. With Var(e) ≈ RMSE² (an upper bound), Surrogate's advantage over post-hoc shrinks from 5.0/15.0/20.9/25.7/28.7% (normalized) to about 4.0/11.9/16.7/19.4/20.0% (numerator); report G and a common-baseline denominator (E12). (iii) The price-of-correction rate (R02) is exact along the affine calibrated direction and is the minimum only at the Bayes predictor; it is not a lower bound for an arbitrary calibrated predictor. (iv) The price-scale point (R04) was already handled in v1's abstract and Appendix E.8; it is a consistency edit, not P0.
+
 | ID | Annotation | Evidence |
 |---|---|---|
 | T01–T11 | All formal claims re-derived by hand and correct under their stated assumptions. T11 was independently checked with brute-force BFGS (300 cases) and the two limit examples (~1e-9). Novelty is not certified; prior-art reading is still required (Lee & Chen, Treder, Kuo, Hou, B2P-Corr). | A/N |
