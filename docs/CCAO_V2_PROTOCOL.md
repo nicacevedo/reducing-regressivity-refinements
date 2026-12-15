@@ -217,7 +217,7 @@ That is 18 fits, ~3 CPU-min each. Post-hoc candidates:
 - monotone moment-neutral quadratic (λ ∈ {0, 1, 10, 100}) and hinge (knots {5, 9} × λ);
 - every trained direction in native, level-only (M mean) and exact M-rematched forms.
 
-**Still to implement before freeze:** isotonic, and the score-only vs score + features residual LightGBM pair (equal rows, budget and capacity). K-segment only if a faithful reproduction is available.
+Isotonic and the score-only vs score + features residual LightGBM pair (equal rows, budget and capacity) are implemented (2026-12-15; smoke-tested only). K-segment only if a faithful reproduction is available.
 
 **R5. Analysis A (mechanism).**
 
@@ -268,6 +268,6 @@ Report infeasibility honestly. On the historical paths, VEI acceptability needed
 4. τ_β and the R6 fix.
 5. Operational constraints (R7).
 6. Practical margins: RMSE 0.5%, |PRB| 0.01, |VEI| 1 pp, COD 0.5.
-7. Implementing the isotonic and residual-learner pair.
+7. Residual-learner configuration (7 leaves, 100 rounds, learning rate 0.05, ≥ 200 rows per leaf), now implemented.
 8. Publication of Track P aggregates.
 9. Archival of the unpushed v1 history and `extra_corrections/`.

@@ -4,17 +4,20 @@ writes AGGREGATE tables only.
 
 Blocks: C fits score maps; M sets the common target and freezes exact positive affine rematching; V selects
 within each family (stage II track_p.select_mechanism); E is evaluated only after every selection is frozen.
-Families (compact; isotonic and feature-aware residual learners are listed in the protocol but NOT
-implemented here yet):
+Families:
   native, mean_only (M mean), affine (M mean + slope target),
   quad_map / hinge_map (C-fitted monotone moment-neutral maps of the native score, then M rematch),
+  isotonic (C-fitted isotonic regression of y on the native score, clipped tails, then M rematch),
+  resid_score / resid_features (C-fitted LightGBM on y - s with inputs [s] vs [s + the 95 v1 predictors],
+    IDENTICAL configuration: 7 leaves, 100 rounds, learning rate 0.05, >= 200 rows per leaf, seed 2025,
+    then M rematch) -- features joined by the private stable key (requires --orig-root),
   custom_zero, direct_*, surrogate_*: native / level (M mean) / rematched (M mean + slope) forms.
 Target: beta* = (1 - r) * beta_native,M with r = protocol primary_target_fraction.
 
 QC gates (fail closed): identical stable keys and outcomes across tasks; M matching exact (<= 1e-9);
 C moment constraints and monotonicity from score_maps audit; selection computed before any E metric.
 
-Usage: python3 -I track_p_posthoc.py PRIVATE_FIT_DIR PROTOCOL_JSON ORIGIN STAGE2_CODE_DIR CANONICAL_RUN_DIR OUT_DIR
+Usage: python3 -I track_p_posthoc.py PRIVATE_FIT_DIR PROTOCOL_JSON ORIGIN STAGE2_CODE_DIR CANONICAL_RUN_DIR OUT_DIR [ORIGINAL_PROJECT_ROOT]
 """
 import glob
 import json
@@ -25,6 +28,7 @@ import numpy as np
 import pandas as pd
 
 FIT, PROTO, ORIGIN, S2, CAN, OUT = sys.argv[1:7]
+ORIG = sys.argv[7] if len(sys.argv) > 7 else None
 sys.path.insert(0, S2)
 from score_maps import fit_score_map          # noqa: E402
 from track_p import match, select_mechanism    # noqa: E402
@@ -101,6 +105,34 @@ for kind, grid in (("quadratic", [dict(lam=l) for l in proto["score_shape_lambda
             add(cid, kind + "_map", np.full_like(y, np.nan), dict(failed=str(exc))); continue
         g, inf = rematch(sm.predict(s0)); inf.update(min_derivative_C=sm.audit["min_derivative"], realized_beta_C=sm.audit["realized_beta"])
         add(cid, kind + "_map", g, inf)
+from sklearn.isotonic import IsotonicRegression   # noqa: E402
+iso = IsotonicRegression(out_of_bounds="clip").fit(s0[I["C"]], y[I["C"]])
+g, inf = rematch(iso.predict(s0)); add("isotonic", "isotonic", g, inf)
+if ORIG is not None:                              # feature-aware vs score-only residual learners, same capacity
+    import copy, lightgbm as lgb                   # noqa: E401
+    sys.path[:0] = [ORIG, os.path.join(ORIG, "analysis/p0_major_revision_validation/code")]
+    cwd = os.getcwd(); os.chdir(ORIG)
+    import p0_common as P0                         # noqa: E402
+    from run_temporal_cv import _load_and_split_data  # noqa: E402
+    pp = copy.deepcopy(P0.load_params()); ids = ["meta_sale_document_num"]
+    pp["model"]["predictor"]["all"] = list(pp["model"]["predictor"]["all"]) + ids
+    tv, te, asm, pcols, ccols = _load_and_split_data(data_path=str(P0.DATA_PATH), params=pp, target_column=P0.TARGET_COL,
+        date_column=P0.DATE_COL, assessment_year=2025, heldout_test_mode="pre_assessment_tail", sample_frac=None,
+        sample_seed=2025, universe_start="2016-01-01", pre_assessment_end="2024-12-31")
+    os.chdir(cwd)
+    feats = pd.concat([tv, te, asm], ignore_index=True)
+    feats = feats.set_index(feats["meta_sale_document_num"].astype(str)).loc[ref.stable_key.to_numpy()]
+    if not np.allclose(np.log(feats[P0.TARGET_COL].to_numpy(float)), y, atol=1e-12, rtol=0):
+        sys.exit("REFUSED: feature join misaligned with outcomes")
+    pcols = [c for c in pcols if c not in ids]
+    Xf = feats[pcols].copy()
+    for col in [c for c in ccols if c in Xf.columns]:
+        Xf[col] = Xf[col].astype("category")
+    rp = dict(n_estimators=100, learning_rate=0.05, num_leaves=7, min_child_samples=200, random_state=2025,
+              n_jobs=1, verbosity=-1)
+    for name, X in (("resid_score", pd.DataFrame({"s": s0}, index=Xf.index)), ("resid_features", Xf.assign(s=s0))):
+        mdl = lgb.LGBMRegressor(**rp).fit(X.iloc[I["C"]], (y - s0)[I["C"]])
+        g, inf = rematch(s0 + np.asarray(mdl.predict(X), float)); add(name, name, g, inf)
 for t, p in preds.items():
     if t == 0:
         continue

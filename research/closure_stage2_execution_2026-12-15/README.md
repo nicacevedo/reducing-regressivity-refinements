@@ -80,7 +80,7 @@ Outputs: `prb_mechanism_summary.csv`, `prb_mechanism_groups.csv`, `shape_polariz
   - A `--technical-smoke` mode (≤ 20 trees, labelled not for analysis) was run for 3 tasks: native, custom-zero, Surrogate ρ = 0.954. Each fit took about 9 s.
 - `track_p_posthoc.py` runs the C maps (monotone quadratic and hinge, from stage II), the exact M rematch, the V selection (stage II rule) and the E evaluation, with fail-closed QC.
   - On the smoke fits it runs end to end: 21 candidates, no map failures, lineage and M-matching gates pass.
-  - Isotonic and the score-only / score+features residual learners are **not yet implemented**.
+  - Isotonic and the score-only vs score+features residual LightGBM pair (identical configuration; features joined by the private stable key with an outcome-equality check) are implemented. The smoke run has 24 candidates.
 - `track_p_one_origin.sbatch` (18-task array) and `track_p_posthoc.sbatch` are not submitted.
 - **Design defect surfaced by the smoke run.** With the 0.02 V transfer tolerance, every family *including affine* failed on V (M→V slope drift 0.028), and `select_mechanism` then "falls back" to an affine candidate that itself failed. The rule needs a defined outcome when the reference fails, and the tolerance must be checked against real pilot drift.
 - **Verified block sizes** (eligible sales, half-open dates):

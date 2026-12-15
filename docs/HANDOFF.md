@@ -126,7 +126,7 @@ Branch `research/closure-stage2-2026-12-15` (local; push pending author decision
 
 **Next executable sequence** (after 21:00 maintenance end and author sign-off of protocol v0.3 R10):
 
-1. Implement isotonic and the score-only / score + features residual-learner pair in `track_p_posthoc.py`.
+1. (Done: isotonic and the residual-learner pair are implemented.) Review the post-hoc bank.
 2. Write a FROZEN protocol JSON with all sign-offs true.
 3. `sbatch --export=ALL,ORIG_ROOT=…,PROTOCOL=…,ORIGIN=heldout_primary,PRIV_OUT=…,REPO=… research/closure_stage2_execution_2026-12-15/track_p_one_origin.sbatch`
 4. `sbatch --dependency=afterok:<jobid> --export=ALL,…,STAGE2_CODE=…,AGG_OUT=… …/track_p_posthoc.sbatch`
