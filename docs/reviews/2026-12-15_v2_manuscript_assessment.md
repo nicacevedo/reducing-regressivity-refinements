@@ -340,3 +340,17 @@ Covered in the summary for the authors. In short:
 - No check of the 2026 IAAO wording beyond the W01 record.
 - The paired intervals condition on the fitted predictions.
 - The path minima are optimistic, because they are evaluation-cohort minima.
+
+## 9. Gap-closure status after revision 2 (2026-12-15, same day)
+
+A revised private draft (`manuscript/CCAO_v2_revised_2026-12-15/`, not in Git) implements every P0–P2 item of §7. It builds to 32 pages with no LaTeX warnings. The new tables and figure are generated from committed aggregates by `research/v2_manuscript_assessment_2026-12-15/make_manuscript_tables.py` and `make_profile_figure.py`.
+
+Release gate 3 (tuning provenance) is closed as far as the archives allow (FINDINGS R35).
+
+Still open:
+- coauthor/CCAO approval and publication consent;
+- integration into the authors' private rev2 source (not accessible);
+- the low-necessity v1 references, deliberately not reinstated;
+- Track P (gated on R10 sign-off);
+- independent human review of the proofs and of the new analyses;
+- rendered-page inspection, which the node cannot do because no PDF rasterizer is installed.
