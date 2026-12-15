@@ -1,0 +1,22 @@
+// Independent JS port of spatial_ridge.py; ordinary ridge and level/spread decomposition.
+function audit(raw){
+const mean=a=>a.reduce((s,x)=>s+x,0)/a.length, dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0), cov=(a,b)=>{let m=mean(a),n=mean(b);return mean(a.map((x,i)=>(x-m)*(b[i]-n)))}, med=a=>{a=[...a].sort((a,b)=>a-b);return (a[(a.length-1)>>1]+a[a.length>>1])/2};
+const date=s=>Date.UTC(+s.slice(0,4),+s.slice(4,6)-1,+s.slice(6,8))/864e5, first=s=>date(s.slice(0,6)+"01");
+const lines=raw.trim().split(/\r?\n/),h=lines[0].split(","),col=n=>h.indexOf(n),r=lines.slice(1).map(l=>l.split(",").map(x=>x.replace(/^"|"$/g,""))).filter(a=>+a[col("price")]>0&&+a[col("sqft_living")]>0).map(a=>{
+let v=n=>+a[col(n)],la=v("lat"),lo=v("long"),ar=Math.log(v("sqft_living")),g=v("grade"),s=a[col("date")];
+return {id:a[col("id")],date:date(s),first:first(s),y:Math.log(v("price")),ar,g,x:111*la,z:75*lo,b:[v("bedrooms"),v("bathrooms"),ar,Math.log1p(v("sqft_lot")),v("floors"),v("waterfront"),v("view"),v("condition"),g,Math.log1p(v("sqft_above")),Math.log1p(v("sqft_basement")),v("yr_built"),+(v("yr_renovated")>0),la,lo,Math.log1p(v("sqft_living15")),Math.log1p(v("sqft_lot15")),ar*g,la*lo,la*la,lo*lo]};});
+let grid=new Map();for(let i=0;i<r.length;i++){let p=r[i],key=Math.floor(p.x/5)+","+Math.floor(p.z/5);if(!grid.has(key))grid.set(key,[]);grid.get(key).push(i)}
+function feat(i,o){let p=r[i],a=Math.floor(p.x/5),b=Math.floor(p.z/5),ids=[];for(let x=a-1;x<=a+1;x++)for(let z=b-1;z<=b+1;z++)ids.push(...(grid.get(x+","+z)||[]));ids.sort((a,b)=>a-b);let n=0,W=0,W2=0,M=0,U=0,A=0,D=0,S=0;for(let j of ids){let q=r[j],age=o-q.date,d=Math.hypot(p.x-q.x,p.z-q.z);if(p.id===q.id||age<=30||age>210||d>5)continue;let w=Math.exp(-d/1.5-age/120-Math.abs(p.ar-q.ar)/.35-Math.abs(p.g-q.g)/2);n++;W+=w;W2+=w*w;M+=w*q.y;U+=w*(q.y-q.ar+p.ar);A+=w*age;D+=w*d;S+=w*q.y*q.y}return n?[M/W,U/W,Math.log1p(n),Math.log1p(W*W/W2),A/W/180,D/W,Math.sqrt(Math.max(0,S/W-(M/W)**2)),0]:[Math.log(500000),Math.log(500000),0,0,0,0,0,1]}
+function fit(X,y,lam){let n=X.length,p=X[0].length,H=Array.from({length:p},()=>Array(p+1).fill(0));for(let i=0;i<n;i++)for(let j=0;j<p;j++){H[j][p]+=X[i][j]*y[i]/n;for(let k=0;k<p;k++)H[j][k]+=X[i][j]*X[i][k]/n}for(let j=1;j<p;j++)H[j][j]+=lam;
+for(let j=0;j<p;j++){let k=j;for(let i=j+1;i<p;i++)if(Math.abs(H[i][j])>Math.abs(H[k][j]))k=i;[H[j],H[k]]=[H[k],H[j]];let d=H[j][j];for(let m=j;m<=p;m++)H[j][m]/=d;for(let i=0;i<p;i++)if(i!==j){let t=H[i][j];for(let m=j;m<=p;m++)H[i][m]-=t*H[j][m]}}return H.map(a=>a[p])}
+function metric(p,y){let e=p.map((v,i)=>v-y[i]);return {rm:Math.sqrt(mean(e.map(x=>x*x))),beta:cov(e,y)/cov(y,y),mean_error:mean(e),median_ratio:med(e.map(Math.exp))}}
+function shift(pv,pt,y,b=1){let m=mean(pv),u=mean(y);return [pv.map(v=>u+b*(v-m)),pt.map(v=>u+b*(v-m))]}
+let out=[];for(let [origin,test,end] of [["20140901","20141101","20150101"],["20150101","20150301","20150501"]]){let o=date(origin),t=date(test),e=date(end),ids=r.map((_,i)=>i),pool=new Set(ids.filter(i=>r[i].date<o).map(i=>r[i].id)),tr=ids.filter(i=>r[i].date>=date("20140701")&&r[i].date<o),va=ids.filter(i=>r[i].date>=o&&r[i].date<t&&!pool.has(r[i].id)),dev=new Set(va.map(i=>r[i].id)),te=ids.filter(i=>r[i].date>=t&&r[i].date<e&&!pool.has(r[i].id)&&!dev.has(r[i].id));
+let groups=[tr,va,te],extra=groups.map((g,k)=>g.map(i=>feat(i,k===0?r[i].first:o))),[Y,V,T]=groups.map(g=>g.map(i=>r[i].y));
+for(let rich of [false,true]){let X=groups.map((g,k)=>g.map((i,j)=>rich?r[i].b.concat(extra[k][j]):r[i].b)),m=X[0][0].map((_,j)=>mean(X[0].map(a=>a[j]))),sd=m.map((u,j)=>Math.sqrt(mean(X[0].map(a=>(a[j]-u)**2)))||1);X=X.map(g=>g.map(a=>[1,...a.map((v,j)=>(v-m[j])/sd[j])]));
+let bank=[.0001,.001,.01,.1].map(l=>{let w=fit(X[0],Y,l);return {l,pv:X[1].map(a=>dot(a,w)),pt:X[2].map(a=>dot(a,w))}}),base=bank.reduce((a,b)=>metric(a.pv,V).rm<metric(b.pv,V).rm?a:b),raw=metric(base.pt,T),meanOnly=metric(shift(base.pv,base.pt,V)[1],T),matched=[];
+for(let q of [.25,.5]){let target=(1-q)*metric(base.pv,V).beta,cand=bank.map(b=>{let s=(1+target)*cov(V,V)/cov(b.pv,V),[pv,pt]=shift(b.pv,b.pt,V,s);return {l:b.l,spread:s,dev:metric(pv,V),test:metric(pt,T),same_direction_raw:metric(b.pt,T),same_direction_mean_only:metric(shift(b.pv,b.pt,V)[1],T)}}).sort((a,b)=>a.dev.rm-b.dev.rm)[0];matched.push({q,target,...cand})}
+out.push({test,rich,n:groups.map(g=>g.length),lambda:base.l,raw,mean_only:meanOnly,matched})}}
+return out}
+
+export {audit};

@@ -1,0 +1,58 @@
+{
+  "seeds": [
+    7101,
+    8191
+  ],
+  "regimes": [
+    "homoskedastic",
+    "heteroskedastic",
+    "skewed"
+  ],
+  "noise_scales": [
+    0.5,
+    1.0
+  ],
+  "n": [
+    3500,
+    1500,
+    1500,
+    4000
+  ],
+  "target": 0.25,
+  "configs": [
+    [
+      "medium",
+      150,
+      15,
+      40,
+      0.08,
+      4.0
+    ],
+    [
+      "large",
+      400,
+      31,
+      25,
+      0.05,
+      4.0
+    ]
+  ],
+  "surrogate": [
+    0.125,
+    0.5,
+    2.0,
+    8.0
+  ],
+  "knots": [
+    5,
+    9
+  ],
+  "shape_weights": [
+    0,
+    1,
+    10,
+    100
+  ],
+  "budget": 0.02,
+  "source_sha": "25308df5a7c2843fb684b24974945006c040a958e25936b4d8fbe0837dfc244b"
+}
