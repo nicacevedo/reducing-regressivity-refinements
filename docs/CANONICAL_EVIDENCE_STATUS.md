@@ -166,3 +166,23 @@ For CCAO, only if question 5 is answered positively: access terms for the fresh 
 2. **W01:** in the original project, re-implement the VEI *inference* to the approved 2026 E.3 Step 6 procedure and add R6/R7 grouping. Then recompute from stored ρ = 0 predictions and aggregates. In this repository, run `assessr` 0.6.0 parity on synthetic and public ratios (aggregate outputs only).
 3. **W04:** cite `RHO_ZERO_PARITY_REPORT` as the canonical parity result; no new work is needed beyond weighted-objective scaling (A4, VERIFY).
 4. **Once questions 1–2 are answered:** freeze CCAO_V2_PROTOCOL v1.0, adapting analysis A to the existing matched-beta infrastructure, and add the missing comparators (A5).
+
+## F. Note on the original repository: exposed environment details (2026-12-14)
+
+**What was found.** The original project is public. At `9049764` (`paper-major-revision-integration`) some committed provenance and report files record absolute paths on the research cluster, the cluster login hostname and conda-environment paths.
+
+**Files confirmed so far** (a sample, not a full scan):
+
+- `analysis/p0_major_revision_validation/provenance/PREFLIGHT.json`
+- `analysis/p1_inferential_reporting/P1_CHECKPOINT.md`
+- `analysis/final_manuscript_evidence/README.md`
+
+Other provenance files on the P0/P1/integration branches likely contain the same. GitHub code search does not index these non-default branches, so they are easy to miss. `main` was not found to contain them.
+
+**What is not exposed.** No credentials, restricted data or per-sale predictions were seen. The only tracked parquet at `9049764` is a schema inventory.
+
+**Recommendation for the repository owner** (no action taken here):
+
+- Decide whether these details are acceptable in a public repository.
+- If not, scrub them on the affected branches. Removing them from history requires a history rewrite, which is the owner's decision.
+- Keep these values out of this repository. Refer to the files by path only, as this note does.
