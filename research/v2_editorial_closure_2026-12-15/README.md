@@ -25,3 +25,12 @@ All five native Direct successes disappear under either common oracle convention
 
 ## Editorial use
 Lead with both families and signed log-error effects. Add this diagnostic to the historical calibration subsection (compact table or appendix, not another standalone contribution). Keep published raw results intact. Distinguish development-fitted Table 20 calibration from these E-fitted oracle diagnostics. Report interaction signs by cohort: all-strength Surrogate interactions are not always negative (see results.json). No new experiment or protocol amendment is authorized here.
+
+## Independent rerun (2026-12-15)
+
+The Node CLI was rerun from a clean worktree of `90eef91` with Node 22.23.5. Its output matches `results.json` exactly (maximum difference 0). An independent Python reimplementation reproduces every count and minimum. Two qualifications for editorial use:
+
+- Under median-oracle normalization the selected Direct 2025 changes stay negative (−0.047 %, −0.016 %).
+- The disappearance of the guard counts depends on the 2 % budget: the best normalized Direct increases are 2.13–2.85 %.
+
+See [the review](../../docs/reviews/2026-12-15_editorial_closure_review.md).

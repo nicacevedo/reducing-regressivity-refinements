@@ -143,3 +143,13 @@ Apply items 1–6 and 8 of §2.2 to the working draft before using it as a sourc
 - Tectonic compile of a scratch copy.
 
 **Not run:** pdfLaTeX, literature verification, inspection of `7409393`, v43 crosswalk.
+
+---
+
+## Dated correction — 2026-12-15 (later the same day)
+
+The original text above is kept unchanged. After the [editorial-closure review](2026-12-15_editorial_closure_review.md), three statements in it are corrected:
+
+1. **§1, strong-Direct coverage.** "These values do not appear in the protocol or the evidence" is wrong for the evidence. ρ = 18.421, 21.210 and 24.421 are in the committed `level_slope_transfer.csv` and `w01_vei_approved_audit.csv` at `e222bb8`. In 2025 they meet the three historical necessary guards under the native level convention. They are absent only from the protocol text.
+2. **§2.2 item 5.** "Every LightGBM configuration is unacceptable on both cohorts" should read "every **selected** v1 Table 6 configuration". Stronger path members attain the VEI point band.
+3. **§2.2 item 6.** Of the 10 untraced Table 20 cells, **8** appear in the compact main-text exhibit; the two `c_med` constants are not displayed.

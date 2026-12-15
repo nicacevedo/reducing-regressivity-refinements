@@ -4,6 +4,7 @@
 
 - See [V2_EDITORIAL_SPEC.md](V2_EDITORIAL_SPEC.md) for the controlling proposed W21/W22 editorial specification after independent manuscript assessment at e2e8442.
 - [Historical level-convention audit](../research/v2_editorial_closure_2026-12-15/README.md) at f6c76c8: 332 path rows, same-convention comparisons. The five native Direct cohort-strength combinations satisfying three necessary guards become zero under either E-oracle level convention. This is aggregate arithmetic on exposed cohorts, not new fits or operational selection. Both selected Direct 2025 raw RMSE gains become small centered-RMSE increases. Report both methods and their signed accuracy effects; no universal empirical cost or superiority claim.
+- [Editorial-closure review](reviews/2026-12-15_editorial_closure_review.md): the audit was rerun exactly (Node 22) and reimplemented in Python. Amendments A1–A5 were added to V2_EDITORIAL_SPEC: median-oracle sign, threshold-sensitive guard counts, signed Cov(e,f) by cohort, Table 16 cost and 2025 values, and the unverified tuning claim removed.
 - Private draft changes belong in the authoring workspace, not this public companion. The latest private Table 20 recovery and author decisions remain uninspected here; retain the disaggregated trace and sign-off gate. Track P not executed; its protocol is unchanged by this editorial work.
 
 

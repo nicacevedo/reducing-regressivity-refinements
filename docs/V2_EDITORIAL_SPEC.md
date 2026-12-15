@@ -71,3 +71,13 @@ Do not alter CCAO_V2_PROTOCOL.md from an editorial branch. Resolve reported desi
 6. Compile the actual integrated source and inspect rendered pages, equations, tables, floats and references. Independent review of the actual PDF and proof/priority claims. H can be completed now, but P conclusions cannot. No unresolved internal TODOs in a submitted version. Record decisions and tested/not-tested status, not a subjective paper score.
 
 **Stop rule:** no additional content unless it corrects a factual/theoretical error, strengthens a central claim with established evidence, materially aids reproducibility, or clarifies interpretation. The paper is not required to solve every separate research direction. No model fits or modifications of historical artifacts in this branch.
+
+## Dated amendments after independent review (2026-12-15)
+
+Source: [editorial-closure review](reviews/2026-12-15_editorial_closure_review.md). These amendments refine M03 and M06; the rows above are unchanged.
+
+- **A1 (M06).** Report the median-oracle result alongside the mean-oracle one. The selected Direct 2025 changes are +0.054/+0.100 % under mean normalization and −0.047/−0.016 % under median normalization, so their sign depends on the convention. Lead with the minima (best normalized Direct 2.13–2.85 %) rather than guard counts, which are sensitive to the 2 % budget.
+- **A2 (M03).** State the signed residual–prediction covariance of custom-zero (+0.0155B held-out, −0.0085B in 2025) and the identity R_c(b) − R_c(1) = 2(b−1)Cov(e,f) + (b−1)²Var(f). Spread expansion has a positive first-order risk change on held-out sales and a negative one in 2025. This explains, but does not prove, the cohort difference in Direct's centered cost.
+- **A3 (§3, Table 16 contrast).** Report the accuracy cost (log-RMSE 0.2894 → 0.3071) and the 2025 values (slope −0.0266, VEI +11.37 %), labeled as VEI point estimates.
+- **A4 (M05).** Positive Surrogate interactions occur only at ρ ≤ 0.049 (held-out) and ρ ≤ 0.0079 (2025).
+- **A5 (M08).** Do not state that the 994-tree configuration was tuned on the seven development folds unless v43 says so. Describe the fold overlap as 20,988 sales appearing in both of the last two validation blocks, derived from v1 Table 11.
