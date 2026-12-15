@@ -1,0 +1,362 @@
+{
+  "counterexamples": [
+    {
+      "name": "symmetric_overshoot",
+      "conditional_variance": [
+        1.0,
+        1.0
+      ],
+      "conditional_skewness": [
+        0.0,
+        0.0
+      ],
+      "path": [
+        {
+          "rho": 0,
+          "covariance": -1.0,
+          "predictions": [
+            2.0,
+            -2.0
+          ]
+        },
+        {
+          "rho": 0.01,
+          "covariance": -0.9238095238095241,
+          "predictions": [
+            2.038095238095238,
+            -2.038095238095238
+          ]
+        },
+        {
+          "rho": 0.1,
+          "covariance": -0.4666666666666677,
+          "predictions": [
+            2.266666666666666,
+            -2.266666666666666
+          ]
+        },
+        {
+          "rho": 0.3333333333333333,
+          "covariance": 8.881784197001252e-16,
+          "predictions": [
+            2.5000000000000004,
+            -2.5000000000000004
+          ]
+        },
+        {
+          "rho": 0.5,
+          "covariance": 0.14285714285714324,
+          "predictions": [
+            2.5714285714285716,
+            -2.5714285714285716
+          ]
+        },
+        {
+          "rho": 1,
+          "covariance": 0.33333333333333304,
+          "predictions": [
+            2.6666666666666665,
+            -2.6666666666666665
+          ]
+        },
+        {
+          "rho": 3,
+          "covariance": 0.5,
+          "predictions": [
+            2.75,
+            -2.75
+          ]
+        },
+        {
+          "rho": 100,
+          "covariance": 0.5968063872255485,
+          "predictions": [
+            2.7984031936127742,
+            -2.7984031936127742
+          ]
+        }
+      ]
+    },
+    {
+      "name": "skew_worsening",
+      "conditional_variance": [
+        1.0,
+        1.0
+      ],
+      "conditional_skewness": [
+        -3.75,
+        3.75
+      ],
+      "path": [
+        {
+          "rho": 0,
+          "covariance": -1.0,
+          "predictions": [
+            1.0,
+            -1.0
+          ]
+        },
+        {
+          "rho": 0.01,
+          "covariance": -1.0171568627450982,
+          "predictions": [
+            0.9828431372549019,
+            -0.9828431372549019
+          ]
+        },
+        {
+          "rho": 0.1,
+          "covariance": -1.145833333333333,
+          "predictions": [
+            0.8541666666666669,
+            -0.8541666666666669
+          ]
+        },
+        {
+          "rho": 0.3333333333333333,
+          "covariance": -1.3499999999999999,
+          "predictions": [
+            0.65,
+            -0.65
+          ]
+        },
+        {
+          "rho": 0.5,
+          "covariance": -1.4375,
+          "predictions": [
+            0.5625000000000001,
+            -0.5625000000000001
+          ]
+        },
+        {
+          "rho": 1,
+          "covariance": -1.5833333333333333,
+          "predictions": [
+            0.4166666666666667,
+            -0.4166666666666667
+          ]
+        },
+        {
+          "rho": 3,
+          "covariance": -1.75,
+          "predictions": [
+            0.25000000000000006,
+            -0.25000000000000006
+          ]
+        },
+        {
+          "rho": 100,
+          "covariance": -1.8706467661691542,
+          "predictions": [
+            0.1293532338308458,
+            -0.1293532338308458
+          ]
+        }
+      ]
+    }
+  ],
+  "latent_mc_checks": [
+    {
+      "q": 0,
+      "r": 0,
+      "latent_cov": 0.0,
+      "exact_latent_cov": 0.0,
+      "observed_cov": -0.0897771520351811,
+      "exact_observed_cov": -0.09,
+      "excess_risk": 0.0,
+      "exact_excess_risk": 0.0
+    },
+    {
+      "q": 0,
+      "r": 0.25,
+      "latent_cov": 0.02241640422583969,
+      "exact_latent_cov": 0.0225,
+      "observed_cov": -0.06739495574646102,
+      "exact_observed_cov": -0.0675,
+      "excess_risk": 0.002085891820957461,
+      "exact_excess_risk": 0.002025
+    },
+    {
+      "q": 0,
+      "r": 0.5,
+      "latent_cov": 0.04483280845167938,
+      "exact_latent_cov": 0.045,
+      "observed_cov": -0.04501275945774095,
+      "exact_observed_cov": -0.045,
+      "excess_risk": 0.008206737045572052,
+      "exact_excess_risk": 0.0081
+    },
+    {
+      "q": 0,
+      "r": 1,
+      "latent_cov": 0.08966561690335877,
+      "exact_latent_cov": 0.09,
+      "observed_cov": -0.0002483668803007906,
+      "exact_observed_cov": 0.0,
+      "excess_risk": 0.032553287705772704,
+      "exact_excess_risk": 0.0324
+    },
+    {
+      "q": 0.25,
+      "r": 0,
+      "latent_cov": -0.022513897394486913,
+      "exact_latent_cov": -0.0225,
+      "observed_cov": -0.0897771520351811,
+      "exact_observed_cov": -0.09,
+      "excess_risk": 0.0,
+      "exact_excess_risk": 0.0
+    },
+    {
+      "q": 0.25,
+      "r": 0.25,
+      "latent_cov": -0.0001022380976393029,
+      "exact_latent_cov": 0.0,
+      "observed_cov": -0.06739495574646102,
+      "exact_observed_cov": -0.0675,
+      "excess_risk": 0.002085891820957461,
+      "exact_excess_risk": 0.002025
+    },
+    {
+      "q": 0.25,
+      "r": 0.5,
+      "latent_cov": 0.02230942119920831,
+      "exact_latent_cov": 0.0225,
+      "observed_cov": -0.04501275945774095,
+      "exact_observed_cov": -0.045,
+      "excess_risk": 0.008206737045572052,
+      "exact_excess_risk": 0.0081
+    },
+    {
+      "q": 0.25,
+      "r": 1,
+      "latent_cov": 0.06713273979290352,
+      "exact_latent_cov": 0.0675,
+      "observed_cov": -0.0002483668803007906,
+      "exact_observed_cov": 0.0,
+      "excess_risk": 0.032553287705772704,
+      "exact_excess_risk": 0.0324
+    },
+    {
+      "q": 0.5,
+      "r": 0,
+      "latent_cov": -0.04497298828052614,
+      "exact_latent_cov": -0.045,
+      "observed_cov": -0.0897771520351811,
+      "exact_observed_cov": -0.09,
+      "excess_risk": 0.0,
+      "exact_excess_risk": 0.0
+    },
+    {
+      "q": 0.5,
+      "r": 0.25,
+      "latent_cov": -0.022569292014455778,
+      "exact_latent_cov": -0.0225,
+      "observed_cov": -0.06739495574646102,
+      "exact_observed_cov": -0.0675,
+      "excess_risk": 0.002085891820957461,
+      "exact_excess_risk": 0.002025
+    },
+    {
+      "q": 0.5,
+      "r": 0.5,
+      "latent_cov": -0.00016559574838540951,
+      "exact_latent_cov": 0.0,
+      "observed_cov": -0.04501275945774095,
+      "exact_observed_cov": -0.045,
+      "excess_risk": 0.008206737045572052,
+      "exact_excess_risk": 0.0081
+    },
+    {
+      "q": 0.5,
+      "r": 1,
+      "latent_cov": 0.04464179678375533,
+      "exact_latent_cov": 0.045,
+      "observed_cov": -0.0002483668803007906,
+      "exact_observed_cov": 0.0,
+      "excess_risk": 0.032553287705772704,
+      "exact_excess_risk": 0.0324
+    },
+    {
+      "q": 0.75,
+      "r": 0,
+      "latent_cov": -0.06740074407645852,
+      "exact_latent_cov": -0.0675,
+      "observed_cov": -0.0897771520351811,
+      "exact_observed_cov": -0.09,
+      "excess_risk": 0.0,
+      "exact_excess_risk": 0.0
+    },
+    {
+      "q": 0.75,
+      "r": 0.25,
+      "latent_cov": -0.04500618874817071,
+      "exact_latent_cov": -0.045,
+      "observed_cov": -0.06739495574646102,
+      "exact_observed_cov": -0.0675,
+      "excess_risk": 0.002085891820957461,
+      "exact_excess_risk": 0.002025
+    },
+    {
+      "q": 0.75,
+      "r": 0.5,
+      "latent_cov": -0.022611633419882912,
+      "exact_latent_cov": -0.0225,
+      "observed_cov": -0.04501275945774095,
+      "exact_observed_cov": -0.045,
+      "excess_risk": 0.008206737045572052,
+      "exact_excess_risk": 0.0081
+    },
+    {
+      "q": 0.75,
+      "r": 1,
+      "latent_cov": 0.02217747723669269,
+      "exact_latent_cov": 0.0225,
+      "observed_cov": -0.0002483668803007906,
+      "exact_observed_cov": 0.0,
+      "excess_risk": 0.032553287705772704,
+      "exact_excess_risk": 0.0324
+    },
+    {
+      "q": 1,
+      "r": 0,
+      "latent_cov": -0.0897771520351811,
+      "exact_latent_cov": -0.09,
+      "observed_cov": -0.0897771520351811,
+      "exact_observed_cov": -0.09,
+      "excess_risk": 0.0,
+      "exact_excess_risk": 0.0
+    },
+    {
+      "q": 1,
+      "r": 0.25,
+      "latent_cov": -0.06739495574646102,
+      "exact_latent_cov": -0.0675,
+      "observed_cov": -0.06739495574646102,
+      "exact_observed_cov": -0.0675,
+      "excess_risk": 0.002085891820957461,
+      "exact_excess_risk": 0.002025
+    },
+    {
+      "q": 1,
+      "r": 0.5,
+      "latent_cov": -0.04501275945774095,
+      "exact_latent_cov": -0.045,
+      "observed_cov": -0.04501275945774095,
+      "exact_observed_cov": -0.045,
+      "excess_risk": 0.008206737045572052,
+      "exact_excess_risk": 0.0081
+    },
+    {
+      "q": 1,
+      "r": 1,
+      "latent_cov": -0.0002483668803007906,
+      "exact_latent_cov": 0.0,
+      "observed_cov": -0.0002483668803007906,
+      "exact_observed_cov": 0.0,
+      "excess_risk": 0.032553287705772704,
+      "exact_excess_risk": 0.0324
+    }
+  ],
+  "status": "all passed",
+  "note": "Monte Carlo checks corroborate but do not replace proofs."
+}
