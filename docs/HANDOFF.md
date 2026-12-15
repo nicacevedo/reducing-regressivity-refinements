@@ -132,3 +132,21 @@ Branch `research/closure-stage2-2026-12-15` (local; push pending author decision
 3. `sbatch --export=ALL,ORIG_ROOT=…,PROTOCOL=…,ORIGIN=heldout_primary,PRIV_OUT=…,REPO=… research/closure_stage2_execution_2026-12-15/track_p_one_origin.sbatch`
 4. `sbatch --dependency=afterok:<jobid> --export=ALL,…,STAGE2_CODE=…,AGG_OUT=… …/track_p_posthoc.sbatch`
 5. Apply the R9 QC gate; only then run more origins and seeds.
+
+## Branch and push ledger (updated 2026-12-15)
+
+Each branch stacks on the previous one. None is merged into `main` (`d8bac28`). "Pushed" means the head was confirmed on GitHub with `git ls-remote`.
+
+| Branch | Head | Base | Content | Remote |
+|---|---|---|---|---|
+| `review/consolidation-2026-12-14` | `abee3c4` | `main` | PR #16 (draft): clarifications, protocol v0.1, evidence status | pushed (PR #16 open) |
+| `research/canonical-data-map-2026-12-14` | `ada1fab` | `abee3c4` | Canonical data map; v1 Table 6/path recomputation | pushed by the owner (authorized 2026-12-14) |
+| `review/closure-package-2026-12-14` | `dae0bc3` | `ada1fab` | Review of assessments and the stage I package; dCor/N1/N8 checks | pushed by the owner |
+| `research/closure-stage2-2026-12-15` | see `git log` | `dae0bc3` | Stage I + II packages (verbatim), corrections, W01/W02/mechanism execution, Track P code (gated), protocol v0.3 | push authorized by the owner 2026-12-15; pending |
+
+Not in Git by design:
+
+- **Private, under the owner's scratch area:** prediction manifests, the stable sale map and Track P smoke outputs.
+- **Untracked `reviews/`:** the two package zips (sha256 recorded in commits `ed76271` and `234a1b1`).
+
+No pull request has been opened for the last three branches; `gh` is not installed. Open a PR by comparing each branch with its base on GitHub.
