@@ -1,0 +1,9 @@
+{
+  "source": "IAAO Standard on Ratio Studies, approved September 2026, Table 10.1 and Appendix E.6/E.7, ISBN 978-0-88329-208-2",
+  "url": "https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf",
+  "input": "54 displayed raw AV/SP pairs manually transcribed for local arithmetic, not redistributed in package",
+  "confidence": 0.90,
+  "R6": {"counts":[13,14,14,13],"point":51.4307210407353,"lower":30.976620706853048,"upper":71.88482137461756,"printed":[51.43,30.98,71.88],"decision":"outside_progressive"},
+  "R7": {"counts":[14,13,13,14],"point":48.53029194263422,"lower":29.51968139057664,"upper":67.5409024946918,"printed":[48.53,29.52,67.54],"decision":"outside_progressive"},
+  "limitations":"Mutable endpoint intermittently returned older or inaccessible screenshot pages; final E.3/E.7 pages verified visually and final text verified. Local PDF hash and independent transcription required before canonical adoption."
+}

@@ -1,0 +1,26 @@
+% Proposed fragments; not an authoritative v1 edit. Verify citation keys against v43.
+% Integrate minimally after W01/W02 and canonical verification. No future results assumed.
+% Section 2.3 / Table 1 note (cite approved September 2026 IAAO):
+The September 2026 IAAO Standard adopts the VEI as the preferred vertical-equity measure, with an acceptance range of $[-10\%,10\%]$ and a statistical testing procedure for estimates outside that range. The MKI remains a complementary distributional diagnostic; its reference band used here is not an adopted compliance range. We distinguish the historical metric implementation from the approved-standard calculation, and interpret both alongside valuation level, dispersion, and the full ratio profile. These evaluations do not establish compliance for the assessment roll.
+
+% Section 3.4 / Appendix C (the population and fixed-projection version):
+Let $G(f)=\|(I-\Pi_{\rm aff})\mathbb E[f(X)\mid Y]\|_2^2$ denote the unnormalized nonlinear conditional-mean component. For an affine correction $g=a+bf$, linearity gives $G(g)=b^2G(f)$ and $1+\beta_{\log}(g)=b(1+\beta_{\log}(f))$. Thus positive expansion toward first-order neutrality amplifies the unnormalized nonlinear component whenever $b>1$ and $G(f)>0$. This describes affine correction, including the idealized Direct optimum under the stated closure conditions, rather than an exact property of every trained boosted model. The signed cross-fitted estimate is not generally a squared norm; we retain the historical estimator and use an affine-preserving sensitivity to separate affine amplification from changes in prediction direction.
+
+% Section 2.3 or 5.6; appendix proof and selected CCAO diagnostics after local audit:
+The log-residual slope does not determine PRB. Writing $\ell=e-\log\widetilde r$, where $\widetilde r$ is the median valuation-to-sale ratio, the equal-weight value proxy satisfies $L=\log V=Y+\ell/2+\log\cosh(\ell/2)$. The PRB numerator in natural-log units is
+\[
+\operatorname{Cov}(e,Y)+\tfrac12\operatorname{Var}(e)
++\operatorname{Cov}(\ell,\log\cosh(\ell/2))
++\operatorname{Cov}(\exp(\ell)-1-\ell,L).
+\]
+Multiplication by $\log 2/\operatorname{Var}(L)$ recovers PRB. The last term is a property of the joint error--value distribution, not necessarily negative merely because the exponential remainder is nonnegative. This separation clarifies why reducing first-order log dependence can leave appreciable price-related bias.
+
+% Optional appendix, after independent proof review:
+For a moment-matched jointly Gaussian $(Y,e)$ reference, put $B=\operatorname{Var}(Y)$, $v=\operatorname{Var}(e)$, $C=\operatorname{Cov}(e,Y)$ and $H(\ell)=\log\cosh(\ell/2)$. Then
+\[
+\mathrm{PRB}_{\rm G}=\log(2)\frac{e^{v/2}(C+v/2)+\operatorname{Cov}(\cosh\ell,H(\ell))}{B+C+v/4+\operatorname{Var}(H(\ell))}.
+\]
+For $v>0$ and a feasible $C=-v/2$, the numerator is positive. The Gaussian reference is a diagnostic, not a distributional assumption for observed valuations. Differences from the reference characterize the inadequacy of second-moment information alone, without identifying the causal source of those differences.
+
+% Section 4.3, conditional on execution and exact dates:
+% Describe chronological training, calibration, matching, selection and evaluation blocks, same-generator scores, and frozen maps. Report exact M match and realized V/E slopes. Do not claim an exact test-slope comparison. Insert empirical results only after signed-off Track P run.
