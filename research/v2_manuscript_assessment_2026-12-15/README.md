@@ -148,3 +148,33 @@ The ordering Surrogate < affine ≈ Direct < custom-zero in the lowest bin persi
 - Minima over 82-point grids on inspected cohorts are optimistic.
 - The township is used as an approximate ratio-study stratum. The standard's stratification is not reproduced, and the COD range applies to final values, not research model values.
 - ΔNL and the historical normalised gap are not recomputed here; they need the original spline estimator.
+
+## Addendum: tables and figure for the revised manuscript (2026-12-15)
+
+Status: executed, deterministic, aggregates only.
+
+- `profiles_export.py` writes `out/profiles_proxy_and_price.csv`: 30-bin median ratios and quartiles, binned by proxy V and by sale price. It covers the five v1 Table 6 configurations and the C-posthoc map.
+  - The export ran redundantly as Slurm jobs on several partitions. Each copy's sha256 is compared in `out/redundancy_check.txt`.
+  - The sale-price bins for the j = 2 quadruple equal `profiles_recomputed.csv` and the archived P0 bins.
+- `make_profile_figure.py` writes `out/tex/profiles_proxy_and_price.pdf`, the revised Figure 2.
+- `make_manuscript_tables.py` writes `out/tex/*.tex`. Every number is read from committed aggregates.
+  - It asserts agreement with the v1 cells in the W02 trace for COD, PRB, PRD, VEI and R²_P.
+  - The one corrected cell is v1 Table 5, 2025, Surrogate ρ ≈ 10.48, MKI 0.948 → 0.967 (R27).
+
+The manuscript text that uses these files is a private author draft and is not in Git.
+
+## Addendum: tuning-provenance check (release gate 3)
+
+Read-only inspection of the original project's archived search outputs. These are git-ignored local files, identified here by sha256:
+
+| File | sha256 |
+|---|---|
+| `output/robust_rolling_origin_cv_v2/frozen_baseline.json` | `2c7eaca5…5e1b` |
+| `baseline_lgbm_search_metadata.json` | `fd3fb5d7…b8d5` |
+| `baseline_lgbm_search_summary.csv` | `0c42f006…e9ee` |
+
+Findings:
+- **Search.** The protocol is `paper_v6_seven_fold_expanding_15mo` (split `3d464d4a611b131b`, the paper's split). It scored 24 candidates (20 random trials plus defaults) by `mean_validation_RMSE_price`, with 7/7 folds completed for the winner.
+- **Winner.** `407d47775760c14d`: 994 trees, learning rate 0.0443, 573 leaves, `colsample_bytree` 0.5410. The summary has no held-out or 2025 columns.
+- **Consistency with v1.** The v1 claim (tuned on the seven development folds by price-scale RMSE) is consistent with these records.
+- **Caveat.** `best_lgbm_baseline_configs.yaml` in the original project also records earlier baselines (500/1472/1025 trees) chosen with rules that include test-sample RMSE (`test_best_r2`). They were not used for the 994-tree paths. The search *space* of the later search cannot be certified as unaffected by that earlier exposure.

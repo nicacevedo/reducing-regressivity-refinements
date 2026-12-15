@@ -1,0 +1,7 @@
+profiles_export.py redundancy check (2026-12-15)
+33145254             ou_sloan_batch        node1326  COMPLETED   00:00:06 
+33146157      sched_mit_sloan_batch         node964  COMPLETED   00:00:09 
+aeba38c45d9d1e4dff4975a905fff93fe1ece1a142ead4c52441e2d930fc4e65  profiles_ou_sloan_batch.csv
+aeba38c45d9d1e4dff4975a905fff93fe1ece1a142ead4c52441e2d930fc4e65  profiles_sched_mit_sloan_batch.csv
+aeba38c45d9d1e4dff4975a905fff93fe1ece1a142ead4c52441e2d930fc4e65  out/profiles_proxy_and_price.csv
+Jobs 33145259 (mit_normal) and 33145260 (mit_preemptable) were cancelled after waiting on priority; not run.
