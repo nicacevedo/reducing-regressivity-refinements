@@ -1,0 +1,8 @@
+{
+  "cases": 100,
+  "ridge_independent_normal_equations_max_abs": 8.43769498715119e-15,
+  "finite_population_batch_identity_max_abs": 2.220446049250313e-16,
+  "finite_population_unbiased_square_max_abs": 3.3306690738754696e-16,
+  "diagonal_majorization_max_violation": 0.0,
+  "risk_decomposition_max_abs": 1.7763568394002499e-15
+}

@@ -1,0 +1,7 @@
+sample,anchor,baseline_beta,corrected_beta,baseline_vei_pct,corrected_vei_pct,noise_share_break_even_pct
+held_out,D1,-0.1474,-0.0106,-26.17,14.77,7.9
+held_out,D2,-0.1474,-0.005,-26.17,16.44,7.62
+held_out,bmax,-0.1474,0.0309,-26.17,26.82,5.825
+2025,D1,-0.1612,-0.0266,-28.41,11.37,9.39
+2025,D2,-0.1612,-0.0211,-28.41,12.97,9.115
+2025,bmax,-0.1612,0.0142,-28.41,23.74,7.350000000000001

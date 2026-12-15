@@ -1,0 +1,34 @@
+% Candidate insertion text for published arXiv:2611.27009v1, not a complete manuscript.
+% Check references, notation, labels and final standard against archived source before merge.
+% E01: qualify abstract and discussion, retain existing numeric headline.
+The price-scale accuracy comparisons use direct exponentiation of the log predictions; the corresponding log-scale costs and the sensitivity to retransformation conventions are reported separately. Reductions in sale-based vertical-equity diagnostics do not by themselves establish changes in latent market-value equity or tax liabilities.
+
+% E03: Section 2.3 and Appendix A.2, after version and metric audit.
+The September 2026 revision of the IAAO Standard on Ratio Studies identifies the VEI as the preferred vertical-equity measure. We distinguish the historical metric and selection protocol used in our experiments from the currently adopted reference guidance. The ratios reported here describe research-model predictions and are not formal findings of assessment compliance.
+
+% E07: Appendix B, following Bayes identity.
+For any square-integrable predictor $f$, let $e=f(X)-Y$ and $B=\operatorname{Var}(Y)>0$. Define $R^2_{\log}=1-\mathbb E[e^2]/B$. Then
+\begin{equation}
+\beta_{\log}=-(1-R^2_{\log})+\frac{\operatorname{Cov}(e,f(X))+(\mathbb E[e])^2}{B}.
+\end{equation}
+For the conditional-mean predictor the second term vanishes. Thus, for nested information sets $\mathcal I_0\subseteq\mathcal I_1$ and their conditional means $m_0,m_1$, the reduction in squared-error risk equals $\mathbb E[(m_1-m_0)^2]$, and the increase in $\beta_{\log}$ equals the gain in $R^2_{\log}$. These identities do not imply a corresponding monotone change in PRB or VEI for arbitrary fitted predictors.
+
+% E05: Appendix C.1; preliminary theorem, verify priority and proof before merge.
+The fixed-space characterization extends to a possibly nonconvex hypothesis class closed under intercept shifts and strictly positive rescaling. Suppose a nonconstant global squared-error minimizer $f_0$ exists, and write $A=\operatorname{Var}(f_0(X))>0$, $B=\operatorname{Var}(Y)$ and $\mu=\mathbb E[Y]$. For the Direct objective, a global minimizer is
+\begin{equation}
+f_\rho=\mu+\frac{2+\rho B}{2+\rho A}(f_0-\mu).
+\end{equation}
+Indeed, the intercept and scaling optimality conditions give $\mathbb E[f_0]=\mu$ and $\operatorname{Cov}(f_0,Y)=A$. For any attainable positive covariance $k$, global optimality and scaling closure imply that the smallest prediction variance is $k^2/A$, attained by rescaling $f_0$. Minimizing $B+k^2/A-2k+(\rho/2)(k-B)^2$ yields the formula. Nonpositive covariances give an objective at least $B+\rho B^2/2$, strictly above the objective of the best positive-covariance rescaling (even if constants themselves are not in the class). This is an ideal global-optimization statement; it does not establish equivalence for a finite stagewise boosting procedure or a different predictive loss.
+
+% E06: Section 3.3 and Appendix C.2, use manuscript's Surrogate coefficient convention.
+Let $m(x)=\mathbb E[Y\mid X=x]$, $a(x)=m(x)-\mu$, $v(x)=\operatorname{Var}(Y\mid X=x)$ and $k_3(x)=\mathbb E[(Y-m(x))^3\mid X=x]$. Under finite fourth moments, the population Surrogate minimizer satisfies
+\begin{equation}
+f_\rho(x)-m(x)=\frac{\rho[2a(x)v(x)+k_3(x)]}{1+\rho[a(x)^2+v(x)]}.
+\end{equation}
+Its residual--outcome covariance is $-\mathbb E[v(X)]+\mathbb E[a(X)(f_\rho(X)-m(X))]$. Conditional symmetry implies that this signed covariance is nondecreasing in $\rho$, not that its magnitude decreases monotonically. Conditional skewness can reverse even the signed direction. These are population mechanisms, not guarantees about finite fitted models.
+
+% E11/E15: Section 6.1, Appendix B. Derived from published Table 16, not new fitted results.
+Under the illustrative model $Y=V+U$, $\mathbb E[U\mid X]=0$ and $\operatorname{Cov}(V,U)=0$, define $\kappa=\operatorname{Var}(U)/\operatorname{Var}(Y)$. The latent residual--value covariance divided by $\operatorname{Var}(Y)$ equals $\beta_{\log}+\kappa$. If a correction increases the observed slope from $\beta_0$ to $\beta_1$, it reduces the magnitude of latent covariance if and only if $\kappa<-(\beta_0+\beta_1)/2$. For the held-out D1-root spread correction in Table 16, this threshold is approximately 7.90\%; for 2025 it is 9.39\%. These are sensitivity thresholds, not estimates of transaction-noise shares. The assumptions, the latent estimand and the criterion of zero latent covariance require separate justification.
+
+% E17: conditional future appendix; do not imply neural experiments were performed.
+With fixed globally centered $c_i$ and $Z_i=e_ic_i$, a uniform batch of size $b$ without replacement satisfies $\mathbb E[(\overline Z_b)^2]=C^2+\gamma_b\operatorname{Var}_n(Z)$, where $\gamma_b=(n-b)/(b(n-1))$. Thus the naive squared batch moment adds an outcome-dependent second-moment term to the expected Direct objective. This term can dominate the expected penalty close to covariance neutrality. Global covariance-gradient evaluation avoids this change of objective.

@@ -1,0 +1,67 @@
+{
+  "source": "IAAO September 2026 Standard on Ratio Studies, Table 10.1, Appendix E.6, extracted text; screenshot endpoint inconsistent",
+  "results": {
+    "R6": {
+      "method": "R6",
+      "n": 54,
+      "counts": [
+        13,
+        14,
+        14,
+        13
+      ],
+      "median": 0.8677770843085245,
+      "group_medians": [
+        0.7171631205673759,
+        0.858830526659514,
+        0.7545304232804233,
+        1.1634671320535195
+      ],
+      "vei_pct": 51.4307210407353,
+      "approx_interval_pct": [
+        30.976620706853048,
+        71.88482137461756
+      ],
+      "point_within_band": false,
+      "illustrative_test_outcome": "outside_band_progressive",
+      "boundary_ties": [],
+      "published_reference_pct": [
+        51.43,
+        30.98,
+        71.88
+      ],
+      "max_absolute_difference_pp": 0.004821374617563379
+    },
+    "R7": {
+      "method": "R7",
+      "n": 54,
+      "counts": [
+        14,
+        13,
+        13,
+        14
+      ],
+      "median": 0.8677770843085245,
+      "group_medians": [
+        0.7279747001253766,
+        0.8619909502262444,
+        0.7537037037037037,
+        1.1491094525515826
+      ],
+      "vei_pct": 48.53029194263422,
+      "approx_interval_pct": [
+        29.519681390576647,
+        67.54090249469179
+      ],
+      "point_within_band": false,
+      "illustrative_test_outcome": "outside_band_progressive",
+      "boundary_ties": [],
+      "published_reference_pct": [
+        48.53,
+        29.52,
+        67.54
+      ],
+      "max_absolute_difference_pp": 0.0009024946917861598
+    }
+  }
+}
