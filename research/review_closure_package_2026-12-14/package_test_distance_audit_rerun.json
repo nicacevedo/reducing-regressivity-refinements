@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "paired_cases": 72,
+  "max_abs_error": 1.1199374760906267e-14,
+  "scope": "biased exponent-one univariate estimator; direct n\u00b2 parity on small fixed/random tied vectors; no CCAO or historical dcor-package test"
+}

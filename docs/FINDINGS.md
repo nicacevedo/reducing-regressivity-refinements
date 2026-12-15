@@ -87,6 +87,9 @@ Run record: [research/canonical_data_map_2026-12-14](../research/canonical_data_
 | R14 | Own-variance ΔNL normalization understates the gap by up to ~36% relative to a common ρ = 0 denominator. No raw gap is negative on CCAO (0/1,508) | Second-pass (ii) quantified; C3 does not bind here |
 | R15 | Authors' unpublished second-order post-hoc of the ρ = 0 fit (b = 1.13, c = −0.06) re-derived exactly: held-out ΔNL 0.082 vs Surrogate ρ = 2.56 0.091; log-RMSE 0.2971 vs 0.3094. **Most of that RMSE gap is level** (residual SD 0.2960 vs 0.2980). At near-matched development slope the map realizes less test PRB correction (−0.049 vs −0.020) | Exploratory; post-hoc chosen points; grid edge; neither dominates |
 | R16 | Extract composition: 48,212 sales from 2016 come from a file matching CCAO's public 2025 release. The outlier filter column is populated with a comparable flag rate | v1 §4.1 "provided directly by CCAO" needs a qualifier |
+| R17 | Correction to R13: non-orthogonality dominates β ≠ −MSE/B (held-out Cov(e,f)/B +0.0155 vs mean²/B +0.0068; 2025 −0.0085 vs +0.0022) | Reproduced arithmetic on arrays; review 2026-12-14 |
+| R18 | Exact PRB proxy decomposition (package N8) closes 12/12. The ratio-convexity remainder adds ≈ −0.02 to PRB for every method; at quadratic and Surrogate ρ = 2.56 (held-out) the linear term is positive | Prediction-only; explains β/PRB divergence |
+| R19 | dCor(e, Y): 1,508/1,508 canonical path values reproduced (≤ 1.1e-11). Affine law N1 exact for affine maps (residual = spline extrapolation, ~3e-7). Trained Direct's G departs from b_eff² (held-out 1.070 vs 1.058 at ρ = 1.677). Surrogate G below baseline only for ρ ≈ 0.1–9 | Prediction-only; b_eff from test slopes is descriptive |
 
 ## Scientific direction
 

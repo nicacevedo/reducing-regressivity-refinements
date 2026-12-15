@@ -90,3 +90,17 @@ Still open:
 3. Whether the October 2026 `extra_corrections` results should enter v2, given §3.
 4. Whether the 2016 public-release rows should be disclosed as such in v1 §4.1. This is wording only. The loader filters on `sv_is_outlier`, which is populated for every 2016 row, and its 2016 flag rate (6.2%) is in line with 2017–2025 (5.6–6.5%). Only the free-text `sv_outlier_reason` and `sv_review_json` are null.
 5. Archival of the unpushed history.
+
+## 6. Corrections after external review (2026-12-14; earlier text kept)
+
+Source: [review of closure proposals](reviews/2026-12-14_review_of_closure_proposals.md) and [its evidence](../research/review_closure_package_2026-12-14/README.md).
+
+- **§2, T10/R13 row.** The failure of β = −MSE/Var(Y) is mainly **residual–prediction non-orthogonality**, not the mean residual:
+  - held-out: Cov(e,f)/B = +0.0155 vs mean²/B = +0.0068;
+  - 2025: −0.0085 vs +0.0022.
+
+  The corrected noise thresholds are unchanged, and they remain hypothetical sensitivity values, not noise estimates.
+- **§2, C3 row.** "min 0.065" is the minimum *normalized* ΔNL_raw; the minimum unnormalized G is 0.00592.
+- **§5 item 4.** The 2016 provenance is *not yet* wording-only. Full-file identity, duplicate/append integrity, schema, eligibility and feature-vintage consistency remain to be checked.
+- **R12 wording.** v1's tie rule gives the *lowest* MKI among tie orders. "More conservative" depends on the reference band and should not be used.
+- **W02 status.** The dCor gap is closed: 1,508/1,508 values reproduce to ≤ 1.1e-11.
