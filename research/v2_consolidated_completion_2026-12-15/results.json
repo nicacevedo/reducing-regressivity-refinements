@@ -1,0 +1,4424 @@
+{
+  "joint": [
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "point",
+      "n_joint_nonbudget": 5,
+      "n_at_2": 0,
+      "n_at_3": 4,
+      "best": {
+        "rho": 18.420699693267164,
+        "config_id": "745f6c212471d3be",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 2.214086307169816,
+            "vei": -7.833295452981041,
+            "prb": -0.03274857994348241,
+            "cod_change": 0.5222742888146428,
+            "median": 0.954714736806509,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 1.6420365107353785,
+            "vei": -9.113693276338324,
+            "prb": -0.04195701361450409,
+            "cod_change": 0.23377620896434337,
+            "median": 0.9865720477867591,
+            "pass": true
+          }
+        ],
+        "worst_cost": 2.214086307169816
+      }
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "n_joint_nonbudget": 9,
+      "n_at_2": 3,
+      "n_at_3": 8,
+      "best": {
+        "rho": 10.481131341546853,
+        "config_id": "c4e386c3295790e0",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 1.4927745599524034,
+            "vei": -10.491046129642976,
+            "prb": -0.03986255886116966,
+            "cod_change": 0.33143629269117625,
+            "median": 0.953158401151625,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 0.7699044057736026,
+            "vei": -11.918165376473569,
+            "prb": -0.04887244491940377,
+            "cod_change": 0.06896767940743231,
+            "median": 0.9781338178652249,
+            "pass": true
+          }
+        ],
+        "worst_cost": 1.4927745599524034
+      }
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "point",
+      "n_joint_nonbudget": 5,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 18.420699693267164,
+        "config_id": "745f6c212471d3be",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 3.3663673199315403,
+            "vei": -7.833295452981041,
+            "prb": -0.03274857994348241,
+            "cod_change": 0.5222742888146428,
+            "median": 0.9937407986713003,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 2.375760234254609,
+            "vei": -9.113693276338324,
+            "prb": -0.04195701361450409,
+            "cod_change": 0.23377620896434337,
+            "median": 0.9906050245585986,
+            "pass": true
+          }
+        ],
+        "worst_cost": 3.3663673199315403
+      }
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "n_joint_nonbudget": 9,
+      "n_at_2": 0,
+      "n_at_3": 2,
+      "best": {
+        "rho": 10.481131341546853,
+        "config_id": "c4e386c3295790e0",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 2.6153880996411027,
+            "vei": -10.491046129642976,
+            "prb": -0.03986255886116966,
+            "cod_change": 0.33143629269117625,
+            "median": 0.9922810176562179,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 1.4294511119800513,
+            "vei": -11.918165376473569,
+            "prb": -0.04887244491940377,
+            "cod_change": 0.06896767940743231,
+            "median": 0.9890013698682113,
+            "pass": true
+          }
+        ],
+        "worst_cost": 2.6153880996411027
+      }
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "point",
+      "n_joint_nonbudget": 5,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 18.420699693267164,
+        "config_id": "745f6c212471d3be",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 3.199204374419118,
+            "vei": -7.833295452981041,
+            "prb": -0.03274857994348241,
+            "cod_change": 0.5222742888146428,
+            "median": 1,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 2.126444428918206,
+            "vei": -9.113693276338324,
+            "prb": -0.04195701361450409,
+            "cod_change": 0.23377620896434337,
+            "median": 1,
+            "pass": true
+          }
+        ],
+        "worst_cost": 3.199204374419118
+      }
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "n_joint_nonbudget": 9,
+      "n_at_2": 0,
+      "n_at_3": 2,
+      "best": {
+        "rho": 10.481131341546853,
+        "config_id": "c4e386c3295790e0",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 2.462257024772452,
+            "vei": -10.491046129642976,
+            "prb": -0.03986255886116966,
+            "cod_change": 0.33143629269117625,
+            "median": 1,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 1.2047418187673964,
+            "vei": -11.918165376473569,
+            "prb": -0.04887244491940377,
+            "cod_change": 0.06896767940743231,
+            "median": 1,
+            "pass": true
+          }
+        ],
+        "worst_cost": 2.462257024772452
+      }
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "n_joint_nonbudget": 15,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 2.2229964825261943,
+        "config_id": "b521ee0965e93958",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 6.020028063016825,
+            "vei": -6.6041337135914455,
+            "prb": -0.023291613301203856,
+            "cod_change": -0.15154419022846355,
+            "median": 0.928188628702092,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 3.832913312632158,
+            "vei": -8.230841688462963,
+            "prb": -0.037060850906464986,
+            "cod_change": -0.34815937151125453,
+            "median": 0.9488039170182203,
+            "pass": true
+          }
+        ],
+        "worst_cost": 6.020028063016825
+      }
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "n_joint_nonbudget": 17,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 1.6768329368110082,
+        "config_id": "0dfc699f59228dd9",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 5.0480337909978745,
+            "vei": -8.948077635544843,
+            "prb": -0.0325562408225817,
+            "cod_change": -0.1834657339026684,
+            "median": 0.9257540922132255,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 3.221404993911192,
+            "vei": -11.82102276191933,
+            "prb": -0.04851747013156195,
+            "cod_change": -0.30659271015274214,
+            "median": 0.9478076700339503,
+            "pass": true
+          }
+        ],
+        "worst_cost": 5.0480337909978745
+      }
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "n_joint_nonbudget": 15,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 2.2229964825261943,
+        "config_id": "b521ee0965e93958",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 4.612722976880734,
+            "vei": -6.6041337135914455,
+            "prb": -0.023291613301203856,
+            "cod_change": -0.15154419022846355,
+            "median": 1.0039647925334618,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 3.0525123386253794,
+            "vei": -8.230841688462963,
+            "prb": -0.037060850906464986,
+            "cod_change": -0.34815937151125453,
+            "median": 0.9970051946047439,
+            "pass": true
+          }
+        ],
+        "worst_cost": 4.612722976880734
+      }
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "n_joint_nonbudget": 17,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 1.6768329368110082,
+        "config_id": "0dfc699f59228dd9",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 3.679983137582221,
+            "vei": -8.948077635544843,
+            "prb": -0.0325562408225817,
+            "cod_change": -0.1834657339026684,
+            "median": 1.000328238147194,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 2.617625215398678,
+            "vei": -11.82102276191933,
+            "prb": -0.04851747013156195,
+            "cod_change": -0.30659271015274214,
+            "median": 0.9928545913866164,
+            "pass": true
+          }
+        ],
+        "worst_cost": 3.679983137582221
+      }
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "n_joint_nonbudget": 15,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 2.2229964825261943,
+        "config_id": "b521ee0965e93958",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 4.428875121835785,
+            "vei": -6.6041337135914455,
+            "prb": -0.023291613301203856,
+            "cod_change": -0.15154419022846355,
+            "median": 1,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 2.7503319030515394,
+            "vei": -8.230841688462963,
+            "prb": -0.037060850906464986,
+            "cod_change": -0.34815937151125453,
+            "median": 1,
+            "pass": true
+          }
+        ],
+        "worst_cost": 4.428875121835785
+      }
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "n_joint_nonbudget": 17,
+      "n_at_2": 0,
+      "n_at_3": 0,
+      "best": {
+        "rho": 1.6768329368110082,
+        "config_id": "0dfc699f59228dd9",
+        "cohort": [
+          {
+            "evaluation": "heldout",
+            "rmse_change": 3.488630522393321,
+            "vei": -8.948077635544843,
+            "prb": -0.0325562408225817,
+            "cod_change": -0.1834657339026684,
+            "median": 1,
+            "pass": true
+          },
+          {
+            "evaluation": "forward_2025",
+            "rmse_change": 2.3436168380462474,
+            "vei": -11.82102276191933,
+            "prb": -0.04851747013156195,
+            "cod_change": -0.30659271015274214,
+            "median": 1,
+            "pass": true
+          }
+        ],
+        "worst_cost": 3.488630522393321
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 18.420699693267164,
+      "config_id": "745f6c212471d3be",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.214086307169816,
+          "vei": -7.833295452981041,
+          "prb": -0.03274857994348241,
+          "cod_change": 0.5222742888146428,
+          "median": 0.954714736806509,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.6420365107353785,
+          "vei": -9.113693276338324,
+          "prb": -0.04195701361450409,
+          "cod_change": 0.23377620896434337,
+          "median": 0.9865720477867591,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.214086307169816
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 21.209508879201906,
+      "config_id": "7d4d40e7e7c537aa",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.7991600366990665,
+          "vei": -7.149312393028747,
+          "prb": -0.030378519018446893,
+          "cod_change": 0.64979795492577,
+          "median": 0.9553253029451215,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.7079149764396062,
+          "vei": -9.048549369794165,
+          "prb": -0.042141807618480055,
+          "cod_change": 0.2731184313709285,
+          "median": 0.9891290976012125,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.7991600366990665
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 24.420530945486497,
+      "config_id": "d52756ea016a7758",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.8261363115804405,
+          "vei": -7.647606506091768,
+          "prb": -0.03194744210870214,
+          "cod_change": 0.6629579228462532,
+          "median": 0.9580952780448952,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.9926238111737327,
+          "vei": -8.99029214850011,
+          "prb": -0.042610021161476164,
+          "cod_change": 0.3545685182625,
+          "median": 0.9880256190497877,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.8261363115804405
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 28.11768697974231,
+      "config_id": "8f5537b0a286ba10",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.946713264494849,
+          "vei": -5.874287536595171,
+          "prb": -0.03047814687466224,
+          "cod_change": 0.7588098018905818,
+          "median": 0.9591692630772853,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.2282783084294877,
+          "vei": -8.9181792300125,
+          "prb": -0.040337464109214904,
+          "cod_change": 0.38057418797112774,
+          "median": 0.985278803745525,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.946713264494849
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 32.374575428176435,
+      "config_id": "f202a7efdcba3544",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.7264433083141535,
+          "vei": -4.691073967562882,
+          "prb": -0.0270390787010703,
+          "cod_change": 0.9291601685693074,
+          "median": 0.9574251509512741,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.742679388976521,
+          "vei": -8.497234896231424,
+          "prb": -0.039166053413016,
+          "cod_change": 0.5258826558427039,
+          "median": 0.9836466227808922,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.7264433083141535
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 10.481131341546853,
+      "config_id": "c4e386c3295790e0",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 1.4927745599524034,
+          "vei": -10.491046129642976,
+          "prb": -0.03986255886116966,
+          "cod_change": 0.33143629269117625,
+          "median": 0.953158401151625,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 0.7699044057736026,
+          "vei": -11.918165376473569,
+          "prb": -0.04887244491940377,
+          "cod_change": 0.06896767940743231,
+          "median": 0.9781338178652249,
+          "pass": true
+        }
+      ],
+      "worst_cost": 1.4927745599524034
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 12.067926406393289,
+      "config_id": "a4b47921cd7c979f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 1.7244420413737416,
+          "vei": -8.562411011707844,
+          "prb": -0.035154294311197,
+          "cod_change": 0.3668390999912816,
+          "median": 0.9537252171337032,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.0839459450120659,
+          "vei": -11.894791076985957,
+          "prb": -0.04893818205773324,
+          "cod_change": 0.12049709622884563,
+          "median": 0.9837354310211863,
+          "pass": true
+        }
+      ],
+      "worst_cost": 1.7244420413737416
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 13.894954943731374,
+      "config_id": "5da9d3438fdf20ee",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 1.9994023581474618,
+          "vei": -8.54908919856971,
+          "prb": -0.03468531622498277,
+          "cod_change": 0.4538063469041269,
+          "median": 0.9550997532624568,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.0766738526521324,
+          "vei": -11.2395090371882,
+          "prb": -0.04726128288250454,
+          "cod_change": 0.15081436198804,
+          "median": 0.9822452583118799,
+          "pass": true
+        }
+      ],
+      "worst_cost": 1.9994023581474618
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 15.998587196060573,
+      "config_id": "3a512099cde50ef3",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.0281730673613607,
+          "vei": -8.097958927003079,
+          "prb": -0.032136472928372524,
+          "cod_change": 0.4773404120064342,
+          "median": 0.9570813540723598,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.5323783740350594,
+          "vei": -10.532218418333725,
+          "prb": -0.04547190462039203,
+          "cod_change": 0.25000515863364825,
+          "median": 0.9802608876061849,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.0281730673613607
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 18.420699693267164,
+      "config_id": "745f6c212471d3be",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.214086307169816,
+          "vei": -7.833295452981041,
+          "prb": -0.03274857994348241,
+          "cod_change": 0.5222742888146428,
+          "median": 0.954714736806509,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.6420365107353785,
+          "vei": -9.113693276338324,
+          "prb": -0.04195701361450409,
+          "cod_change": 0.23377620896434337,
+          "median": 0.9865720477867591,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.214086307169816
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 21.209508879201906,
+      "config_id": "7d4d40e7e7c537aa",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.7991600366990665,
+          "vei": -7.149312393028747,
+          "prb": -0.030378519018446893,
+          "cod_change": 0.64979795492577,
+          "median": 0.9553253029451215,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.7079149764396062,
+          "vei": -9.048549369794165,
+          "prb": -0.042141807618480055,
+          "cod_change": 0.2731184313709285,
+          "median": 0.9891290976012125,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.7991600366990665
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 24.420530945486497,
+      "config_id": "d52756ea016a7758",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.8261363115804405,
+          "vei": -7.647606506091768,
+          "prb": -0.03194744210870214,
+          "cod_change": 0.6629579228462532,
+          "median": 0.9580952780448952,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.9926238111737327,
+          "vei": -8.99029214850011,
+          "prb": -0.042610021161476164,
+          "cod_change": 0.3545685182625,
+          "median": 0.9880256190497877,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.8261363115804405
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 28.11768697974231,
+      "config_id": "8f5537b0a286ba10",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.946713264494849,
+          "vei": -5.874287536595171,
+          "prb": -0.03047814687466224,
+          "cod_change": 0.7588098018905818,
+          "median": 0.9591692630772853,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.2282783084294877,
+          "vei": -8.9181792300125,
+          "prb": -0.040337464109214904,
+          "cod_change": 0.38057418797112774,
+          "median": 0.985278803745525,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.946713264494849
+    },
+    {
+      "family": "Direct",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 32.374575428176435,
+      "config_id": "f202a7efdcba3544",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.7264433083141535,
+          "vei": -4.691073967562882,
+          "prb": -0.0270390787010703,
+          "cod_change": 0.9291601685693074,
+          "median": 0.9574251509512741,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.742679388976521,
+          "vei": -8.497234896231424,
+          "prb": -0.039166053413016,
+          "cod_change": 0.5258826558427039,
+          "median": 0.9836466227808922,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.7264433083141535
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 18.420699693267164,
+      "config_id": "745f6c212471d3be",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.3663673199315403,
+          "vei": -7.833295452981041,
+          "prb": -0.03274857994348241,
+          "cod_change": 0.5222742888146428,
+          "median": 0.9937407986713003,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.375760234254609,
+          "vei": -9.113693276338324,
+          "prb": -0.04195701361450409,
+          "cod_change": 0.23377620896434337,
+          "median": 0.9906050245585986,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.3663673199315403
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 21.209508879201906,
+      "config_id": "7d4d40e7e7c537aa",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.9721827481139504,
+          "vei": -7.149312393028747,
+          "prb": -0.030378519018446893,
+          "cod_change": 0.64979795492577,
+          "median": 0.9943115137425651,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.451757432427648,
+          "vei": -9.048549369794165,
+          "prb": -0.042141807618480055,
+          "cod_change": 0.2731184313709285,
+          "median": 0.9903408950425632,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.9721827481139504
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 24.420530945486497,
+      "config_id": "d52756ea016a7758",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.143746490382538,
+          "vei": -7.647606506091768,
+          "prb": -0.03194744210870214,
+          "cod_change": 0.6629579228462532,
+          "median": 0.9940783620404455,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.735693955796159,
+          "vei": -8.99029214850011,
+          "prb": -0.042610021161476164,
+          "cod_change": 0.3545685182625,
+          "median": 0.9904506256310477,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.143746490382538
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 28.11768697974231,
+      "config_id": "8f5537b0a286ba10",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.298505256672502,
+          "vei": -5.874287536595171,
+          "prb": -0.03047814687466224,
+          "cod_change": 0.7588098018905818,
+          "median": 0.9944907218981681,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.9539710688253784,
+          "vei": -8.9181792300125,
+          "prb": -0.040337464109214904,
+          "cod_change": 0.38057418797112774,
+          "median": 0.9912261174701639,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.298505256672502
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 32.374575428176435,
+      "config_id": "f202a7efdcba3544",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.019469380554797,
+          "vei": -4.691073967562882,
+          "prb": -0.0270390787010703,
+          "cod_change": 0.9291601685693074,
+          "median": 0.9945102572362835,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.4679017282979396,
+          "vei": -8.497234896231424,
+          "prb": -0.039166053413016,
+          "cod_change": 0.5258826558427039,
+          "median": 0.9901277668672998,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.019469380554797
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 10.481131341546853,
+      "config_id": "c4e386c3295790e0",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.6153880996411027,
+          "vei": -10.491046129642976,
+          "prb": -0.03986255886116966,
+          "cod_change": 0.33143629269117625,
+          "median": 0.9922810176562179,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.4294511119800513,
+          "vei": -11.918165376473569,
+          "prb": -0.04887244491940377,
+          "cod_change": 0.06896767940743231,
+          "median": 0.9890013698682113,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.6153880996411027
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 12.067926406393289,
+      "config_id": "a4b47921cd7c979f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.850301580174741,
+          "vei": -8.562411011707844,
+          "prb": -0.035154294311197,
+          "cod_change": 0.3668390999912816,
+          "median": 0.992948345204431,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.8051014264091503,
+          "vei": -11.894791076985957,
+          "prb": -0.04893818205773324,
+          "cod_change": 0.12049709622884563,
+          "median": 0.9891208373803858,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.850301580174741
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 13.894954943731374,
+      "config_id": "5da9d3438fdf20ee",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.181418964366811,
+          "vei": -8.54908919856971,
+          "prb": -0.03468531622498277,
+          "cod_change": 0.4538063469041269,
+          "median": 0.9933894088434048,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.7918948570078808,
+          "vei": -11.2395090371882,
+          "prb": -0.04726128288250454,
+          "cod_change": 0.15081436198804,
+          "median": 0.9883981180827841,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.181418964366811
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 15.998587196060573,
+      "config_id": "3a512099cde50ef3",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.2750272816759907,
+          "vei": -8.097958927003079,
+          "prb": -0.032136472928372524,
+          "cod_change": 0.4773404120064342,
+          "median": 0.9940826556365243,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.230858802878788,
+          "vei": -10.532218418333725,
+          "prb": -0.04547190462039203,
+          "cod_change": 0.25000515863364825,
+          "median": 0.9885368913571027,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.2750272816759907
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 18.420699693267164,
+      "config_id": "745f6c212471d3be",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.3663673199315403,
+          "vei": -7.833295452981041,
+          "prb": -0.03274857994348241,
+          "cod_change": 0.5222742888146428,
+          "median": 0.9937407986713003,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.375760234254609,
+          "vei": -9.113693276338324,
+          "prb": -0.04195701361450409,
+          "cod_change": 0.23377620896434337,
+          "median": 0.9906050245585986,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.3663673199315403
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 21.209508879201906,
+      "config_id": "7d4d40e7e7c537aa",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.9721827481139504,
+          "vei": -7.149312393028747,
+          "prb": -0.030378519018446893,
+          "cod_change": 0.64979795492577,
+          "median": 0.9943115137425651,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.451757432427648,
+          "vei": -9.048549369794165,
+          "prb": -0.042141807618480055,
+          "cod_change": 0.2731184313709285,
+          "median": 0.9903408950425632,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.9721827481139504
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 24.420530945486497,
+      "config_id": "d52756ea016a7758",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.143746490382538,
+          "vei": -7.647606506091768,
+          "prb": -0.03194744210870214,
+          "cod_change": 0.6629579228462532,
+          "median": 0.9940783620404455,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.735693955796159,
+          "vei": -8.99029214850011,
+          "prb": -0.042610021161476164,
+          "cod_change": 0.3545685182625,
+          "median": 0.9904506256310477,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.143746490382538
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 28.11768697974231,
+      "config_id": "8f5537b0a286ba10",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.298505256672502,
+          "vei": -5.874287536595171,
+          "prb": -0.03047814687466224,
+          "cod_change": 0.7588098018905818,
+          "median": 0.9944907218981681,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.9539710688253784,
+          "vei": -8.9181792300125,
+          "prb": -0.040337464109214904,
+          "cod_change": 0.38057418797112774,
+          "median": 0.9912261174701639,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.298505256672502
+    },
+    {
+      "family": "Direct",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 32.374575428176435,
+      "config_id": "f202a7efdcba3544",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.019469380554797,
+          "vei": -4.691073967562882,
+          "prb": -0.0270390787010703,
+          "cod_change": 0.9291601685693074,
+          "median": 0.9945102572362835,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.4679017282979396,
+          "vei": -8.497234896231424,
+          "prb": -0.039166053413016,
+          "cod_change": 0.5258826558427039,
+          "median": 0.9901277668672998,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.019469380554797
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 18.420699693267164,
+      "config_id": "745f6c212471d3be",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.199204374419118,
+          "vei": -7.833295452981041,
+          "prb": -0.03274857994348241,
+          "cod_change": 0.5222742888146428,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.126444428918206,
+          "vei": -9.113693276338324,
+          "prb": -0.04195701361450409,
+          "cod_change": 0.23377620896434337,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.199204374419118
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 21.209508879201906,
+      "config_id": "7d4d40e7e7c537aa",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.799656073845159,
+          "vei": -7.149312393028747,
+          "prb": -0.030378519018446893,
+          "cod_change": 0.64979795492577,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.2054075014950936,
+          "vei": -9.048549369794165,
+          "prb": -0.042141807618480055,
+          "cod_change": 0.2731184313709285,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.799656073845159
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 24.420530945486497,
+      "config_id": "d52756ea016a7758",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.9724985226590626,
+          "vei": -7.647606506091768,
+          "prb": -0.03194744210870214,
+          "cod_change": 0.6629579228462532,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.486979736595929,
+          "vei": -8.99029214850011,
+          "prb": -0.042610021161476164,
+          "cod_change": 0.3545685182625,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.9724985226590626
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 28.11768697974231,
+      "config_id": "8f5537b0a286ba10",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.1241109975162615,
+          "vei": -5.874287536595171,
+          "prb": -0.03047814687466224,
+          "cod_change": 0.7588098018905818,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.6953973842942958,
+          "vei": -8.9181792300125,
+          "prb": -0.040337464109214904,
+          "cod_change": 0.38057418797112774,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.1241109975162615
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 32.374575428176435,
+      "config_id": "f202a7efdcba3544",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.843491324610416,
+          "vei": -4.691073967562882,
+          "prb": -0.0270390787010703,
+          "cod_change": 0.9291601685693074,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.220580434965714,
+          "vei": -8.497234896231424,
+          "prb": -0.039166053413016,
+          "cod_change": 0.5258826558427039,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.843491324610416
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 10.481131341546853,
+      "config_id": "c4e386c3295790e0",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.462257024772452,
+          "vei": -10.491046129642976,
+          "prb": -0.03986255886116966,
+          "cod_change": 0.33143629269117625,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.2047418187673964,
+          "vei": -11.918165376473569,
+          "prb": -0.04887244491940377,
+          "cod_change": 0.06896767940743231,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.462257024772452
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 12.067926406393289,
+      "config_id": "a4b47921cd7c979f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 2.690639615160073,
+          "vei": -8.562411011707844,
+          "prb": -0.035154294311197,
+          "cod_change": 0.3668390999912816,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.5772873698027379,
+          "vei": -11.894791076985957,
+          "prb": -0.04893818205773324,
+          "cod_change": 0.12049709622884563,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 2.690639615160073
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 13.894954943731374,
+      "config_id": "5da9d3438fdf20ee",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.017386644861486,
+          "vei": -8.54908919856971,
+          "prb": -0.03468531622498277,
+          "cod_change": 0.4538063469041269,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 1.574665812848819,
+          "vei": -11.2395090371882,
+          "prb": -0.04726128288250454,
+          "cod_change": 0.15081436198804,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.017386644861486
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 15.998587196060573,
+      "config_id": "3a512099cde50ef3",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.105529169262189,
+          "vei": -8.097958927003079,
+          "prb": -0.032136472928372524,
+          "cod_change": 0.4773404120064342,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.009878332616588,
+          "vei": -10.532218418333725,
+          "prb": -0.04547190462039203,
+          "cod_change": 0.25000515863364825,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.105529169262189
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 18.420699693267164,
+      "config_id": "745f6c212471d3be",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.199204374419118,
+          "vei": -7.833295452981041,
+          "prb": -0.03274857994348241,
+          "cod_change": 0.5222742888146428,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.126444428918206,
+          "vei": -9.113693276338324,
+          "prb": -0.04195701361450409,
+          "cod_change": 0.23377620896434337,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.199204374419118
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 21.209508879201906,
+      "config_id": "7d4d40e7e7c537aa",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.799656073845159,
+          "vei": -7.149312393028747,
+          "prb": -0.030378519018446893,
+          "cod_change": 0.64979795492577,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.2054075014950936,
+          "vei": -9.048549369794165,
+          "prb": -0.042141807618480055,
+          "cod_change": 0.2731184313709285,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.799656073845159
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 24.420530945486497,
+      "config_id": "d52756ea016a7758",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.9724985226590626,
+          "vei": -7.647606506091768,
+          "prb": -0.03194744210870214,
+          "cod_change": 0.6629579228462532,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.486979736595929,
+          "vei": -8.99029214850011,
+          "prb": -0.042610021161476164,
+          "cod_change": 0.3545685182625,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.9724985226590626
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 28.11768697974231,
+      "config_id": "8f5537b0a286ba10",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.1241109975162615,
+          "vei": -5.874287536595171,
+          "prb": -0.03047814687466224,
+          "cod_change": 0.7588098018905818,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.6953973842942958,
+          "vei": -8.9181792300125,
+          "prb": -0.040337464109214904,
+          "cod_change": 0.38057418797112774,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.1241109975162615
+    },
+    {
+      "family": "Direct",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 32.374575428176435,
+      "config_id": "f202a7efdcba3544",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.843491324610416,
+          "vei": -4.691073967562882,
+          "prb": -0.0270390787010703,
+          "cod_change": 0.9291601685693074,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.220580434965714,
+          "vei": -8.497234896231424,
+          "prb": -0.039166053413016,
+          "cod_change": 0.5258826558427039,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.843491324610416
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 2.2229964825261943,
+      "config_id": "b521ee0965e93958",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.020028063016825,
+          "vei": -6.6041337135914455,
+          "prb": -0.023291613301203856,
+          "cod_change": -0.15154419022846355,
+          "median": 0.928188628702092,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.832913312632158,
+          "vei": -8.230841688462963,
+          "prb": -0.037060850906464986,
+          "cod_change": -0.34815937151125453,
+          "median": 0.9488039170182203,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.020028063016825
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 2.559547922699536,
+      "config_id": "668324412c04438f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.902093343909632,
+          "vei": -4.866043697877179,
+          "prb": -0.01996906490852587,
+          "cod_change": -0.20342891881759328,
+          "median": 0.9263135287059081,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.7741177985292973,
+          "vei": -9.05444460454458,
+          "prb": -0.038176952134780416,
+          "cod_change": -0.3557527012428352,
+          "median": 0.9499976533353462,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.902093343909632
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 2.9470517025518097,
+      "config_id": "382a9de25400ed23",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.991905022071498,
+          "vei": -4.906899785081636,
+          "prb": -0.01676426102749335,
+          "cod_change": -0.09532247798375337,
+          "median": 0.9287368247103998,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.487422273030561,
+          "vei": -7.544549653784782,
+          "prb": -0.03237811439829172,
+          "cod_change": -0.3422198026334371,
+          "median": 0.9509126554626582,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.991905022071498
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 3.393221771895328,
+      "config_id": "3c8cc155f18bf3a8",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 7.637115146335716,
+          "vei": -4.532957294286316,
+          "prb": -0.013972097917714525,
+          "cod_change": 0.05626932430136122,
+          "median": 0.9289076769089477,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.132892063587424,
+          "vei": -7.884282064196526,
+          "prb": -0.029267804495550807,
+          "cod_change": -0.27818997201567086,
+          "median": 0.950863407752321,
+          "pass": true
+        }
+      ],
+      "worst_cost": 7.637115146335716
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 3.906939937054617,
+      "config_id": "b80d61d16902539a",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.395161243123805,
+          "vei": -3.760097492986761,
+          "prb": -0.010675454319519035,
+          "cod_change": -0.04208424806271793,
+          "median": 0.9267154583788992,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.0772841966494795,
+          "vei": -5.978801992072309,
+          "prb": -0.025304084645520634,
+          "cod_change": -0.20156678432324426,
+          "median": 0.9486531342773551,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.395161243123805
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 4.498432668969446,
+      "config_id": "4ed42a4544ccfad1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 9.650046217739527,
+          "vei": -2.414306005584602,
+          "prb": -0.005139868497740124,
+          "cod_change": 0.030425630660154468,
+          "median": 0.9251079287959543,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.4558219310525855,
+          "vei": -6.494292491917871,
+          "prb": -0.022976324933929412,
+          "cod_change": -0.1807231118553645,
+          "median": 0.9526190030960507,
+          "pass": true
+        }
+      ],
+      "worst_cost": 9.650046217739527
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 5.17947467923121,
+      "config_id": "7ca9ca1c6e8c09da",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.172415133823055,
+          "vei": -2.2211066468750724,
+          "prb": -0.0016593004323068234,
+          "cod_change": 0.09167806554357938,
+          "median": 0.9311022320284588,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.238975494465794,
+          "vei": -5.253793763929762,
+          "prb": -0.019565512283116735,
+          "cod_change": -0.10820292735243697,
+          "median": 0.9501049135488,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.172415133823055
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 6.8664884500430015,
+      "config_id": "a59fbbe7c7175ddd",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.363758770634291,
+          "vei": -1.825201347270143,
+          "prb": 0.003257878413605573,
+          "cod_change": 0.3087821848991972,
+          "median": 0.9261645757791481,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.763989872968025,
+          "vei": -4.149593602321595,
+          "prb": -0.010409278185038734,
+          "cod_change": -0.047759678824487395,
+          "median": 0.9486831620057251,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.363758770634291
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 5.963623316594643,
+      "config_id": "5625c32dd0094442",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.612404633981344,
+          "vei": -1.5832090899284574,
+          "prb": 0.0027353230778020834,
+          "cod_change": 0.20869643177511676,
+          "median": 0.9231997068293252,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.323203520205347,
+          "vei": -4.383381632513736,
+          "prb": -0.013627013340131543,
+          "cod_change": -0.07839850452315744,
+          "median": 0.948341111089424,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.612404633981344
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 7.906043210907698,
+      "config_id": "f3339fef53b2a732",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.710390881103173,
+          "vei": 0.894411304879434,
+          "prb": 0.00946855651268413,
+          "cod_change": 0.4138249809824721,
+          "median": 0.9267041309636457,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.414207511461715,
+          "vei": -3.756775977966231,
+          "prb": -0.006160179210400348,
+          "cod_change": -0.0028887842149281084,
+          "median": 0.9516690551109254,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.710390881103173
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 9.102981779915218,
+      "config_id": "e2af758525a83fb1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.838382999999798,
+          "vei": -0.09000903928175114,
+          "prb": 0.010013991502735223,
+          "cod_change": 0.461152911757992,
+          "median": 0.929396495635177,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.358206995175333,
+          "vei": -2.559659257567903,
+          "prb": -0.0029011645281096653,
+          "cod_change": 0.07649876606282291,
+          "median": 0.9535136474226001,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.838382999999798
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 10.481131341546853,
+      "config_id": "036679c4ab8799e9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 13.664121324918277,
+          "vei": 0.23990057691511532,
+          "prb": 0.012564550385355918,
+          "cod_change": 0.5596099644721768,
+          "median": 0.9274426581602049,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.958951414443629,
+          "vei": -1.9669814457915356,
+          "prb": 0.00013450725157440992,
+          "cod_change": 0.24757844525607453,
+          "median": 0.94911049683698,
+          "pass": true
+        }
+      ],
+      "worst_cost": 13.664121324918277
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 12.067926406393289,
+      "config_id": "0668deae2de42430",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 14.41769538720905,
+          "vei": 1.1849925696062114,
+          "prb": 0.015835782815763748,
+          "cod_change": 0.697453297214647,
+          "median": 0.9267762341427523,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 11.739840488456753,
+          "vei": -2.899728157168935,
+          "prb": 0.002551411528431212,
+          "cod_change": 0.31301216006972155,
+          "median": 0.9502196859474437,
+          "pass": true
+        }
+      ],
+      "worst_cost": 14.41769538720905
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 15.998587196060573,
+      "config_id": "22af8918c3578849",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 15.876268940404925,
+          "vei": 1.0498855625847618,
+          "prb": 0.020297412703500172,
+          "cod_change": 0.89784906621788,
+          "median": 0.9280243629197529,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 13.406409962263055,
+          "vei": -1.6790030539608516,
+          "prb": 0.007486670724803601,
+          "cod_change": 0.47801228541364793,
+          "median": 0.9466175249203985,
+          "pass": true
+        }
+      ],
+      "worst_cost": 15.876268940404925
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "point",
+      "rho": 13.894954943731374,
+      "config_id": "cc3169484892260d",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 15.92932823285178,
+          "vei": 1.6643668429552505,
+          "prb": 0.019997591743199733,
+          "cod_change": 0.7983215462427395,
+          "median": 0.9263038205519818,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 12.999802030914886,
+          "vei": -1.1272733879253596,
+          "prb": 0.005835671525845854,
+          "cod_change": 0.44546643963217747,
+          "median": 0.9467775360129155,
+          "pass": true
+        }
+      ],
+      "worst_cost": 15.92932823285178
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 1.6768329368110082,
+      "config_id": "0dfc699f59228dd9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.0480337909978745,
+          "vei": -8.948077635544843,
+          "prb": -0.0325562408225817,
+          "cod_change": -0.1834657339026684,
+          "median": 0.9257540922132255,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.221404993911192,
+          "vei": -11.82102276191933,
+          "prb": -0.04851747013156195,
+          "cod_change": -0.30659271015274214,
+          "median": 0.9478076700339503,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.0480337909978745
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 1.9306977288832496,
+      "config_id": "a2d2367c0a5112a9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.540492896462523,
+          "vei": -7.122837788670592,
+          "prb": -0.028463996645385733,
+          "cod_change": -0.25246391294155757,
+          "median": 0.9245691148781383,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.3860072964803756,
+          "vei": -11.298479663200037,
+          "prb": -0.045295441214664604,
+          "cod_change": -0.3323985719387892,
+          "median": 0.9515993902298123,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.540492896462523
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 2.2229964825261943,
+      "config_id": "b521ee0965e93958",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.020028063016825,
+          "vei": -6.6041337135914455,
+          "prb": -0.023291613301203856,
+          "cod_change": -0.15154419022846355,
+          "median": 0.928188628702092,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.832913312632158,
+          "vei": -8.230841688462963,
+          "prb": -0.037060850906464986,
+          "cod_change": -0.34815937151125453,
+          "median": 0.9488039170182203,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.020028063016825
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 2.559547922699536,
+      "config_id": "668324412c04438f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.902093343909632,
+          "vei": -4.866043697877179,
+          "prb": -0.01996906490852587,
+          "cod_change": -0.20342891881759328,
+          "median": 0.9263135287059081,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.7741177985292973,
+          "vei": -9.05444460454458,
+          "prb": -0.038176952134780416,
+          "cod_change": -0.3557527012428352,
+          "median": 0.9499976533353462,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.902093343909632
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 2.9470517025518097,
+      "config_id": "382a9de25400ed23",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.991905022071498,
+          "vei": -4.906899785081636,
+          "prb": -0.01676426102749335,
+          "cod_change": -0.09532247798375337,
+          "median": 0.9287368247103998,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.487422273030561,
+          "vei": -7.544549653784782,
+          "prb": -0.03237811439829172,
+          "cod_change": -0.3422198026334371,
+          "median": 0.9509126554626582,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.991905022071498
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 3.393221771895328,
+      "config_id": "3c8cc155f18bf3a8",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 7.637115146335716,
+          "vei": -4.532957294286316,
+          "prb": -0.013972097917714525,
+          "cod_change": 0.05626932430136122,
+          "median": 0.9289076769089477,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.132892063587424,
+          "vei": -7.884282064196526,
+          "prb": -0.029267804495550807,
+          "cod_change": -0.27818997201567086,
+          "median": 0.950863407752321,
+          "pass": true
+        }
+      ],
+      "worst_cost": 7.637115146335716
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 3.906939937054617,
+      "config_id": "b80d61d16902539a",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.395161243123805,
+          "vei": -3.760097492986761,
+          "prb": -0.010675454319519035,
+          "cod_change": -0.04208424806271793,
+          "median": 0.9267154583788992,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.0772841966494795,
+          "vei": -5.978801992072309,
+          "prb": -0.025304084645520634,
+          "cod_change": -0.20156678432324426,
+          "median": 0.9486531342773551,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.395161243123805
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 4.498432668969446,
+      "config_id": "4ed42a4544ccfad1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 9.650046217739527,
+          "vei": -2.414306005584602,
+          "prb": -0.005139868497740124,
+          "cod_change": 0.030425630660154468,
+          "median": 0.9251079287959543,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.4558219310525855,
+          "vei": -6.494292491917871,
+          "prb": -0.022976324933929412,
+          "cod_change": -0.1807231118553645,
+          "median": 0.9526190030960507,
+          "pass": true
+        }
+      ],
+      "worst_cost": 9.650046217739527
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 5.17947467923121,
+      "config_id": "7ca9ca1c6e8c09da",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.172415133823055,
+          "vei": -2.2211066468750724,
+          "prb": -0.0016593004323068234,
+          "cod_change": 0.09167806554357938,
+          "median": 0.9311022320284588,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.238975494465794,
+          "vei": -5.253793763929762,
+          "prb": -0.019565512283116735,
+          "cod_change": -0.10820292735243697,
+          "median": 0.9501049135488,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.172415133823055
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 6.8664884500430015,
+      "config_id": "a59fbbe7c7175ddd",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.363758770634291,
+          "vei": -1.825201347270143,
+          "prb": 0.003257878413605573,
+          "cod_change": 0.3087821848991972,
+          "median": 0.9261645757791481,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.763989872968025,
+          "vei": -4.149593602321595,
+          "prb": -0.010409278185038734,
+          "cod_change": -0.047759678824487395,
+          "median": 0.9486831620057251,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.363758770634291
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 5.963623316594643,
+      "config_id": "5625c32dd0094442",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.612404633981344,
+          "vei": -1.5832090899284574,
+          "prb": 0.0027353230778020834,
+          "cod_change": 0.20869643177511676,
+          "median": 0.9231997068293252,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.323203520205347,
+          "vei": -4.383381632513736,
+          "prb": -0.013627013340131543,
+          "cod_change": -0.07839850452315744,
+          "median": 0.948341111089424,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.612404633981344
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 7.906043210907698,
+      "config_id": "f3339fef53b2a732",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.710390881103173,
+          "vei": 0.894411304879434,
+          "prb": 0.00946855651268413,
+          "cod_change": 0.4138249809824721,
+          "median": 0.9267041309636457,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.414207511461715,
+          "vei": -3.756775977966231,
+          "prb": -0.006160179210400348,
+          "cod_change": -0.0028887842149281084,
+          "median": 0.9516690551109254,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.710390881103173
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 9.102981779915218,
+      "config_id": "e2af758525a83fb1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.838382999999798,
+          "vei": -0.09000903928175114,
+          "prb": 0.010013991502735223,
+          "cod_change": 0.461152911757992,
+          "median": 0.929396495635177,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.358206995175333,
+          "vei": -2.559659257567903,
+          "prb": -0.0029011645281096653,
+          "cod_change": 0.07649876606282291,
+          "median": 0.9535136474226001,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.838382999999798
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 10.481131341546853,
+      "config_id": "036679c4ab8799e9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 13.664121324918277,
+          "vei": 0.23990057691511532,
+          "prb": 0.012564550385355918,
+          "cod_change": 0.5596099644721768,
+          "median": 0.9274426581602049,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.958951414443629,
+          "vei": -1.9669814457915356,
+          "prb": 0.00013450725157440992,
+          "cod_change": 0.24757844525607453,
+          "median": 0.94911049683698,
+          "pass": true
+        }
+      ],
+      "worst_cost": 13.664121324918277
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 12.067926406393289,
+      "config_id": "0668deae2de42430",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 14.41769538720905,
+          "vei": 1.1849925696062114,
+          "prb": 0.015835782815763748,
+          "cod_change": 0.697453297214647,
+          "median": 0.9267762341427523,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 11.739840488456753,
+          "vei": -2.899728157168935,
+          "prb": 0.002551411528431212,
+          "cod_change": 0.31301216006972155,
+          "median": 0.9502196859474437,
+          "pass": true
+        }
+      ],
+      "worst_cost": 14.41769538720905
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 15.998587196060573,
+      "config_id": "22af8918c3578849",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 15.876268940404925,
+          "vei": 1.0498855625847618,
+          "prb": 0.020297412703500172,
+          "cod_change": 0.89784906621788,
+          "median": 0.9280243629197529,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 13.406409962263055,
+          "vei": -1.6790030539608516,
+          "prb": 0.007486670724803601,
+          "cod_change": 0.47801228541364793,
+          "median": 0.9466175249203985,
+          "pass": true
+        }
+      ],
+      "worst_cost": 15.876268940404925
+    },
+    {
+      "family": "Surrogate",
+      "convention": "native",
+      "criterion": "accept",
+      "rho": 13.894954943731374,
+      "config_id": "cc3169484892260d",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 15.92932823285178,
+          "vei": 1.6643668429552505,
+          "prb": 0.019997591743199733,
+          "cod_change": 0.7983215462427395,
+          "median": 0.9263038205519818,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 12.999802030914886,
+          "vei": -1.1272733879253596,
+          "prb": 0.005835671525845854,
+          "cod_change": 0.44546643963217747,
+          "median": 0.9467775360129155,
+          "pass": true
+        }
+      ],
+      "worst_cost": 15.92932823285178
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 2.2229964825261943,
+      "config_id": "b521ee0965e93958",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.612722976880734,
+          "vei": -6.6041337135914455,
+          "prb": -0.023291613301203856,
+          "cod_change": -0.15154419022846355,
+          "median": 1.0039647925334618,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.0525123386253794,
+          "vei": -8.230841688462963,
+          "prb": -0.037060850906464986,
+          "cod_change": -0.34815937151125453,
+          "median": 0.9970051946047439,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.612722976880734
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 2.559547922699536,
+      "config_id": "668324412c04438f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.098824999170515,
+          "vei": -4.866043697877179,
+          "prb": -0.01996906490852587,
+          "cod_change": -0.20342891881759328,
+          "median": 1.0066182478793633,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.0602295944110347,
+          "vei": -9.05444460454458,
+          "prb": -0.038176952134780416,
+          "cod_change": -0.3557527012428352,
+          "median": 0.9971675969573828,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.098824999170515
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 2.9470517025518097,
+      "config_id": "382a9de25400ed23",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.416670555384551,
+          "vei": -4.906899785081636,
+          "prb": -0.01676426102749335,
+          "cod_change": -0.09532247798375337,
+          "median": 1.0069337983669888,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.7094572022256855,
+          "vei": -7.544549653784782,
+          "prb": -0.03237811439829172,
+          "cod_change": -0.3422198026334371,
+          "median": 0.9994157472508403,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.416670555384551
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 3.393221771895328,
+      "config_id": "3c8cc155f18bf3a8",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.1597575861810805,
+          "vei": -4.532957294286316,
+          "prb": -0.013972097917714525,
+          "cod_change": 0.05626932430136122,
+          "median": 1.0064680204438698,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.3066996459072415,
+          "vei": -7.884282064196526,
+          "prb": -0.029267804495550807,
+          "cod_change": -0.27818997201567086,
+          "median": 1.000361039675317,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.1597575861810805
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 3.906939937054617,
+      "config_id": "b80d61d16902539a",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.411215180874796,
+          "vei": -3.760097492986761,
+          "prb": -0.010675454319519035,
+          "cod_change": -0.04208424806271793,
+          "median": 1.0098036946079811,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.985152013425487,
+          "vei": -5.978801992072309,
+          "prb": -0.025304084645520634,
+          "cod_change": -0.20156678432324426,
+          "median": 1.0024157161185936,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.411215180874796
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 4.498432668969446,
+      "config_id": "4ed42a4544ccfad1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 7.294145925759343,
+          "vei": -2.414306005584602,
+          "prb": -0.005139868497740124,
+          "cod_change": 0.030425630660154468,
+          "median": 1.0124957944048245,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.4813499945391975,
+          "vei": -6.494292491917871,
+          "prb": -0.022976324933929412,
+          "cod_change": -0.1807231118553645,
+          "median": 1.004986283384448,
+          "pass": true
+        }
+      ],
+      "worst_cost": 7.294145925759343
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 5.17947467923121,
+      "config_id": "7ca9ca1c6e8c09da",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.243775954815602,
+          "vei": -2.2211066468750724,
+          "prb": -0.0016593004323068234,
+          "cod_change": 0.09167806554357938,
+          "median": 1.0151195827363007,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.073454248626753,
+          "vei": -5.253793763929762,
+          "prb": -0.019565512283116735,
+          "cod_change": -0.10820292735243697,
+          "median": 1.005451054605683,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.243775954815602
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 5.963623316594643,
+      "config_id": "5625c32dd0094442",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.751429775113383,
+          "vei": -1.5832090899284574,
+          "prb": 0.0027353230778020834,
+          "cod_change": 0.20869643177511676,
+          "median": 1.0164151692942298,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.844378888528402,
+          "vei": -4.383381632513736,
+          "prb": -0.013627013340131543,
+          "cod_change": -0.07839850452315744,
+          "median": 1.008362339103507,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.751429775113383
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 6.8664884500430015,
+      "config_id": "a59fbbe7c7175ddd",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.885728145341076,
+          "vei": -1.825201347270143,
+          "prb": 0.003257878413605573,
+          "cod_change": 0.3087821848991972,
+          "median": 1.015907122729031,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.2061514524724535,
+          "vei": -4.149593602321595,
+          "prb": -0.010409278185038734,
+          "cod_change": -0.047759678824487395,
+          "median": 1.0099546444768688,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.885728145341076
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 7.906043210907698,
+      "config_id": "f3339fef53b2a732",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.105289874084278,
+          "vei": 0.894411304879434,
+          "prb": 0.00946855651268413,
+          "cod_change": 0.4138249809824721,
+          "median": 1.0185671515994763,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.919776246232324,
+          "vei": -3.756775977966231,
+          "prb": -0.006160179210400348,
+          "cod_change": -0.0028887842149281084,
+          "median": 1.0125361860538806,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.105289874084278
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 9.102981779915218,
+      "config_id": "e2af758525a83fb1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.415848609864288,
+          "vei": -0.09000903928175114,
+          "prb": 0.010013991502735223,
+          "cod_change": 0.461152911757992,
+          "median": 1.0198444909555435,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.826384199258118,
+          "vei": -2.559659257567903,
+          "prb": -0.0029011645281096653,
+          "cod_change": 0.07649876606282291,
+          "median": 1.015372931493356,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.415848609864288
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 10.481131341546853,
+      "config_id": "036679c4ab8799e9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.879401172181137,
+          "vei": 0.23990057691511532,
+          "prb": 0.012564550385355918,
+          "cod_change": 0.5596099644721768,
+          "median": 1.0216885450568247,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.154943704450691,
+          "vei": -1.9669814457915356,
+          "prb": 0.00013450725157440992,
+          "cod_change": 0.24757844525607453,
+          "median": 1.0144833959393242,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.879401172181137
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 12.067926406393289,
+      "config_id": "0668deae2de42430",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.490992120712074,
+          "vei": 1.1849925696062114,
+          "prb": 0.015835782815763748,
+          "cod_change": 0.697453297214647,
+          "median": 1.0227652441249302,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.794868075455732,
+          "vei": -2.899728157168935,
+          "prb": 0.002551411528431212,
+          "cod_change": 0.31301216006972155,
+          "median": 1.0177656993612936,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.490992120712074
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 13.894954943731374,
+      "config_id": "cc3169484892260d",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.681369077604888,
+          "vei": 1.6643668429552505,
+          "prb": 0.019997591743199733,
+          "cod_change": 0.7983215462427395,
+          "median": 1.0261734401099627,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.73410124561458,
+          "vei": -1.1272733879253596,
+          "prb": 0.005835671525845854,
+          "cod_change": 0.44546643963217747,
+          "median": 1.0184939625561902,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.681369077604888
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "point",
+      "rho": 15.998587196060573,
+      "config_id": "22af8918c3578849",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.844110196837487,
+          "vei": 1.0498855625847618,
+          "prb": 0.020297412703500172,
+          "cod_change": 0.89784906621788,
+          "median": 1.0260636820850169,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.977652978617748,
+          "vei": -1.6790030539608516,
+          "prb": 0.007486670724803601,
+          "cod_change": 0.47801228541364793,
+          "median": 1.0204043449469014,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.844110196837487
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 1.6768329368110082,
+      "config_id": "0dfc699f59228dd9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.679983137582221,
+          "vei": -8.948077635544843,
+          "prb": -0.0325562408225817,
+          "cod_change": -0.1834657339026684,
+          "median": 1.000328238147194,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.617625215398678,
+          "vei": -11.82102276191933,
+          "prb": -0.04851747013156195,
+          "cod_change": -0.30659271015274214,
+          "median": 0.9928545913866164,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.679983137582221
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 1.9306977288832496,
+      "config_id": "a2d2367c0a5112a9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.8807614476739527,
+          "vei": -7.122837788670592,
+          "prb": -0.028463996645385733,
+          "cod_change": -0.25246391294155757,
+          "median": 1.0024201884805077,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.8809299573374414,
+          "vei": -11.298479663200037,
+          "prb": -0.045295441214664604,
+          "cod_change": -0.3323985719387892,
+          "median": 0.9951838112921206,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.8807614476739527
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 2.2229964825261943,
+      "config_id": "b521ee0965e93958",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.612722976880734,
+          "vei": -6.6041337135914455,
+          "prb": -0.023291613301203856,
+          "cod_change": -0.15154419022846355,
+          "median": 1.0039647925334618,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.0525123386253794,
+          "vei": -8.230841688462963,
+          "prb": -0.037060850906464986,
+          "cod_change": -0.34815937151125453,
+          "median": 0.9970051946047439,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.612722976880734
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 2.559547922699536,
+      "config_id": "668324412c04438f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.098824999170515,
+          "vei": -4.866043697877179,
+          "prb": -0.01996906490852587,
+          "cod_change": -0.20342891881759328,
+          "median": 1.0066182478793633,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.0602295944110347,
+          "vei": -9.05444460454458,
+          "prb": -0.038176952134780416,
+          "cod_change": -0.3557527012428352,
+          "median": 0.9971675969573828,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.098824999170515
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 2.9470517025518097,
+      "config_id": "382a9de25400ed23",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.416670555384551,
+          "vei": -4.906899785081636,
+          "prb": -0.01676426102749335,
+          "cod_change": -0.09532247798375337,
+          "median": 1.0069337983669888,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.7094572022256855,
+          "vei": -7.544549653784782,
+          "prb": -0.03237811439829172,
+          "cod_change": -0.3422198026334371,
+          "median": 0.9994157472508403,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.416670555384551
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 3.393221771895328,
+      "config_id": "3c8cc155f18bf3a8",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.1597575861810805,
+          "vei": -4.532957294286316,
+          "prb": -0.013972097917714525,
+          "cod_change": 0.05626932430136122,
+          "median": 1.0064680204438698,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.3066996459072415,
+          "vei": -7.884282064196526,
+          "prb": -0.029267804495550807,
+          "cod_change": -0.27818997201567086,
+          "median": 1.000361039675317,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.1597575861810805
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 3.906939937054617,
+      "config_id": "b80d61d16902539a",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.411215180874796,
+          "vei": -3.760097492986761,
+          "prb": -0.010675454319519035,
+          "cod_change": -0.04208424806271793,
+          "median": 1.0098036946079811,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.985152013425487,
+          "vei": -5.978801992072309,
+          "prb": -0.025304084645520634,
+          "cod_change": -0.20156678432324426,
+          "median": 1.0024157161185936,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.411215180874796
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 4.498432668969446,
+      "config_id": "4ed42a4544ccfad1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 7.294145925759343,
+          "vei": -2.414306005584602,
+          "prb": -0.005139868497740124,
+          "cod_change": 0.030425630660154468,
+          "median": 1.0124957944048245,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.4813499945391975,
+          "vei": -6.494292491917871,
+          "prb": -0.022976324933929412,
+          "cod_change": -0.1807231118553645,
+          "median": 1.004986283384448,
+          "pass": true
+        }
+      ],
+      "worst_cost": 7.294145925759343
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 5.17947467923121,
+      "config_id": "7ca9ca1c6e8c09da",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.243775954815602,
+          "vei": -2.2211066468750724,
+          "prb": -0.0016593004323068234,
+          "cod_change": 0.09167806554357938,
+          "median": 1.0151195827363007,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.073454248626753,
+          "vei": -5.253793763929762,
+          "prb": -0.019565512283116735,
+          "cod_change": -0.10820292735243697,
+          "median": 1.005451054605683,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.243775954815602
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 5.963623316594643,
+      "config_id": "5625c32dd0094442",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.751429775113383,
+          "vei": -1.5832090899284574,
+          "prb": 0.0027353230778020834,
+          "cod_change": 0.20869643177511676,
+          "median": 1.0164151692942298,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.844378888528402,
+          "vei": -4.383381632513736,
+          "prb": -0.013627013340131543,
+          "cod_change": -0.07839850452315744,
+          "median": 1.008362339103507,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.751429775113383
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 6.8664884500430015,
+      "config_id": "a59fbbe7c7175ddd",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.885728145341076,
+          "vei": -1.825201347270143,
+          "prb": 0.003257878413605573,
+          "cod_change": 0.3087821848991972,
+          "median": 1.015907122729031,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.2061514524724535,
+          "vei": -4.149593602321595,
+          "prb": -0.010409278185038734,
+          "cod_change": -0.047759678824487395,
+          "median": 1.0099546444768688,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.885728145341076
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 7.906043210907698,
+      "config_id": "f3339fef53b2a732",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.105289874084278,
+          "vei": 0.894411304879434,
+          "prb": 0.00946855651268413,
+          "cod_change": 0.4138249809824721,
+          "median": 1.0185671515994763,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.919776246232324,
+          "vei": -3.756775977966231,
+          "prb": -0.006160179210400348,
+          "cod_change": -0.0028887842149281084,
+          "median": 1.0125361860538806,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.105289874084278
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 9.102981779915218,
+      "config_id": "e2af758525a83fb1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.415848609864288,
+          "vei": -0.09000903928175114,
+          "prb": 0.010013991502735223,
+          "cod_change": 0.461152911757992,
+          "median": 1.0198444909555435,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.826384199258118,
+          "vei": -2.559659257567903,
+          "prb": -0.0029011645281096653,
+          "cod_change": 0.07649876606282291,
+          "median": 1.015372931493356,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.415848609864288
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 10.481131341546853,
+      "config_id": "036679c4ab8799e9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.879401172181137,
+          "vei": 0.23990057691511532,
+          "prb": 0.012564550385355918,
+          "cod_change": 0.5596099644721768,
+          "median": 1.0216885450568247,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.154943704450691,
+          "vei": -1.9669814457915356,
+          "prb": 0.00013450725157440992,
+          "cod_change": 0.24757844525607453,
+          "median": 1.0144833959393242,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.879401172181137
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 12.067926406393289,
+      "config_id": "0668deae2de42430",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.490992120712074,
+          "vei": 1.1849925696062114,
+          "prb": 0.015835782815763748,
+          "cod_change": 0.697453297214647,
+          "median": 1.0227652441249302,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.794868075455732,
+          "vei": -2.899728157168935,
+          "prb": 0.002551411528431212,
+          "cod_change": 0.31301216006972155,
+          "median": 1.0177656993612936,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.490992120712074
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 13.894954943731374,
+      "config_id": "cc3169484892260d",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.681369077604888,
+          "vei": 1.6643668429552505,
+          "prb": 0.019997591743199733,
+          "cod_change": 0.7983215462427395,
+          "median": 1.0261734401099627,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.73410124561458,
+          "vei": -1.1272733879253596,
+          "prb": 0.005835671525845854,
+          "cod_change": 0.44546643963217747,
+          "median": 1.0184939625561902,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.681369077604888
+    },
+    {
+      "family": "Surrogate",
+      "convention": "mean",
+      "criterion": "accept",
+      "rho": 15.998587196060573,
+      "config_id": "22af8918c3578849",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.844110196837487,
+          "vei": 1.0498855625847618,
+          "prb": 0.020297412703500172,
+          "cod_change": 0.89784906621788,
+          "median": 1.0260636820850169,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.977652978617748,
+          "vei": -1.6790030539608516,
+          "prb": 0.007486670724803601,
+          "cod_change": 0.47801228541364793,
+          "median": 1.0204043449469014,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.844110196837487
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 2.2229964825261943,
+      "config_id": "b521ee0965e93958",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.428875121835785,
+          "vei": -6.6041337135914455,
+          "prb": -0.023291613301203856,
+          "cod_change": -0.15154419022846355,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.7503319030515394,
+          "vei": -8.230841688462963,
+          "prb": -0.037060850906464986,
+          "cod_change": -0.34815937151125453,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.428875121835785
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 2.559547922699536,
+      "config_id": "668324412c04438f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.930488035177838,
+          "vei": -4.866043697877179,
+          "prb": -0.01996906490852587,
+          "cod_change": -0.20342891881759328,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.757426698106258,
+          "vei": -9.05444460454458,
+          "prb": -0.038176952134780416,
+          "cod_change": -0.3557527012428352,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.930488035177838
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 2.9470517025518097,
+      "config_id": "382a9de25400ed23",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.250161668979403,
+          "vei": -4.906899785081636,
+          "prb": -0.01676426102749335,
+          "cod_change": -0.09532247798375337,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.3998586943956965,
+          "vei": -7.544549653784782,
+          "prb": -0.03237811439829172,
+          "cod_change": -0.3422198026334371,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.250161668979403
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 3.393221771895328,
+      "config_id": "3c8cc155f18bf3a8",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.988066939478975,
+          "vei": -4.532957294286316,
+          "prb": -0.013972097917714525,
+          "cod_change": 0.05626932430136122,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.9951842255202985,
+          "vei": -7.884282064196526,
+          "prb": -0.029267804495550807,
+          "cod_change": -0.27818997201567086,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.988066939478975
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 3.906939937054617,
+      "config_id": "b80d61d16902539a",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.270268868183226,
+          "vei": -3.760097492986761,
+          "prb": -0.010675454319519035,
+          "cod_change": -0.04208424806271793,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.675130198361632,
+          "vei": -5.978801992072309,
+          "prb": -0.025304084645520634,
+          "cod_change": -0.20156678432324426,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.270268868183226
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 4.498432668969446,
+      "config_id": "4ed42a4544ccfad1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 7.185249226188439,
+          "vei": -2.414306005584602,
+          "prb": -0.005139868497740124,
+          "cod_change": 0.030425630660154468,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.181476484733749,
+          "vei": -6.494292491917871,
+          "prb": -0.022976324933929412,
+          "cod_change": -0.1807231118553645,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 7.185249226188439
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 5.17947467923121,
+      "config_id": "7ca9ca1c6e8c09da",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.173010544358839,
+          "vei": -2.2211066468750724,
+          "prb": -0.0016593004323068234,
+          "cod_change": 0.09167806554357938,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.774673614616765,
+          "vei": -5.253793763929762,
+          "prb": -0.019565512283116735,
+          "cod_change": -0.10820292735243697,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.173010544358839
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 5.963623316594643,
+      "config_id": "5625c32dd0094442",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.70187726087861,
+          "vei": -1.5832090899284574,
+          "prb": 0.0027353230778020834,
+          "cod_change": 0.20869643177511676,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.56734907594041,
+          "vei": -4.383381632513736,
+          "prb": -0.013627013340131543,
+          "cod_change": -0.07839850452315744,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.70187726087861
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 6.8664884500430015,
+      "config_id": "a59fbbe7c7175ddd",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.82661377121896,
+          "vei": -1.825201347270143,
+          "prb": 0.003257878413605573,
+          "cod_change": 0.3087821848991972,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.945319740529832,
+          "vei": -4.149593602321595,
+          "prb": -0.010409278185038734,
+          "cod_change": -0.047759678824487395,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.82661377121896
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 7.906043210907698,
+      "config_id": "f3339fef53b2a732",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.092671454917923,
+          "vei": 0.894411304879434,
+          "prb": 0.00946855651268413,
+          "cod_change": 0.4138249809824721,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.690754526518351,
+          "vei": -3.756775977966231,
+          "prb": -0.006160179210400348,
+          "cod_change": -0.0028887842149281084,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.092671454917923
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 9.102981779915218,
+      "config_id": "e2af758525a83fb1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.428881816084568,
+          "vei": -0.09000903928175114,
+          "prb": 0.010013991502735223,
+          "cod_change": 0.461152911757992,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.64010249639593,
+          "vei": -2.559659257567903,
+          "prb": -0.0029011645281096653,
+          "cod_change": 0.07649876606282291,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.428881816084568
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 10.481131341546853,
+      "config_id": "036679c4ab8799e9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.932163389601012,
+          "vei": 0.23990057691511532,
+          "prb": 0.012564550385355918,
+          "cod_change": 0.5596099644721768,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.951826668762974,
+          "vei": -1.9669814457915356,
+          "prb": 0.00013450725157440992,
+          "cod_change": 0.24757844525607453,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.932163389601012
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 12.067926406393289,
+      "config_id": "0668deae2de42430",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.566940244247338,
+          "vei": 1.1849925696062114,
+          "prb": 0.015835782815763748,
+          "cod_change": 0.697453297214647,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.650164609510426,
+          "vei": -2.899728157168935,
+          "prb": 0.002551411528431212,
+          "cod_change": 0.31301216006972155,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.566940244247338
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 13.894954943731374,
+      "config_id": "cc3169484892260d",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.840509818337708,
+          "vei": 1.6643668429552505,
+          "prb": 0.019997591743199733,
+          "cod_change": 0.7983215462427395,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.600090356082426,
+          "vei": -1.1272733879253596,
+          "prb": 0.005835671525845854,
+          "cod_change": 0.44546643963217747,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.840509818337708
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "point",
+      "rho": 15.998587196060573,
+      "config_id": "22af8918c3578849",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.999397973402793,
+          "vei": 1.0498855625847618,
+          "prb": 0.020297412703500172,
+          "cod_change": 0.89784906621788,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.884650337889124,
+          "vei": -1.6790030539608516,
+          "prb": 0.007486670724803601,
+          "cod_change": 0.47801228541364793,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.999397973402793
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 1.6768329368110082,
+      "config_id": "0dfc699f59228dd9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.488630522393321,
+          "vei": -8.948077635544843,
+          "prb": -0.0325562408225817,
+          "cod_change": -0.1834657339026684,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.3436168380462474,
+          "vei": -11.82102276191933,
+          "prb": -0.04851747013156195,
+          "cod_change": -0.30659271015274214,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.488630522393321
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 1.9306977288832496,
+      "config_id": "a2d2367c0a5112a9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 3.6924655803861173,
+          "vei": -7.122837788670592,
+          "prb": -0.028463996645385733,
+          "cod_change": -0.25246391294155757,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.5883059368053907,
+          "vei": -11.298479663200037,
+          "prb": -0.045295441214664604,
+          "cod_change": -0.3323985719387892,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 3.6924655803861173
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 2.2229964825261943,
+      "config_id": "b521ee0965e93958",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.428875121835785,
+          "vei": -6.6041337135914455,
+          "prb": -0.023291613301203856,
+          "cod_change": -0.15154419022846355,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.7503319030515394,
+          "vei": -8.230841688462963,
+          "prb": -0.037060850906464986,
+          "cod_change": -0.34815937151125453,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.428875121835785
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 2.559547922699536,
+      "config_id": "668324412c04438f",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 4.930488035177838,
+          "vei": -4.866043697877179,
+          "prb": -0.01996906490852587,
+          "cod_change": -0.20342891881759328,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 2.757426698106258,
+          "vei": -9.05444460454458,
+          "prb": -0.038176952134780416,
+          "cod_change": -0.3557527012428352,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 4.930488035177838
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 2.9470517025518097,
+      "config_id": "382a9de25400ed23",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.250161668979403,
+          "vei": -4.906899785081636,
+          "prb": -0.01676426102749335,
+          "cod_change": -0.09532247798375337,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.3998586943956965,
+          "vei": -7.544549653784782,
+          "prb": -0.03237811439829172,
+          "cod_change": -0.3422198026334371,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.250161668979403
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 3.393221771895328,
+      "config_id": "3c8cc155f18bf3a8",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 5.988066939478975,
+          "vei": -4.532957294286316,
+          "prb": -0.013972097917714525,
+          "cod_change": 0.05626932430136122,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 3.9951842255202985,
+          "vei": -7.884282064196526,
+          "prb": -0.029267804495550807,
+          "cod_change": -0.27818997201567086,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 5.988066939478975
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 3.906939937054617,
+      "config_id": "b80d61d16902539a",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 6.270268868183226,
+          "vei": -3.760097492986761,
+          "prb": -0.010675454319519035,
+          "cod_change": -0.04208424806271793,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 4.675130198361632,
+          "vei": -5.978801992072309,
+          "prb": -0.025304084645520634,
+          "cod_change": -0.20156678432324426,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 6.270268868183226
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 4.498432668969446,
+      "config_id": "4ed42a4544ccfad1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 7.185249226188439,
+          "vei": -2.414306005584602,
+          "prb": -0.005139868497740124,
+          "cod_change": 0.030425630660154468,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.181476484733749,
+          "vei": -6.494292491917871,
+          "prb": -0.022976324933929412,
+          "cod_change": -0.1807231118553645,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 7.185249226188439
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 5.17947467923121,
+      "config_id": "7ca9ca1c6e8c09da",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.173010544358839,
+          "vei": -2.2211066468750724,
+          "prb": -0.0016593004323068234,
+          "cod_change": 0.09167806554357938,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 5.774673614616765,
+          "vei": -5.253793763929762,
+          "prb": -0.019565512283116735,
+          "cod_change": -0.10820292735243697,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.173010544358839
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 5.963623316594643,
+      "config_id": "5625c32dd0094442",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.70187726087861,
+          "vei": -1.5832090899284574,
+          "prb": 0.0027353230778020834,
+          "cod_change": 0.20869643177511676,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.56734907594041,
+          "vei": -4.383381632513736,
+          "prb": -0.013627013340131543,
+          "cod_change": -0.07839850452315744,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.70187726087861
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 6.8664884500430015,
+      "config_id": "a59fbbe7c7175ddd",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 8.82661377121896,
+          "vei": -1.825201347270143,
+          "prb": 0.003257878413605573,
+          "cod_change": 0.3087821848991972,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 6.945319740529832,
+          "vei": -4.149593602321595,
+          "prb": -0.010409278185038734,
+          "cod_change": -0.047759678824487395,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 8.82661377121896
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 7.906043210907698,
+      "config_id": "f3339fef53b2a732",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.092671454917923,
+          "vei": 0.894411304879434,
+          "prb": 0.00946855651268413,
+          "cod_change": 0.4138249809824721,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 7.690754526518351,
+          "vei": -3.756775977966231,
+          "prb": -0.006160179210400348,
+          "cod_change": -0.0028887842149281084,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.092671454917923
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 9.102981779915218,
+      "config_id": "e2af758525a83fb1",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.428881816084568,
+          "vei": -0.09000903928175114,
+          "prb": 0.010013991502735223,
+          "cod_change": 0.461152911757992,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.64010249639593,
+          "vei": -2.559659257567903,
+          "prb": -0.0029011645281096653,
+          "cod_change": 0.07649876606282291,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.428881816084568
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 10.481131341546853,
+      "config_id": "036679c4ab8799e9",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 10.932163389601012,
+          "vei": 0.23990057691511532,
+          "prb": 0.012564550385355918,
+          "cod_change": 0.5596099644721768,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 8.951826668762974,
+          "vei": -1.9669814457915356,
+          "prb": 0.00013450725157440992,
+          "cod_change": 0.24757844525607453,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 10.932163389601012
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 12.067926406393289,
+      "config_id": "0668deae2de42430",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 11.566940244247338,
+          "vei": 1.1849925696062114,
+          "prb": 0.015835782815763748,
+          "cod_change": 0.697453297214647,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 9.650164609510426,
+          "vei": -2.899728157168935,
+          "prb": 0.002551411528431212,
+          "cod_change": 0.31301216006972155,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 11.566940244247338
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 13.894954943731374,
+      "config_id": "cc3169484892260d",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.840509818337708,
+          "vei": 1.6643668429552505,
+          "prb": 0.019997591743199733,
+          "cod_change": 0.7983215462427395,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.600090356082426,
+          "vei": -1.1272733879253596,
+          "prb": 0.005835671525845854,
+          "cod_change": 0.44546643963217747,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.840509818337708
+    },
+    {
+      "family": "Surrogate",
+      "convention": "median",
+      "criterion": "accept",
+      "rho": 15.998587196060573,
+      "config_id": "22af8918c3578849",
+      "cohort": [
+        {
+          "evaluation": "heldout",
+          "rmse_change": 12.999397973402793,
+          "vei": 1.0498855625847618,
+          "prb": 0.020297412703500172,
+          "cod_change": 0.89784906621788,
+          "median": 1,
+          "pass": true
+        },
+        {
+          "evaluation": "forward_2025",
+          "rmse_change": 10.884650337889124,
+          "vei": -1.6790030539608516,
+          "prb": 0.007486670724803601,
+          "cod_change": 0.47801228541364793,
+          "median": 1,
+          "pass": true
+        }
+      ],
+      "worst_cost": 12.999397973402793
+    }
+  ],
+  "township": [
+    {
+      "cohort": "heldout",
+      "config": "Direct 1.677",
+      "n": 37,
+      "n_absprb_improved": 37,
+      "n_absprb_worsened": 0,
+      "median_absprb_change": -0.02343051104020373,
+      "weighted_absprb_change": -0.02605607514621936,
+      "n_cod_improved": 15,
+      "median_cod_change": 0.034537585614017985,
+      "n_prb_band_enter": 4,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "heldout",
+      "config": "Direct 2.223",
+      "n": 37,
+      "n_absprb_improved": 36,
+      "n_absprb_worsened": 1,
+      "median_absprb_change": -0.03005277803339694,
+      "weighted_absprb_change": -0.031297784432688755,
+      "n_cod_improved": 13,
+      "median_cod_change": 0.11081262195130925,
+      "n_prb_band_enter": 6,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "heldout",
+      "config": "Surrogate 0.409",
+      "n": 37,
+      "n_absprb_improved": 35,
+      "n_absprb_worsened": 2,
+      "median_absprb_change": -0.014019828402308698,
+      "weighted_absprb_change": -0.028349675099810293,
+      "n_cod_improved": 21,
+      "median_cod_change": -0.08637416394083886,
+      "n_prb_band_enter": 1,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "heldout",
+      "config": "Surrogate 0.954",
+      "n": 37,
+      "n_absprb_improved": 32,
+      "n_absprb_worsened": 5,
+      "median_absprb_change": -0.02132932104608004,
+      "weighted_absprb_change": -0.0428951181053108,
+      "n_cod_improved": 15,
+      "median_cod_change": 0.09314063902043301,
+      "n_prb_band_enter": 1,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "heldout",
+      "config": "Direct 7.906",
+      "n": 37,
+      "n_absprb_improved": 37,
+      "n_absprb_worsened": 0,
+      "median_absprb_change": -0.04842828803183177,
+      "weighted_absprb_change": -0.04805659760456736,
+      "n_cod_improved": 4,
+      "median_cod_change": 0.4450905042176174,
+      "n_prb_band_enter": 9,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "heldout",
+      "config": "C-posthoc 1.0273",
+      "n": 37,
+      "n_absprb_improved": 37,
+      "n_absprb_worsened": 0,
+      "median_absprb_change": -0.021295155984960387,
+      "weighted_absprb_change": -0.02305917589560563,
+      "n_cod_improved": 21,
+      "median_cod_change": -0.003674127418870299,
+      "n_prb_band_enter": 4,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Direct 1.677",
+      "n": 36,
+      "n_absprb_improved": 36,
+      "n_absprb_worsened": 0,
+      "median_absprb_change": -0.019846012214677772,
+      "weighted_absprb_change": -0.0256819079615769,
+      "n_cod_improved": 14,
+      "median_cod_change": 0.015156604414674923,
+      "n_prb_band_enter": 2,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Direct 2.223",
+      "n": 36,
+      "n_absprb_improved": 36,
+      "n_absprb_worsened": 0,
+      "median_absprb_change": -0.02832120647135613,
+      "weighted_absprb_change": -0.031305788908225295,
+      "n_cod_improved": 13,
+      "median_cod_change": 0.10440678278570026,
+      "n_prb_band_enter": 6,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Surrogate 0.409",
+      "n": 36,
+      "n_absprb_improved": 27,
+      "n_absprb_worsened": 9,
+      "median_absprb_change": -0.012672020712136071,
+      "weighted_absprb_change": -0.025269772237054584,
+      "n_cod_improved": 17,
+      "median_cod_change": 0.01795286999195067,
+      "n_prb_band_enter": 0,
+      "n_prb_band_exit": 1
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Surrogate 0.954",
+      "n": 36,
+      "n_absprb_improved": 31,
+      "n_absprb_worsened": 5,
+      "median_absprb_change": -0.01665131957334444,
+      "weighted_absprb_change": -0.04193595292612886,
+      "n_cod_improved": 13,
+      "median_cod_change": 0.0795830305735441,
+      "n_prb_band_enter": 0,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Direct 7.906",
+      "n": 36,
+      "n_absprb_improved": 35,
+      "n_absprb_worsened": 1,
+      "median_absprb_change": -0.05055985762546579,
+      "weighted_absprb_change": -0.05459726668531775,
+      "n_cod_improved": 8,
+      "median_cod_change": 0.22102466912676544,
+      "n_prb_band_enter": 10,
+      "n_prb_band_exit": 0
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "C-posthoc 1.0273",
+      "n": 36,
+      "n_absprb_improved": 36,
+      "n_absprb_worsened": 0,
+      "median_absprb_change": -0.02073667903214948,
+      "weighted_absprb_change": -0.02299975244530622,
+      "n_cod_improved": 14,
+      "median_cod_change": 0.020387622091266877,
+      "n_prb_band_enter": 3,
+      "n_prb_band_exit": 0
+    }
+  ]
+}
