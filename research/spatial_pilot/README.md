@@ -1,0 +1,34 @@
+# Fair Property Tax — revision audit and additional public-data pilot
+
+Basis: arXiv:2611.27009v1 (November 20, 2026); exact PDF inspected. No changes to original manuscript. The available paper_v15.tex is not the published version. This package is a proposed edit register and a transcription of completed connected-computation outputs, not a fully independently reproducible release.
+
+## Spatial ridge pilot
+
+Source: https://github.com/xiaojie-qian/House_Sales_in_King_Count_USA ; kc_house_data.csv Git blob 2abd61d2f7a5c8cbb5f793fa30d52cb8f7a8ecd1. 21,613 records. 3,500 training transactions sampled from July–November 2014 with deterministic LCG seed 1983, 2,183 January–February 2015 development sales, 4,024 March–April 2015 test sales. Exclude any development parcel in pre-January history, and any test parcel in pre-January history or development. Historical comparable pool includes all pre-January records, not just the training subsample. For training, cutoff is first of sale month minus 30 days; development and test cutoff January 1 minus 30 days. Eligible ages >30 and <=210 days, distinct parcel, approximate distance <=5 km. Weight exp(-distance/1.5-age/120-abs(log-area difference)/0.35-abs(grade difference)/2). Additional features: weighted log price; weighted log price minus comparable log area plus subject log area; log1p count; log1p effective sample size; missing flag. Median test count 496, ESS 126.9429519, zero missing in test; one missing training observation. Static baseline: bedrooms, bathrooms, living area, lot size, floors, waterfront, view, condition, grade, above/basement area, year built, renovation indicator, lat/long, nearby living/lot area. log1p on area variables, standardize training only, unpenalized intercept. Ridge lambda {0.0001,0.001,0.01,0.1}, normalized positive strength {0.5,2,8}. Surrogate weights normalized to mean one, intercept fit jointly. Direct generated via exact affine solution, not a separate optimization solver verification. Match development means and covariance to 25% and 50% reductions relative to ordinary model's development slope. Choose within family using development log RMSE. Maximum affine equivalence error 5.51e-14. All test data already inspected in earlier studies; exploratory only. VEI uses simple floor(n/10) tail groups, not fully audited R6/R7 assignment. Price RMSE direct exponentiation. No new bootstrap, independent period, or CCAO rerun. No verified historical feature vintage; 30-day delay is an assumption. Results are in spatial_ridge_results.csv.
+
+## Edit register (published v1 section numbering)
+
+| Location | Change | Acceptance gate |
+|---|---|---|
+| 1.1 | Add Amornsiripanitch, Lee & Chen, Kuo, Cohen et al.; acknowledge Treder exact scaling; distinguish established weighting and spatial methods. | Verify bibliographic version, equations, novelty language. |
+| 2.3/Table 1 | Adopt final September 2026 IAAO reference, retain historical analysis protocol; distinguish professional point estimates from formal compliance. Update COD by stratum and MKI status only after checking final appendix. | Audit all metrics against final standard, document R6/R7 and sample-size rules. |
+| A.2 | Replace obsolete exposure-draft discrepancy paragraph with final equal-weight convention; retain historical audit note. | Verify final appendix E and executed code. |
+| 3.4/C.1 | State affine-closed class extension, regularized ridge case, matched risk decomposition. | Independent proof/priority review; no universal LightGBM equivalence. |
+| C.2 | Conditional mean/variance/skewness formula and counterexamples. | Check finite moments, normalization, signs; retain population qualification. |
+| D.2-D.3 | Explain diagonal-Hessian descent limitation; exact leaf/split and MM as follow-on prototypes. | Test actual training path, practical penalties, objective scale. |
+| 4.1-4.3 | Add historical availability/feature audit, ordinary retuned comparator, fixed-workflow track, native normalized Surrogate, calibration and comparable-sale ablation. | Frozen data, comparable tuning, independent reproduction. |
+| 5.6 | Add learned-direction diagnostic and operational comparison separately; use common calibration. | Actual CCAO predictions and prospective cohort. |
+| 5.8/G | Fix external anchor and configuration aggregation; acknowledge test-informed filter; retain old results as exploratory. | Rerun on genuinely unseen period. |
+| 6.1/B | Add measurement-error threshold and conditional identification limitation. | No claim to estimate latent noise; distinguish covariance from VEI. |
+| 6.2 | Narrow future work to independent verification, prospective assessor workflow, local and noise-aware corrections. | No promised outcomes. |
+| Data/code statement | Public synthetic and authorized aggregate replication, exact data manifest and access instructions. | License/permission review and independent rerun. |
+
+## Data and literature starting points
+
+- Cook County sales https://datacatalog.cookcountyil.gov/d/wvhk-k5uv ; residential characteristics https://datacatalog.cookcountyil.gov/d/x54s-btds ; historic universe https://datacatalog.cookcountyil.gov/d/nj4t-kc8j ; assessment stages https://datacatalog.cookcountyil.gov/d/uzyt-m557 . Public records are not necessarily identical to research extract or historical vintages.
+- King County official sale extract https://www5.kingcounty.gov/sdc?Layer=rpsale_extr ; verify sale qualification and building history.
+- Philadelphia https://opendataphilly.org/datasets/philadelphia-properties-and-assessment-history/ ; transfer records https://www.phila.gov/2018-10-26-city-releases-open-data-set-of-millions-of-property-records/ .
+- NYC annual sales https://www.nyc.gov/site/finance/property/property-annualized-sales-update.page ; historical assessment rolls, class-specific restrictions.
+- Massachusetts https://www.mass.gov/info-details/massgis-data-property-tax-parcels ; check longitudinal sales and attribute availability.
+- IAAO final standard https://www.iaao.org/wp-content/uploads/Standard_on_Ratio_Studies.pdf ; verified approved September 2026, final appendix E p.87 (PDF index 94). Server returned an older cached screenshot for another page; lock the exact file locally.
+- Treder et al. https://doi.org/10.3389/fpsyt.2021.615754 ; Kuo et al. https://doi.org/10.3389/fpsyt.2021.626677 ; Lee & Chen https://arxiv.org/abs/2605.29255 ; Amornsiripanitch https://www.philadelphiafed.org/consumer-finance/mortgage-markets/why-are-residential-property-tax-rates-regressive ; Cohen et al. https://doi.org/10.1007/s11146-019-09718-8 ; Yang et al. https://proceedings.mlr.press/v139/yang21m.html ; Agarwal et al. https://proceedings.mlr.press/v97/agarwal19d.html ; stochastic compositional gradient descent https://arxiv.org/abs/1411.3803 ; finite-sum variance reduction https://proceedings.mlr.press/v54/lian17a.html .

@@ -1,0 +1,26 @@
+# Fair Property Tax — real-transaction research extension
+
+## Status
+Executed in the conversation's connected GitHub/JavaScript environment on public CSV data, not synthetic inputs. This package contains the rounded reported aggregate results, a locally assembled Node.js reproduction companion, and research notes. The companion was syntax-checked and smoke-tested; the full local rerun was not possible because the container cannot reach the data URLs. The two source CSVs were accessed through the GitHub connector and are not redistributed here. Exact Git blob hashes are checked by the companion. If a source's default branch changes, recover the stated blob version rather than silently substituting current data. No claim is made of official assessor data quality, production workflow validation, or exact reproduction of the original CCAO or ATTOM study.
+
+## Source datasets
+- Ames: Dean De Cock (2011), *Ames, Iowa: Alternative to the Boston Housing Data as an End of Semester Regression Project*, DOI 10.1080/10691898.2011.11889627. CSV mirror: https://github.com/dankicode/Ames_Housing/blob/main/AmesHousing.csv ; Git blob SHA `68c2eaaa7701bfc5254a47922f89a5a9a55e14a0` (2,930 rows). Filter Sale Condition == Normal and positive price (2,413 rows).
+- King County: public historical House Sales in King County benchmark (May 2014–May 2015), CSV mirror https://github.com/xiaojie-qian/House_Sales_in_King_Count_USA/blob/master/kc_house_data.csv (if branch differs, use file at stated blob SHA `2abd61d2f7a5c8cbb5f793fa30d52cb8f7a8ecd1`); 21,613 records. Positive sale price and living area; no independent official arm's-length qualification. One chronological experiment, training subsample 2,500 drawn deterministically from 14,633 earlier sales. Development excludes IDs already in full training pool; test excludes IDs in full training pool or eligible development. Both files were inspected through connector retrieval.
+
+## Local reproduction
+Requires Node.js (tested syntax and smoke case with Node 22). Obtain the exact CSVs and run:
+
+```sh
+node benchmark.mjs --smoke-test
+node benchmark.mjs AmesHousing.csv kc_house_data.csv reproduced
+```
+
+The script includes the independent deterministic histogram gradient-boosted tree learner (not LightGBM), ordinary squared error, Direct with diagonal Hessian, normalized Surrogate, train-only quantile cuts, affine matching, raw correction matching, 500 conditional paired cluster bootstrap draws for King, band policy, repeat-sales audit. The initial connector-side runs used the same core formulas and settings. Local companion refactors common code, so exact numerical parity remains to be confirmed. The CSVs under `results/` are transcriptions of actual tool outputs (not fabricated reruns); `create_reported_results.py` creates them. Output in local reruns has full precision. Relative differences use paired selected configurations. Positive percentage difference in log-RMSE favors ordinary plus affine; negative favors trained method. No row-level data or predictions released.
+
+## Interpretation and limitations
+- Three Ames test years, 1,395 nonoverlapping test transactions; one King County test window, 4,024 unique properties. Test years reuse earlier cohorts as development or training in later folds, so not independent replications of market-level uncertainty. This is a retrospective pilot, not preregistered confirmatory evidence.
+- The richer feature sets were selected without explicit collaborator direction. Historical as-of availability of static transaction attributes cannot be verified; do not describe them as official assessment-date features. Feature sets and tuning budgets differ by family (penalized models have more candidate settings); tuning is bounded. The preliminary larger King run timed out; final pilot uses a 2,500-sale deterministic training subsample, two boosting checkpoints, one depth. No claims about current 994-tree CCAO models.
+- VEI follows v1's equal-weight proxy and extreme-decile contrast at all n, so the 301-sale Ames 2010 test is descriptive, not necessarily the standard's small-sample grouping. PRB is calculated with the same proxy. The band policy uses illustrative point-estimate thresholds, not compliance testing. It was designed after seeing initial results; not independently confirmed. Its 2% guardrail is log-RMSE only, not all relevant operational costs.
+- Repeat-sale audit subtracts each sale month's median log price of single-sale properties, not a proper quality-adjusted index. Repeat prices show large systematic increases and all paired observed structural features are identical, which raises static-record/selection concerns. Half variance shares are descriptive, not estimates or valid bounds of transaction-noise variance. Repeat audit uses the full historical file retrospectively and is not a model input.
+- King bootstrap is conditional on fitted/selected predictions, no temporal, spatial or refit uncertainty. Four intervals individually exclude zero; no multiplicity correction. Prior pilot outcomes guided the research question; no prospective independent test.
+- Source snapshots and actual research data need institutional review before drawing CCAO-specific conclusions.
