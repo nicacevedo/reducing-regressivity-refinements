@@ -1,0 +1,16 @@
+{
+ "artifacts": {
+  "candidate_ledger.json": "f49a2aede56e7d988cbc7fda0aa183f4d716ac5f02a4ce860fdf3c98410e53cb",
+  "maps.json": "67ad8428f8a55252aa06cbbeed5d8b0efa26d81bccbbe42c4454ede6576042d7",
+  "qc_R9.json": "eefd0df3adb5dd2ce7137b2b709666166eb457cc9f3a27553e5a82477ea97b3f",
+  "selection.json": "0d94a52e197a654667519c83a542a02c91145adbc980b723819b70dab0a696f5"
+ },
+ "mode": "technical_smoke",
+ "not_for_analysis": true,
+ "origin": "heldout_primary",
+ "protocol_sha256": "48bb27dcca0f7e25406f899fe2b100a3c514c623dfc01df1838e15aa9d4c8543",
+ "run_id": "smoke-202612151751",
+ "schema": "track_p_sealed/1",
+ "seed": 2025,
+ "technical_smoke": true
+}

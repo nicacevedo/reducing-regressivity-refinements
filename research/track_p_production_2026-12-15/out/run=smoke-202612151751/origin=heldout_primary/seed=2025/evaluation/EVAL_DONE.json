@@ -1,0 +1,14 @@
+{
+ "artifacts": {
+  "contrasts.json": "eb4117873dc5a34ea25383b79d108cfee09dbdbbabca34a95c11ee3c24cbfb8a",
+  "eval_summary.json": "d392c3b0a22c0a393edc1fdeaa3c35b4308f19da3d2c3426c1e48d90edc20b6a"
+ },
+ "mode": "technical_smoke",
+ "not_for_analysis": true,
+ "origin": "heldout_primary",
+ "protocol_sha256": "48bb27dcca0f7e25406f899fe2b100a3c514c623dfc01df1838e15aa9d4c8543",
+ "run_id": "smoke-202612151751",
+ "schema": "track_p_eval_done/1",
+ "seed": 2025,
+ "technical_smoke": true
+}

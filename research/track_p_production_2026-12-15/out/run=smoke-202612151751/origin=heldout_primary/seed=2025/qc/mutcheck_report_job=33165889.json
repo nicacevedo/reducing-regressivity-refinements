@@ -1,0 +1,35 @@
+{
+ "host": "node4413",
+ "mode": "technical_smoke",
+ "origin": "heldout_primary",
+ "passed": true,
+ "run_id": "smoke-202612151751",
+ "schema": "track_p_mutcheck/1",
+ "seed": 2025,
+ "slurm_job_id": "33165889",
+ "variants": {
+  "control": {
+   "all_identical": true,
+   "files_identical_to_original": {
+    "SEALED.json": true,
+    "candidate_ledger.json": true,
+    "maps.json": true,
+    "qc_R9.json": true,
+    "selection.json": true
+   }
+  },
+  "mutated": {
+   "all_identical": true,
+   "evaluate_on_mutated_copy": "refused: task 0: predictions.parquet sha256 mismatch",
+   "files_identical_to_original": {
+    "SEALED.json": true,
+    "candidate_ledger.json": true,
+    "maps.json": true,
+    "qc_R9.json": true,
+    "selection.json": true
+   },
+   "n_E_labels_mutated": 38332,
+   "n_E_pred_nan": 550
+  }
+ }
+}

@@ -35,3 +35,23 @@ Every origin's V and E periods have been used before:
 - **Held-out origin.** E (2023-11-09 to 2024) is the inspected v1 held-out cohort plus 42 sales. V (2023-01-01 to 2023-11-09) is v1 development data.
 - **2025-forward origin.** E is the inspected v1 2025 cohort. V (2024) spans v1 development data and the v1 held-out cohort.
 - **2022 origin.** V (2021) and E (2022) lie inside v1's development folds, which were used for tuning. Track P improves comparative validity: one generator per candidate, independent C/M/V/E blocks, and selection frozen before E is opened. It is **not** fresh confirmation.
+
+## Pre-outcome implementation clarifications (lead, 2026-12-15, before any substantive E evaluation)
+
+The production implementation surfaced five points that the frozen record leaves open. They are resolved here, **before any substantive E metric has been computed**. They change reporting only, never selection.
+
+1. **Holm families.**
+   - **Primary:** A1 (selected Surrogate vs affine, r = 0.25, τ = 0.02, PIN clusters). Reported unadjusted.
+   - **Secondary family 1:** A2–A5, Holm-adjusted together on the paired relative log-RMSE bootstrap p-value.
+   - **Secondary family 2:** A6 across the 8 Surrogate strengths, Holm-adjusted.
+   - **Separate:** B1 is reported on its own.
+   - **Descriptive only, unadjusted:** all sensitivities (r = 0.50, τ = 0.01, township and sale-month clusters, seeds 2026/2027, other origins).
+2. **Analysis B primary.** The per-fraction result at r = 0.25 is primary. The result pooled across fractions is a sensitivity.
+3. **Complexity rank of trained native forms.** The implementation uses 0. Complexity is only the third tie-breaker, after V log-RMSE and RMS displacement, so this is reported as is and not changed.
+4. **Target-transfer flag.** It uses 0.02 at both slope tolerances, as the frozen string specifies.
+5. **C maps before rematching** are included as Analysis B candidates; they are operational C-fitted maps. They are excluded from Analysis A.
+
+Implementation facts recorded at the pilot:
+
+- **Category vocabulary.** It is learned from T only for base fits and from C only for residual learners, with unseen values treated as missing. On all 22 pilot fits this changes no prediction relative to the whole-extract vocabulary (maximum difference 0.0).
+- **Cross-node bit reproducibility.** It requires disabling numpy AVX-512 dispatch and setting `MKL_CBWR=COMPATIBLE`. Every wrapper enforces this.

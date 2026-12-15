@@ -1,0 +1,1 @@
+technical smoke (<=20 trees): pipeline check only, not for analysis
