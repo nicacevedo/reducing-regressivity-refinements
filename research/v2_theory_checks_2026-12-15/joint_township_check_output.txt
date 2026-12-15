@@ -1,0 +1,14 @@
+      cohort           config  n  prb  all3  prb_cod_up  prb_and_cod
+     heldout     Direct 1.677 37   37    10          22           15
+     heldout     Direct 2.223 37   36    10          23           13
+     heldout  Surrogate 0.409 37   35     9          15           20
+     heldout  Surrogate 0.954 37   32     6          20           12
+     heldout     Direct 7.906 37   37     2          33            4
+     heldout C-posthoc 1.0273 37   37    14          16           21
+forward_2025     Direct 1.677 36   36    13          22           14
+forward_2025     Direct 2.223 36   36     9          23           13
+forward_2025  Surrogate 0.409 36   27     9          13           14
+forward_2025  Surrogate 0.954 36   31     5          19           12
+forward_2025     Direct 7.906 36   35     4          27            8
+forward_2025 C-posthoc 1.0273 36   36    10          22           14
+

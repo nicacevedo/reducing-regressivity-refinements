@@ -1,0 +1,11 @@
+PASS 300 random finite populations (6000 random competitors for minimality)
+frontier_attain: 1.421e-14
+frontier_min_violation: 0.000e+00
+tower: 6.661e-16
+premium: 1.421e-14
+cond_moment: 1.998e-15
+sufficiency: 2.842e-14
+transfer: 4.441e-16
+decomp_order1: 1.388e-15
+decomp_order2: 1.388e-15
+max |direction term order1 - order2| = 2.535e-01  (decomposition is order-dependent)

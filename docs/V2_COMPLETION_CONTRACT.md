@@ -144,3 +144,12 @@ From `docs/reviews/2026-12-15_outcomes_1_2_assessment.md`:
 - **(c) The score-sufficiency proposition is untested by the bank.** No comparator fits the weighted score-only target E[wY|S]/E[w|S]. Author decision: add one weighted score-only calibrator per Surrogate strength (C-fit, M-rematched), or disclaim and defer to W08.
 - **(d) The §5.4 transfer-vs-direction decomposition is order-dependent.** Report both orderings or the symmetric split.
 - **(e) Analysis B needs explicit decisions in the freeze record.** The COD reference and units (absolute COD points vs native) and the ordering (protocol §5 "smallest correction" vs R7 lexicographic) both need a dated decision.
+
+
+**Update, 2026-12-15 (later):** items (b), (c) and (e) were decided by the author and recorded in `docs/TRACK_P_FREEZE_2026-12-15.md`:
+
+- contiguous strong-Direct segment, labelled exposure-informed and B-only;
+- weighted score-only calibrator added;
+- Analysis B uses the contract rule, with COD ≤ native + 1 absolute point.
+
+Item (d) is handled in reporting.

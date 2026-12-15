@@ -1,0 +1,246 @@
+{
+ "schema_version": "track_p_freeze/1",
+ "status": "FROZEN",
+ "frozen_on": "2026-12-15",
+ "decided_by": "repository owner (git user nicacevedo), interactive decision 2026-12-15; see docs/TRACK_P_FREEZE_2026-12-15.md",
+ "derived_from": {
+  "path": "research/closure_stage2_2026-12-15/track_p_proposal.json",
+  "sha256": "0b911d40af3091ecff298f9d08441ff143236bb847ad889deef67719fac63b80"
+ },
+ "block_order": [
+  "T",
+  "C",
+  "M",
+  "V",
+  "E"
+ ],
+ "dates_half_open": {
+  "heldout_primary": [
+   "2016-01-01",
+   "2021-01-01",
+   "2022-01-01",
+   "2023-01-01",
+   "2023-11-09",
+   "2025-01-01"
+  ],
+  "forward_2025": [
+   "2016-01-01",
+   "2022-01-01",
+   "2023-01-01",
+   "2024-01-01",
+   "2025-01-01",
+   "2026-01-01"
+  ],
+  "earlier_2022": [
+   "2016-01-01",
+   "2019-01-01",
+   "2020-01-01",
+   "2021-01-01",
+   "2022-01-01",
+   "2023-01-01"
+  ]
+ },
+ "expected_block_counts": {
+  "heldout_primary": {
+   "T": 223226,
+   "C": 46658,
+   "M": 43531,
+   "V": 31150,
+   "E": 38332
+  },
+  "forward_2025": {
+   "T": 269884,
+   "C": 43531,
+   "M": 35491,
+   "V": 33991,
+   "E": 26641
+  },
+  "earlier_2022": {
+   "T": 134261,
+   "C": 43621,
+   "M": 45344,
+   "V": 46658,
+   "E": 43531
+  }
+ },
+ "origins": [
+  "heldout_primary",
+  "forward_2025",
+  "earlier_2022"
+ ],
+ "primary_origin": "heldout_primary",
+ "all_origins_exposed": true,
+ "fresh_origin": null,
+ "seeds": {
+  "primary": 2025,
+  "sensitivity": [
+   2026,
+   2027
+  ]
+ },
+ "direct_rho": [
+  0.1,
+  0.2329951810515372,
+  0.4094915062380425,
+  0.954095476349994,
+  1.6768329368110082,
+  2.2229964825261943,
+  5.963623316594643,
+  13.894954943731374
+ ],
+ "surrogate_rho": [
+  0.1,
+  0.2329951810515372,
+  0.4094915062380425,
+  0.954095476349994,
+  1.4563484775012436,
+  2.559547922699536,
+  5.963623316594643,
+  13.894954943731374
+ ],
+ "direct_rho_strong_B_only": [
+  15.998587196060573,
+  18.420699693267164,
+  21.209508879201906,
+  24.420530945486497
+ ],
+ "strong_direct_label": "exposure-informed coverage: contiguous archived-grid segment chosen after inspecting forward-2025 outcomes (docs/research/V2_HISTORICAL_AGGREGATE_AUDIT.md:16); Analysis B only; excluded from Analysis A and from every primary conclusion",
+ "score_shape_lambdas": [
+  0,
+  1,
+  10,
+  100
+ ],
+ "hinge_interior_knots": [
+  5,
+  9
+ ],
+ "map_constraint_variants": [
+  "monotone",
+  "unconstrained"
+ ],
+ "target_fractions": [
+  0.25,
+  0.5
+ ],
+ "primary_target_fraction": 0.25,
+ "C_map_target": "(1-r)*beta_native on C (C labels only)",
+ "M_rematch_target": "(1-r)*beta_native on M; positive affine; mean and slope error <= 1e-9",
+ "matching_tolerance": 1e-09,
+ "weighted_score_calibrator": {
+  "enabled": true,
+  "form": "weighted isotonic regression of y on the native score, fitted on C, clipped tails",
+  "weight": "1 + rho*(y - mean_C(y))^2 (Surrogate training weight, unnormalized, centred on the fitting-sample mean)",
+  "rho_grid": "surrogate_rho",
+  "then": "M positive affine rematch",
+  "paired_contrast": "Surrogate rho (rematched) vs weighted calibrator at the same rho"
+ },
+ "residual_learners": {
+  "params": {
+   "n_estimators": 100,
+   "learning_rate": 0.05,
+   "num_leaves": 7,
+   "min_child_samples": 200,
+   "n_jobs": 1,
+   "verbosity": -1
+  },
+  "seed": "run seed",
+  "target": "y - native score on C",
+  "inputs": {
+   "resid_score": [
+    "s"
+   ],
+   "resid_features": [
+    "s",
+    "95 v1 predictors"
+   ]
+  },
+  "category_vocabulary": "C only; unseen categories -> missing",
+  "orig_root_required": true
+ },
+ "analysis_A": {
+  "eligible": "M-rematched forms only (affine, score maps, isotonic, weighted isotonic, residual learners, custom-zero/Direct/Surrogate rematched); strong Direct excluded",
+  "slope_guard": "abs(beta_V(g) - beta_V(affine)) <= 0.02",
+  "slope_guard_sensitivity": 0.01,
+  "rmse_guard": "RMSE_V(g) <= 1.02 * RMSE_V(affine)",
+  "rank": [
+   "V log-RMSE",
+   "abs(beta_V(g) - beta_V(affine))",
+   "stable id"
+  ],
+  "empty_family": "recorded infeasible; affine reported separately as the reference, never as family success",
+  "target_transfer_flag": "abs(beta_V(affine) - beta*_M) > 0.02"
+ },
+ "analysis_B": {
+  "guards": {
+   "abs_prb_max": 0.05,
+   "abs_vei_point_max_pp": 10,
+   "rmse_max_rel_native": 0.02,
+   "median_ratio_band": [
+    0.9,
+    1.1
+   ],
+   "cod_max_increase_abs_points_vs_native": 1.0
+  },
+  "rank": [
+   "V log-RMSE",
+   "RMS displacement from native score on V",
+   "complexity",
+   "stable id"
+  ],
+  "candidates": "all candidate forms (incl. native, level and rematched trained forms, strong Direct) plus no correction",
+  "fallback": "native, reported as V-infeasible; separate from E failure of a frozen eligible policy",
+  "descriptive_only": [
+   "VEI Step 6 interval",
+   "PRD",
+   "township diagnostics"
+  ]
+ },
+ "inference": {
+  "bootstrap": "paired PIN-cluster, fixed fits, approved R7 VEI each replicate",
+  "replicates": 999,
+  "sensitivity_clusters": [
+   "township",
+   "sale_month"
+  ],
+  "interval_levels": [
+   0.9,
+   0.95
+  ],
+  "margins": {
+   "rmse_relative": 0.005,
+   "prb_absolute": 0.01,
+   "vei_pp": 1,
+   "cod_pp": 0.5
+  },
+  "equivalence_rule": "90% paired interval for relative log-RMSE inside +/-0.5%",
+  "multiplicity": "Holm within secondary families",
+  "fitting_uncertainty": "3 seeds x 3 origins refit/reselect, sensitivity only"
+ },
+ "qc_gate_R9": [
+  "lineage identical across all tasks",
+  "block counts equal expected_block_counts",
+  "custom-zero vs native difference reported",
+  "M matching <= 1e-9",
+  "C maps pass moment/monotonicity/KKT audit",
+  "selection artifacts hashed and written before any E read",
+  "every failed/fallback/infeasible candidate listed"
+ ],
+ "approvals": {
+  "private_retrospective_execution": true,
+  "publication": false,
+  "fresh_cohort_nonexposure": "not_applicable_all_origins_exposed"
+ },
+ "signoffs": {
+  "archive": true,
+  "standard_hash_and_examples": true,
+  "canonical_lineage": true,
+  "as_of_scope": true,
+  "splits_and_budget": true,
+  "endpoints_and_margins": true
+ },
+ "signoff_basis": {
+  "as_of_scope": "accepted as a stated limitation: canonical mixed-vintage 2025 snapshot, 95 v1 predictors (W05 separate)",
+  "endpoints_and_margins": "proposal values frozen as proposed; Analysis B contract rule"
+ }
+}
