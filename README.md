@@ -30,6 +30,7 @@ See [the handoff and verification report](docs/HANDOFF.md) and the [nine researc
 | research/spatial_pilot | Smaller spatial ridge pilot | Historical exploratory result |
 | research/consolidated | Expanded spatial ridge, updated VEI example, minibatch diagnostic, literature and manuscript register | Exploratory results and numerical checks |
 | research/review_response_2026-12-14 | Shape-aware matched comparator, public-data reruns and spatial level audit | Synthetic and historical evidence; CCAO execution pending |
+| research/review_pass2_2026-12-14 | Second-pass reanalysis of the shape benchmark: selection rules, paired SEs, pure vs rematched Surrogate, non-monotone and score-plus-features maps, VEI/PRB/COD ([review](docs/reviews/2026-12-14_second_pass_review.md)) | Executed-exploratory, synthetic only |
 | research/review_checks_2026-12-14 | Independent derivation checks, same-code LightGBM re-run comparison, W07 mixed-objective check | Review evidence; not new experiments on new data |
 
 | [research/neural_w07_20261214](research/neural_w07_20261214) | Mixed Direct–Surrogate population solution, limiting covariance, 234 MLP fits, gradient checks and matched comparisons | Executed synthetic pilot; real-data and retuned validation outstanding |
