@@ -104,3 +104,10 @@ Source: [review of closure proposals](reviews/2026-12-14_review_of_closure_propo
 - **§5 item 4.** The 2016 provenance is *not yet* wording-only. Full-file identity, duplicate/append integrity, schema, eligibility and feature-vintage consistency remain to be checked.
 - **R12 wording.** v1's tie rule gives the *lowest* MKI among tie orders. "More conservative" depends on the reference band and should not be used.
 - **W02 status.** The dCor gap is closed: 1,508/1,508 values reproduce to ≤ 1.1e-11.
+
+## 7. Update (2026-12-15)
+
+- The 2016 provenance in §1 is now **established**, not just probable: full-file sha256 identity with CCAO's public 2025 training file, and identical 2016 rows on all shared columns.
+- New qualification: the feature vintage is mixed (30/95 predictors revised between vintages for overlapping rows; FINDINGS R26).
+- The row-lineage gate passed (FINDINGS R21). A private stable sale map exists outside Git.
+- W01 has been executed under the approved standard (R20).

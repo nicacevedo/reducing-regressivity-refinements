@@ -89,6 +89,16 @@ Outputs: `prb_mechanism_summary.csv`, `prb_mechanism_groups.csv`, `shape_polariz
   - 2022 origin: 134,261 / 43,621 / 45,344 / 46,658 / 43,531.
   - The held-out-origin E block includes all 148 sales of 2023-11-09, so it is not v1's 38,290-sale held-out set.
 
+## 6. W02 narrow provenance of the 2016 rows (`provenance_2016.py`; output `provenance_2016.csv`)
+
+- **Full-file identity established.** The original project's `training_data_old.parquet` is byte-identical to CCAO's public `models/inputs/res/2025/training_data.parquet` (sha256 `3c29e955…7006`, downloaded 2026-12-15).
+- **Append integrity.** The 48,212 rows from 2016 in the canonical extract are identical to the public file's 2016 rows on all 201 shared columns, keyed by (document, PIN, card); 44,299 of them are eligible. No 2016 document appears in another year.
+- **Mixed feature vintage (new).** The 358,790 overlapping non-multicard 2017–2024 rows were compared between the public file (February 2025) and the CCAO-provided extract. Sale price is unchanged, but:
+  - `sv_is_outlier`, the eligibility flag, differs for 1.0% of rows;
+  - **30 of the 95 predictors** differ: foreclosure proximity in 40% of rows; 16 ACS variables in ~5–9.5%; school/municipality fields in ~1%; time features in ~0.1%.
+
+  v1's 2016 rows (11.6% of the eligible 2016–2024 sample) therefore carry the older public vintage, while 2017–2025 rows carry the later CCAO revision. This is a disclosure item for v1 §4.1 and a candidate Track P sensitivity (T without 2016), not evidence of an error.
+
 ## Limitations
 
 - Shape polarization and transfer use evaluation-cohort quantities, so they are descriptive.

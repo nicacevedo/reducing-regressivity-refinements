@@ -96,6 +96,7 @@ Run record: [research/canonical_data_map_2026-12-14](../research/canonical_data_
 | R23 | Shape polarization (both roots, 332 configs, identity exact): Direct adds a small positive cross term (reinforces baseline nonlinearity, held-out); Surrogate's cross term strongly negative (−0.24 to −0.74 G₀) with growing own-shape term; min G/G₀ 0.859 (held-out) / 0.759 (2025) | Descriptive (evaluation-matched decomposition) |
 | R24 | Transfer τ = (1+β_test)/(1+β_CV): Surrogate rises with ρ to ≥ 1 (0.997→1.018 held-out; 0.978→1.004 2025), Direct stays < 1; Surrogate lowers level with ρ (mean residual −0.058→−0.120 held-out) | Descriptive; not matched; supports transfer as hypothesis only |
 | R25 | Track P adapter and post-hoc runner implemented with freeze gates; technical smoke (20 trees, 3 tasks) runs end to end. Smoke exposed a selection-rule defect: with τ_β = 0.02 even the affine reference fails V transfer, yet is used as fallback (fix proposed in protocol v0.3 R6) | Not a result; design QC |
+| R26 | 2016 provenance established: the source file is byte-identical to CCAO's public 2025 training file; 2016 rows identical on all 201 shared columns. But v1's training data mixes vintages: for overlapping 2017–2024 rows, the later CCAO extract revised 30/95 predictors (foreclosure proximity 40% of rows, ACS ~9.5%) and the outlier flag (1.0%); sale prices unchanged | Executed verification; `provenance_2016.csv`; v1 §4.1 wording + optional sensitivity |
 
 ## Scientific direction
 
