@@ -13,6 +13,10 @@ Companion research workspace for [Fair Property Tax: Reducing Regressivity in Ma
 - [Collaboration instructions](AGENTS.md): shared workflow for humans and coding/research agents.
 - [Import provenance](docs/IMPORT.md): original artifacts, transfer limitations and reproduction status.
 
+## Current collaboration status
+
+See [the handoff and verification report](docs/HANDOFF.md) and the [nine research issues](https://github.com/nicacevedo/reducing-regressivity-refinements/issues). The initial import contains the complete experiment source code and the principal numerical outputs; the exact artifact restoration workflow is documented in [IMPORT.md](docs/IMPORT.md).
+
 ## Research packages
 
 | Path | Contents | Evidence status |
