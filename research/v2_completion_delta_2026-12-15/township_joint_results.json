@@ -1,0 +1,183 @@
+{
+  "source": "research/v2_manuscript_assessment_2026-12-15/out/township_metrics.csv",
+  "source_blob": "8e430413ae49ea221e34187cdb883ea7bbd195d0",
+  "scope": "Retrospective aggregate arithmetic; no fits, no local VEI, not compliance",
+  "results": [
+    {
+      "cohort": "heldout",
+      "config": "Direct 1.677",
+      "n": 37,
+      "prb_improved": 37,
+      "prb_and_cod": 15,
+      "prb_and_rmse": 21,
+      "all_three": 10,
+      "prb_improved_with_cod_up": 22,
+      "joint_local_research_guards": 9
+    },
+    {
+      "cohort": "heldout",
+      "config": "Direct 2.223",
+      "n": 37,
+      "prb_improved": 36,
+      "prb_and_cod": 13,
+      "prb_and_rmse": 24,
+      "all_three": 10,
+      "prb_improved_with_cod_up": 23,
+      "joint_local_research_guards": 10
+    },
+    {
+      "cohort": "heldout",
+      "config": "Surrogate 0.409",
+      "n": 37,
+      "prb_improved": 35,
+      "prb_and_cod": 20,
+      "prb_and_rmse": 13,
+      "all_three": 9,
+      "prb_improved_with_cod_up": 15,
+      "joint_local_research_guards": 5
+    },
+    {
+      "cohort": "heldout",
+      "config": "Surrogate 0.954",
+      "n": 37,
+      "prb_improved": 32,
+      "prb_and_cod": 12,
+      "prb_and_rmse": 15,
+      "all_three": 6,
+      "prb_improved_with_cod_up": 20,
+      "joint_local_research_guards": 6
+    },
+    {
+      "cohort": "heldout",
+      "config": "Direct 7.906",
+      "n": 37,
+      "prb_improved": 37,
+      "prb_and_cod": 4,
+      "prb_and_rmse": 18,
+      "all_three": 2,
+      "prb_improved_with_cod_up": 33,
+      "joint_local_research_guards": 12
+    },
+    {
+      "cohort": "heldout",
+      "config": "Linear",
+      "n": 37,
+      "prb_improved": 28,
+      "prb_and_cod": 0,
+      "prb_and_rmse": 1,
+      "all_three": 0,
+      "prb_improved_with_cod_up": 28,
+      "joint_local_research_guards": 0
+    },
+    {
+      "cohort": "heldout",
+      "config": "Ordinary LightGBM",
+      "n": 37,
+      "prb_improved": 17,
+      "prb_and_cod": 13,
+      "prb_and_rmse": 10,
+      "all_three": 9,
+      "prb_improved_with_cod_up": 4,
+      "joint_local_research_guards": 5
+    },
+    {
+      "cohort": "heldout",
+      "config": "C-posthoc 1.0273",
+      "n": 37,
+      "prb_improved": 37,
+      "prb_and_cod": 21,
+      "prb_and_rmse": 25,
+      "all_three": 14,
+      "prb_improved_with_cod_up": 16,
+      "joint_local_research_guards": 9
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Direct 1.677",
+      "n": 36,
+      "prb_improved": 36,
+      "prb_and_cod": 14,
+      "prb_and_rmse": 29,
+      "all_three": 13,
+      "prb_improved_with_cod_up": 22,
+      "joint_local_research_guards": 6
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Direct 2.223",
+      "n": 36,
+      "prb_improved": 36,
+      "prb_and_cod": 13,
+      "prb_and_rmse": 26,
+      "all_three": 9,
+      "prb_improved_with_cod_up": 23,
+      "joint_local_research_guards": 10
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Surrogate 0.409",
+      "n": 36,
+      "prb_improved": 27,
+      "prb_and_cod": 14,
+      "prb_and_rmse": 15,
+      "all_three": 9,
+      "prb_improved_with_cod_up": 13,
+      "joint_local_research_guards": 3
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Surrogate 0.954",
+      "n": 36,
+      "prb_improved": 31,
+      "prb_and_cod": 12,
+      "prb_and_rmse": 15,
+      "all_three": 5,
+      "prb_improved_with_cod_up": 19,
+      "joint_local_research_guards": 4
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Direct 7.906",
+      "n": 36,
+      "prb_improved": 35,
+      "prb_and_cod": 8,
+      "prb_and_rmse": 18,
+      "all_three": 4,
+      "prb_improved_with_cod_up": 27,
+      "joint_local_research_guards": 13
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Linear",
+      "n": 36,
+      "prb_improved": 25,
+      "prb_and_cod": 0,
+      "prb_and_rmse": 1,
+      "all_three": 0,
+      "prb_improved_with_cod_up": 25,
+      "joint_local_research_guards": 0
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "Ordinary LightGBM",
+      "n": 36,
+      "prb_improved": 11,
+      "prb_and_cod": 7,
+      "prb_and_rmse": 9,
+      "all_three": 7,
+      "prb_improved_with_cod_up": 4,
+      "joint_local_research_guards": 2
+    },
+    {
+      "cohort": "forward_2025",
+      "config": "C-posthoc 1.0273",
+      "n": 36,
+      "prb_improved": 36,
+      "prb_and_cod": 14,
+      "prb_and_rmse": 28,
+      "all_three": 10,
+      "prb_improved_with_cod_up": 22,
+      "joint_local_research_guards": 7
+    }
+  ]
+}
