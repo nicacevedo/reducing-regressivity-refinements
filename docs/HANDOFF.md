@@ -1,5 +1,11 @@
 # Collaboration handoff — initial import
 
+## Targeted completion checkpoint (2026-12-15)
+
+- [Targeted completion addendum](V2_TARGETED_COMPLETION_ADDENDUM.md): nested-information ordinary-risk frontier, frozen rematch transfer identity, source-level Track P runner defects, and closure requirements. No protocol amendment or production authorization.
+- [Joint local diagnostic](../research/v2_completion_delta_2026-12-15/township_joint_results.json): exact paired township aggregate audit, 37 held-out / 36 forward; simultaneous PRB, COD and accuracy comparison. Code and results committed at `f724a25` and `935a4a5`. This is retrospective, not local compliance or new fits.
+- Author-review working manuscript reconstruction and local numerical verification delivered privately, not committed. Authoritative source, corrected private paired R7 bootstrap, Track P implementation and execution, fresh data and approval remain open. Continue from existing source and production workflow, not a new rewrite.
+
 ## Controlling completion checkpoint (2026-12-15)
 
 - [V2_COMPLETION_CONTRACT.md](V2_COMPLETION_CONTRACT.md) is the consolidated **proposed authoring and execution acceptance contract**; it does not authorize runs or supersede signed protocol decisions. Read it before undertaking further work. Prior review records retained.
