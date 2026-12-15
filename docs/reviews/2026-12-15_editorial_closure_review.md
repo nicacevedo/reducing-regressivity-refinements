@@ -112,3 +112,13 @@ The response's refinement of the theory–evidence reconciliation is correct and
 - Tectonic build and page inspection.
 
 **Not run:** pdfLaTeX, web literature checks, `CCAO_v2_finish.zip` tests.
+
+## Addendum (2026-12-15, later): published-v1 corrections
+
+This addendum is checked against the arXiv HTML of 2611.27009v1 and agrees with `2026-12-15_editorial_final_check.md` (A5). Three statements above need correcting:
+
+1. **The LightGBM tuning sentence** ("tuned … (994 trees) on the seven folds using price-scale RMSE") is stated verbatim in published v1 §4.2. Removing it was over-conservative. It should be kept and attributed to v1; only the tuning *artifacts* remain untraced.
+2. **The 20,988 overlapping validation sales** are stated verbatim in v1 §4.2 and its appendix. The number is published, not derived.
+3. **The largest positive Surrogate interaction strengths** are 0.0494171 (held-out) and 0.0079060 (2025). The bounds "ρ ≤ 0.049 / ≤ 0.0079" exclude these points and should not be used.
+
+See `2026-12-15_publication_readiness_review.md`.
