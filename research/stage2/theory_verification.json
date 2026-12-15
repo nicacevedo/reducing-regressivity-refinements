@@ -1,0 +1,18 @@
+{
+  "random_trials": 250,
+  "max_union_objective_error": 0.0,
+  "max_bound_violation": 1.8189894035458565e-12,
+  "max_leaf_solution_error": 1.3322676295501878e-15,
+  "max_split_score_error": 3.979039320256561e-13,
+  "max_majorizer_violation": 0.0,
+  "max_tangent_expansion_error": 4.263256414560601e-14,
+  "diagonal_ascent_example": {
+    "n": 100,
+    "rho": 128.0,
+    "eta": 0.1,
+    "initial_J": 65.0,
+    "diagonal_J": 570.8187091017247,
+    "exact_J": 52.650000000000055,
+    "full_exact_J": 0.0
+  }
+}
