@@ -39,6 +39,14 @@ Review 2026-12-14 ([critical review](reviews/2026-12-14_critical_review.md)) rec
 - P1 decisive experiment: the W06/W08 ΔNL comparison.
 - Defer: W07, W16 and W18–W20 for v2.
 
+### Review-response execution update
+
+- Completed: published Table 17 all-target audit, Appendix G slope-label and input verification, same-code public benchmark reruns, corrected pilot VEI grouping, independent spatial level/spread decomposition, synthetic shape-aware monotone comparator (R05–R09).
+- W01 remains open: official adoption text verified, but exact PDF archival and canonical predictions/ties/inference outstanding.
+- W06/W08: execute the [shape-aware protocol](../research/review_response_2026-12-14/README.md) on authorized CCAO predictions; report signed absolute shape gap and normalized metric, mean-only reference and all guardrail failures.
+- W05: spatial information comparison remains high-value on CCAO; use mean-only reference, historically verified features, fresh dates. Public reproduction is not new validation.
+- W07/W16 remain follow-on; no further algorithm expansion before principal comparison.
+
 ## Scope
 Current-paper essentials: standards, baseline/reproducibility, credible comparisons and calibration, population characterization, measurement-error sensitivity, stronger uncertainty/local diagnostics and concise communication. Conditional: spatial information and neural validation if completed, official shadow and fresh external. Follow-on: full identification, multimoment/local theory, exact boosting/MM, robust operational policies, unsold inventory and tax bills, specialized architecture. No further penalty grids or unrelated datasets solely for volume.
 
