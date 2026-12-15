@@ -1,5 +1,10 @@
 # Collaboration handoff — initial import
 
+## Historical-core delivery (2026-12-15)
+
+- [Display reconstruction and integration evidence](../research/v2_historical_core_delivery_2026-12-15/README.md): joined 332 historical level/VEI rows and recovered 60 observed-price bin summaries from the original matched-development archive (custom-zero, constrained Direct/Surrogate and affine). New full paths and partial ratio profiles were rendered in the private authoring package. Exact v43 and private rev2 not accessible, no claim of authoritative integration. Retain final-pass 57ef936 with weak-penalty deviation interpreted as reference scale, not identified noise. No model fits or protocol amendments. Table 20 local recovery, original full assets/bibliography, author approval and Track P remain gated.
+
+
 ## Publication-readiness checkpoint (2026-12-15)
 
 - [Publication-readiness contract](V2_PUBLICATION_READINESS.md) consolidates final authoring/release gates and clarifies the existing editorial spec. [Final targeted check](reviews/2026-12-15_editorial_final_check.md) qualifies the finite expansion range and published 994-tree tuning claim.

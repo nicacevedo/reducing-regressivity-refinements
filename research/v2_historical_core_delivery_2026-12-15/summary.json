@@ -1,0 +1,62 @@
+[
+  {
+    "cohort": "heldout",
+    "family": "Direct",
+    "point_band_min": {
+      "cohort": "heldout",
+      "family": "Direct",
+      "strength_index": 67,
+      "rho": 12.067926406393289,
+      "config_id": "a4b47921cd7c979f",
+      "relative_native_log_rmse_pct": 1.7244420413737416,
+      "vei_pct": -8.562411011707844,
+      "lo90_pct": -10.53092078239767,
+      "hi90_pct": -6.593901241018019
+    }
+  },
+  {
+    "cohort": "heldout",
+    "family": "Surrogate",
+    "point_band_min": {
+      "cohort": "heldout",
+      "family": "Surrogate",
+      "strength_index": 51,
+      "rho": 1.2648552168552958,
+      "config_id": "1101f99c3d8319e0",
+      "relative_native_log_rmse_pct": 3.8066360371903807,
+      "vei_pct": -9.025480538775977,
+      "lo90_pct": -10.862477513883096,
+      "hi90_pct": -7.1884835636688535
+    }
+  },
+  {
+    "cohort": "forward_2025",
+    "family": "Direct",
+    "point_band_min": {
+      "cohort": "forward_2025",
+      "family": "Direct",
+      "strength_index": 70,
+      "rho": 18.420699693267164,
+      "config_id": "745f6c212471d3be",
+      "relative_native_log_rmse_pct": 1.6420365107353785,
+      "vei_pct": -9.113693276338324,
+      "lo90_pct": -11.35149406427068,
+      "hi90_pct": -6.8758924884059685
+    }
+  },
+  {
+    "cohort": "forward_2025",
+    "family": "Surrogate",
+    "point_band_min": {
+      "cohort": "forward_2025",
+      "family": "Surrogate",
+      "strength_index": 56,
+      "rho": 2.559547922699536,
+      "config_id": "668324412c04438f",
+      "relative_native_log_rmse_pct": 3.7741177985292973,
+      "vei_pct": -9.05444460454458,
+      "lo90_pct": -11.089736644469046,
+      "hi90_pct": -7.019152564620115
+    }
+  }
+]
