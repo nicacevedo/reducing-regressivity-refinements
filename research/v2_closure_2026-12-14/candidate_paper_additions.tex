@@ -1,0 +1,45 @@
+% Candidate v2 additions, not a replacement for v43 and not a compiled manuscript.
+% Review notation, theorem numbering, bibliography and scope against exact v1.
+% No empirical claims from new CCAO fits. Include only after proof/priority review.
+% Suggested concise insertion at the end of Section 3.4; proof in Appendix C.
+\paragraph{First-order correction and nonlinear residual structure.}
+A reduction in the covariance targeted by the Direct objective need not reduce nonlinear residual structure. Let $Y$ denote log sale price, $B=\operatorname{Var}(Y)>0$, $k=\operatorname{Cov}(f,Y)$, and let $\mathcal{L}f=(I-\Pi_{\mathrm{aff}})\mathbb{E}[f\mid Y]$, where $\Pi_{\mathrm{aff}}$ projects onto the affine span of $1$ and $Y$. Write $G(f)=\|\mathcal{L}f\|_2^2$ for the population numerator of the nonlinearity gap. Since the affine part of $f-Y$ is removed by this operator, a positive affine correction $g=a+bf$ satisfies
+\begin{equation}
+G(g)=b^2G(f),\qquad
+\beta_{\log}(g)=b\{1+\beta_{\log}(f)\}-1.
+\end{equation}
+Moreover, if the residual variance is positive,
+\begin{equation}
+\Delta_{\mathrm{NL}}(g)=\frac{b^2 G(f)}{b^2\operatorname{Var}(f)+B-2bk}.
+\end{equation}
+For $G(f)>0$ and $k>0$, this last expression increases with $b$ up to the first-order neutrality point $b=B/k$. Thus the first-order correction can itself amplify nonlinear conditional-mean patterns, even without a change in the learned prediction direction. This is a population statement on a fixed distribution; the finite cross-fitted estimator and retrained tree ensembles need not follow it exactly. It motivates a separate comparison with nonlinear post-hoc transformations.
+
+% Appendix proof / additional material (optional, choose only the useful results).
+\paragraph{Proof and estimator qualification.}
+Linearity of conditional expectation and of $I-\Pi_{\mathrm{aff}}$ gives $\mathcal{L}(a+bf)=b\mathcal{L}f$. The variance identity follows directly from $\operatorname{Var}(bf-Y)$. Differentiation gives
+\[
+\frac{d\Delta_{\mathrm{NL}}(a+bf)}{db}=\frac{2bG(f)(B-bk)}{\{b^2\operatorname{Var}(f)+B-2bk\}^2}.
+\]
+For fixed fold-specific least-squares residual operators, the empirical signed gap also scales by $b^2$ if both affine and spline regressions reproduce constants and log sale price on omitted rows. Constant extrapolation outside the fitting range can violate the latter property. We retain the executed estimator for comparison with the original results and report an affine-preserving sensitivity [insert only if executed].
+
+\paragraph{An accuracy bound at fixed slope.}
+Let $m(X)=\mathbb{E}[Y\mid X]$, $A=\operatorname{Var}(m)>0$, and $\mu=\mathbb{E}Y$. At a positive target covariance $k_\star$, the squared-loss minimizing predictor with mean $\mu$ is $f_D=\mu+(k_\star/A)(m-\mu)$. Any feasible alternative $f=f_D+h$ satisfies $\mathbb{E}h=0$ and $\operatorname{Cov}(h,Y)=0$, hence $\operatorname{Cov}(h,m)=0$. By orthogonality its excess risk is $\mathbb{E}h^2$. Since $\mathcal L$ is a contraction, $\sqrt{G(f_D)}-\sqrt{G(f)}\leq \|\mathcal Lh\|_2\leq \|h\|_2$. In particular, for a target $g_\star<G(f_D)$, any predictor reaching $G(f)\leq g_\star$ at the same mean and covariance has excess squared log-error at least
+\[
+\big(\sqrt{G(f_D)}-\sqrt{g_\star}\big)^2.
+\]
+This bound concerns the exact population minimum at the fixed target, not an arbitrary fitted baseline; feasibility of the shape target is not guaranteed.
+
+\paragraph{Conditional moments and score-only correction.}
+The Surrogate population minimizer is the weighted conditional mean. With $a=m(X)-\mu$, $v=\operatorname{Var}(Y\mid X)$ and $\kappa_3=\mathbb{E}[(Y-m)^3\mid X]$, its shift from $m$ is
+\[
+\frac{\rho(2av+\kappa_3)}{1+\rho(a^2+v)}.
+\]
+When conditional errors are symmetric and homoskedastic, this is a smooth function of the ordinary conditional-mean score alone; the resulting map is increasing, since its derivative is bounded below by $1-\rho v/[4(1+\rho v)]$. If conditional variance or skewness varies beyond the score, the weighted conditional mean may use information not captured by that score. Neither property establishes dominance on held-out squared loss or assessor-facing equity metrics. [Insert empirical mechanism comparison only when executed.]
+
+% Candidate paragraph for Section 5.6 (no empirical insert until W06).
+\paragraph{Comparing directions and their transfer.}
+Matching a development mean and covariance isolates the direction of a prediction on that sample. For a predictor $s$ with positive development covariance, let $P$ and $Q$ denote the development and evaluation distributions, respectively. A frozen positive affine map of $s$ calibrated to development slope $\beta_\star$ satisfies
+\[
+1+\beta_Q=(1+\beta_\star)\frac{1+\beta_Q(s)}{1+\beta_P(s)}.
+\]
+Consequently, a common development slope does not imply a common evaluation slope. We distinguish the mean and spread adjustments, report the realized slopes together with log-price loss, and separately examine assessor-facing ratio measures. [Report the controlled comparator bank and uncertainty only after execution.]

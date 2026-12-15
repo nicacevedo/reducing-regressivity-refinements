@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "checks": 413,
+  "max_absolute_errors": {
+    "population_G_scaling": 2.220446049250313e-16,
+    "beta_affine": 0,
+    "normalized_shape_derivative": 1.8924944944487265e-11,
+    "risk_cost_at_fixed_covariance": 1.1657341758564144e-15,
+    "fixed_covariance": 1.7763568394002505e-15,
+    "information_variance": 3.0531133177191805e-16,
+    "information_frontier": 1.0547118733938987e-15,
+    "finite_operator_identity": 1.1102230246251565e-16,
+    "affine_preserving_OOF": 1.1102230246251565e-16,
+    "transfer_slope": 3.3306690738754696e-16,
+    "transfer_level": 1.6653345369377348e-16,
+    "error_decomposition": 3.3306690738754696e-16,
+    "orthogonality_identity": 2.7755575615628914e-16,
+    "PRB_proxy_decomposition": 5.551115123125783e-16,
+    "PRB_level_invariance": 4.440892098500626e-16,
+    "neutral_mean": 1.1250259982868254e-16,
+    "neutral_beta": 2.914335439641036e-16,
+    "neutral_cov": 1.532107773982716e-16,
+    "neutral_stationarity": 2.864289338439558e-14
+  },
+  "constant_tail_example": {
+    "G": 0.15667272442406752,
+    "G_transformed": 0.30695903081466874,
+    "predicted_b2G": 0.3070785398711723,
+    "operator_prediction": 0.3069590308146687,
+    "discrepancy": -0.00011950905650354171,
+    "spline_Y_rms": 0.007962294915488981,
+    "affine_Y_rms": 4.3330447949283594e-16,
+    "spline_constant_rms": 3.2231997123546577e-16,
+    "normalized": 0.5045069933056514,
+    "normalized_transformed": 0.7812035235500399
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "seed": 20261214,
+  "scope": "algebra and implementation checks; no empirical model fitting or CCAO evidence"
+}
