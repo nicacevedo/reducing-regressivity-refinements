@@ -1,0 +1,40 @@
+# Research roadmap and gap-closing backlog
+
+P0 correctness and provenance, P1 high-value v2 evidence, P2 conditional or follow-on. Status refers to this workspace, not author approval. Research priorities are proposed, not promised deadlines.
+
+| ID | Priority | Work package / deliverable | Current state / acceptance |
+|---|---|---|---|
+| W01 | P0 | Final IAAO standard and canonical metric audit | Example numerical check done; archive approved PDF, exact metric parity, tie and grouping tests, recompute v1 and pilots |
+| W02 | P0 | Freeze v1 and claim-to-evidence / executed-code audit | Exact published PDF reviewed; obtain canonical source, commits/configs, data manifests; trace all claims; leakage, overlap, external zero anchor, filter and grid audit |
+| W03 | P1 | Replication release | This public research import and exact archive supplement; obtain permission, reproducible synthetic/public CCAO baseline, clean rerun, versions and approved aggregates |
+| W04 | P1 | Canonical baseline and native/custom parity | Pilot single parity; exact CCAO scaling/weights, feature subsampling, zero controls, tests |
+| W05 | P1 | Spatial–temporal information package | Historical King ridge pilot done; exact as-of CCAO comparable package, ablation and frozen evaluation |
+| W06 | P1 | Matched and retuned comparative frontiers | Synthetic/historical pilots done; CCAO affine/monotone/K-segment/density weighting and normalized Surrogate, equal budgets, no-intervention |
+| W07 | P1 | Ridge/GAM/MLP + NN stochastic objective | Ridge formulas checked, diagnostic done; actual neural training with full vs naive vs unbiased, independent seeds |
+| W08 | P1 | Surrogate conditional moments | Formula and counterexamples derived; crossfit moments on CCAO, compare fitted nonlinear profiles |
+| W09 | P1 | Population theory and novelty | Independent review of affine closure, approximate gap, moment and measurement error results; targeted literature comparison |
+| W10 | P1 | Latent-value sensitivity/simulations | Theory and published thresholds done; robust bounds and validated repeat-sale/independent proxy protocol; no point estimate yet |
+| W11 | P1 | Calibration and inference | Common level/price transforms, paired/refit/temporal intervals, noninferiority, prespecified endpoint hierarchy |
+| W12 | P1 | Local equity and nonlinear diagnostics | Global vs within/between, fixed bins, local support and deterioration; do not optimize zero in all groups |
+| W13 | P1 | Fresh external/admin benchmark | Catalog leads; public Cook/official King or Philadelphia, qualify/link and freeze future data; ATTOM matched data audit if authorized |
+| W14 | P1/access | CCAO shadow validation | Public Direct implementation exists; verify official R/assessr, full inventory, cutoff and paired model outputs; not official deployment |
+| W15 | P2 | Robust penalty selection | Baseline/small/threshold/Nash, worst period and uncertainty, abstain; prospective policy evaluation |
+| W16 | P2 | Exact coupled split / tangential MM | Formula and prototypes done; practical strengths, retune step/budget, compare exact direction/frontiers, runtime; new MM fit not done |
+| W17 | P2 | Structured multigroup/multimoment local objectives | Develop only if material group problems survive; noise-aware targets, pooling vs graph smoothing |
+| W18 | P2 | Latent identification and inventory selection | Independent repeated appraisals/qualified repeats, permits, indexes; partial ID; sold/unsold support |
+| W19 | P2 | Downstream tax microsimulation | Validate levy-consistent bills, districts, exemptions, appeal stages; separate policy study |
+| W20 | P2 | Learned spatial attention/GNN and transfer domains | Defer until simpler baselines and transferable theory justify |
+| W21 | P1 | Manuscript v2 | 20-item edit register and candidate LaTeX; include only verified and material additions; preserve human author style and move detailed multi-jurisdiction analyses to appendix |
+| W22 | P1 | Independent adversarial review | Separate math, ML, stats and assessor reviews; rerun tests and check claims; no overstatement of score or novelty |
+
+## Critical path
+1. W01–04 and W09 in parallel with obtaining W05/W13/W14 data and approvals.
+2. W05–08 on development only, common protocol; W11–12 accompany evaluation, do not run massive grids before baseline quality known.
+3. Freeze and execute W13/14 when available; if unavailable report scope explicitly. Do not delay a defensible applied paper indefinitely.
+4. W21/22 after evidence; separate theoretical/operational/policy work if distinct contribution warrants it.
+
+## Scope
+Current-paper essentials: standards, baseline/reproducibility, credible comparisons and calibration, population characterization, measurement-error sensitivity, stronger uncertainty/local diagnostics and concise communication. Conditional: spatial information and neural validation if completed, official shadow and fresh external. Follow-on: full identification, multimoment/local theory, exact boosting/MM, robust operational policies, unsold inventory and tax bills, specialized architecture. No further penalty grids or unrelated datasets solely for volume.
+
+## Collaboration
+Use GitHub issues for active work packages and this versioned table for the full backlog. Each issue defines hypothesis, dependencies, acceptance, expected artifacts and failure condition. Use branches per workstream and PR review. Record run IDs, claims and changes in status, not chat-only notes. Avoid parallel edits to the same files; use new dated/run-specific folders for fresh results.

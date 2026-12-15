@@ -1,0 +1,13 @@
+# Instructions for collaborative research agents
+
+Read README.md, docs/FINDINGS.md, docs/ROADMAP.md, docs/PROTOCOL.md, docs/THEORY.md and research/consolidated/edit_register.md before changes. This is a public companion workspace, not the authoritative published v1 source. Preserve the original paper and historical evidence; never silently rewrite a previous result.
+
+- Work on a specific issue or work-package ID. Check the latest branch and open PRs before starting; use an isolated feature branch and small reviewable commits. Do not force-push or merge another agent's work.
+- Record the scientific question, assumptions, source/commit/data hashes, exact command, config, seeds, environment, time cutoffs, test exposure and output schema before running. Put new experiments in a separate run folder, not over archived outputs. If rerunning scripts with fixed output paths, work in a copy.
+- No restricted CCAO/ATTOM records, raw transactions, identifiable parcel-level predictions, credentials, licenses not granted, or unpublished author drafts in this public repo. Public administrative source references do not imply permission to redistribute. Keep secrets and private data outside Git.
+- Use real observed results; never invent results, significance, independent reproduction, proof review or institutional adoption. Clearly mark proposed, executed, arithmetic-only, exploratory, reproduced and confirmatory. Report negative/fallback results and data limitations.
+- Never choose hyperparameters, comparison rules, subgroup definitions or endpoint thresholds on future test labels. Validate as-of feature timestamps and same-PIN exclusion. Do not claim previously inspected 2025 or historical King/Ames test sets are fresh confirmation.
+- Match development mean/covariance and calibration conventions for direction comparisons. Separate operational VEI/PRB/accuracy/local constraints, include a no-correction option, and report realized test metrics. Distinguish log and price scales and loss vs RMSE margins.
+- For theory use exact objective coefficients, conditions, degenerate cases and prior art. Proofs and verification tests are not mathematical priority certificates. Check adopted IAAO document and official metric implementation before compliance wording.
+- Every PR: summary, work package, paths, tests run/not run, evidence/status, assumptions, limitations and proposed manuscript changes. Update evidence/roadmap only with actual artifacts. Request independent review of proofs or results.
+- Do not manipulate paper scores. Keep the research question and reproducibility central.

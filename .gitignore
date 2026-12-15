@@ -1,0 +1,20 @@
+# Local data and private artifacts
+data/
+private/
+restricted/
+.env
+.env.*
+*.parquet
+*.feather
+*.rds
+*.pkl
+*.joblib
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# New runs are kept local until approved for publication
+runs/
