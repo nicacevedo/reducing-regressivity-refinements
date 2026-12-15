@@ -20,7 +20,7 @@
 | T06 | Exact low-rank fixed-partition leaf solution and constant additional arithmetic split score | A/N/S | stage2/exact_split.py; production complexity and matched target outstanding |
 | T07 | Diagonal Newton can ascend; exact line search safeguards data-fit descent | A/N/S | stage2/theory_verify.py and curvature.py |
 | T08 | Tangential additive majorization and minimum-trace diagonal bound | A/N | majorizer/; conditional descent, not yet trained; known MM technique |
-| T09 | Naive minibatch squared moment interpolates Direct and Surrogate-type loss in expectation; corrected U-statistic | A/N/H diagnostic | consolidated/minibatch_diagnostic.csv; NN training outstanding |
+| T09 | Naive minibatch squared moment interpolates Direct and Surrogate-type loss in expectation; corrected U-statistic | A/N/H diagnostic | consolidated/minibatch_diagnostic.csv; see E17–E18 for synthetic NN training |
 | T10 | Accuracy–slope identity and nested information link | A/N/H | consolidated/information_identity.csv; elementary identity, not a new theorem |
 | E01 | Native weighted Surrogate parity, one controlled configuration max abs prediction difference ~9.97e-9 | S | stage1 manifest; exact CCAO scaling parity outstanding |
 | E02 | Nine synthetic runs: 387 candidates, 243 selection decisions, 36 matched comparisons. Direct 3.75% vs affine 6.41% log-RMSE cost at achieved development target; Surrogate 7.04–7.32% vs affine 2.34–2.37%. Coarse grid, same tested data, limited learner. | S | stage1/results/; not superiority in general |
@@ -38,6 +38,10 @@
 | E14 | 2026 VEI R6/R7 reference example reproduced within .005 percentage points; adopted grouping and inference need canonical prediction audit. | N | consolidated/vei_2026.py and example_check.json; final PDF archive and tie policy pending |
 | E15 | Signed CCAO Table 16 thresholds ~5.83–9.39% under classical noise assumptions; external Table 22–23 signs ambiguous, report both cases. | A / published aggregates | consolidated/published_ccao_sensitivity.csv; stage2/published_latent_sensitivity.csv |
 | E16 | Real-data minibatch diagnostic: extra stochastic variance dominates near neutrality; at 90% correction, b=2048 share ~23.37%; at 99%, ~96.94%. | H arithmetic | consolidated/minibatch_diagnostic.csv; no NN training |
+
+| T11 | Mixed Direct–Surrogate weighted population solution; fixed naive minibatch size can leave nonzero limiting covariance as penalty grows; two-pass exact gradient | A/N | [W07 theory](../research/neural_w07_20261214/THEORY.md); 200 quadratic checks, 10 limit cases; independent proof/priority review pending |
+| E17 | 234 synthetic MLP fits; deterministic expected mixture changes slope, actual stochastic optimizer behavior can dominate. Corrected U-statistic is not uniformly better than naive; selected ordinary affine closes most apparent Direct advantage (selected Direct −0.17%, naive −0.32%, unbiased −0.33% matched RMSE). | S | [W07 pilot](../research/neural_w07_20261214/README.md); fixed update budget, unequal candidate counts, no real-data NN study |
+| E18 | At six frozen full Direct reference MLPs, exact minibatch gradient bias norm is much smaller than RMS stochastic gradient fluctuation for 18 tested configurations; 4,608 paired sampled batches. | S/N | [Gradient summary](../research/neural_w07_20261214/results/gradient_summary.csv); not an all-training-path result |
 
 ## Scientific direction
 

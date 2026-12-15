@@ -10,7 +10,7 @@ P0 correctness and provenance, P1 high-value v2 evidence, P2 conditional or foll
 | W04 | P1 | Canonical baseline and native/custom parity | Pilot single parity; exact CCAO scaling/weights, feature subsampling, zero controls, tests |
 | W05 | P1 | Spatial–temporal information package | Historical King ridge pilot done; exact as-of CCAO comparable package, ablation and frozen evaluation |
 | W06 | P1 | Matched and retuned comparative frontiers | Synthetic/historical pilots done; CCAO affine/monotone/K-segment/density weighting and normalized Surrogate, equal budgets, no-intervention |
-| W07 | P1 | Ridge/GAM/MLP + NN stochastic objective | Ridge formulas checked, diagnostic done; actual neural training with full vs naive vs unbiased, independent seeds |
+| W07 | P1 | Ridge/GAM/MLP + NN stochastic objective | Ridge formulas checked; [234 synthetic MLP fits and exact gradient tests completed](../research/neural_w07_20261214/README.md); retuned/compute-matched and real-data NN validation, independent optimizer seeds remain |
 | W08 | P1 | Surrogate conditional moments | Formula and counterexamples derived; crossfit moments on CCAO, compare fitted nonlinear profiles |
 | W09 | P1 | Population theory and novelty | Independent review of affine closure, approximate gap, moment and measurement error results; targeted literature comparison |
 | W10 | P1 | Latent-value sensitivity/simulations | Theory and published thresholds done; robust bounds and validated repeat-sale/independent proxy protocol; no point estimate yet |
