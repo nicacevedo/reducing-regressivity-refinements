@@ -127,7 +127,7 @@ Paired comparisons at fixed fits, 90% percentile intervals. They do not include 
   - COD −0.06 to −0.19, excluding 0 except Surrogate 0.409 in 2025;
   - |PRB| −0.0005 to −0.0011, excluding 0 except Surrogate 0.409 in 2025;
   - |VEI| excludes 0 only for Surrogate 0.409 in 2025.
-- **Direct ρ = 7.906 vs Surrogate Nash.** Direct has lower log-RMSE (−1.23% and −1.74%), lower |PRB| and lower |VEI| in both cohorts, all excluding 0. Its COD is +0.29 and +0.54 points higher. This is an ex-post comparison on inspected cohorts, not a selection.
+- **Direct ρ = 7.906 vs Surrogate Nash.** Direct has lower log-RMSE (held-out −1.74%, 2025 −1.23%), lower |PRB| and lower |VEI| in both cohorts, all excluding 0. Its COD is +0.54 (held-out) and +0.29 (2025) points higher. [Cohort labels added 2026-12-15; the values are unchanged. They had been listed 2025-first without labels.] This is an ex-post comparison on inspected cohorts, not a selection.
 - **v1 sale-bootstrap comparison.** The PIN-cluster interval for the Direct constrained held-out log-RMSE increase excludes 0: +0.22% [+0.03, +0.42]. In v1's 200-replicate sale bootstrap, only the Surrogate intervals excluded 0.
 
 ### 5. Binning

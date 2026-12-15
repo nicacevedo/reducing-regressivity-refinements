@@ -1,0 +1,27 @@
+{
+ "heldout": {
+  "n_rep": 999,
+  "n_vei_cols": 28,
+  "n_other_cols": 126,
+  "max_abs_change_non_vei": 2.1288526497187377e-14,
+  "n_non_vei_cells_not_bit_identical": 24184,
+  "max_abs_change_vei_full_sample": 0.0,
+  "share_reps_any_vei_change": 0.8408408408408409,
+  "max_abs_change_vei_replicate": 0.10631400852706821,
+  "median_abs_change_vei_replicate": 0.003265869112764927,
+  "second_replica_max_abs_diff_all_columns": 1.3145040611561853e-13
+ },
+ "forward_2025": {
+  "n_rep": 999,
+  "n_vei_cols": 28,
+  "n_other_cols": 126,
+  "max_abs_change_non_vei": 2.1298934838043238e-14,
+  "n_non_vei_cells_not_bit_identical": 21424,
+  "max_abs_change_vei_full_sample": 0.0,
+  "share_reps_any_vei_change": 0.8528528528528528,
+  "max_abs_change_vei_replicate": 0.10939837452923129,
+  "median_abs_change_vei_replicate": 0.005660075778261664,
+  "second_replica_max_abs_diff_all_columns": 1.0311196341206141e-13
+ },
+ "second_replica_files_byte_identical": false
+}

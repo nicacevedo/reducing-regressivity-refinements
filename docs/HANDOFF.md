@@ -1,5 +1,13 @@
 # Collaboration handoff — initial import
 
+## Outcomes assessment checkpoint (2026-12-15, branch `review/v2-outcomes-assessment-2026-12-15`)
+
+- [Assessment of Outcome 1 / Outcome 2](reviews/2026-12-15_outcomes_1_2_assessment.md) lists, claim by claim, what was verified.
+- **H1 is closed.** The corrected-R7 bootstrap was rerun ([run folder](../research/v2_r7_bootstrap_rerun_2026-12-15/README.md), FINDINGS R38); the change is immaterial, ≤ 0.042 pp. R36 and R37 were independently reproduced.
+- **P0 is still the critical path.** Of the 15 Track P runner defects, 13 are confirmed and 2 partly confirmed, and further defects were found. The 7409393 helpers are not yet wired into the runner.
+- **Author decisions are pending** before any freeze: the strong-Direct strengths (exposure-selected), a weighted score-only calibrator, the COD reference, and the Analysis B ordering. See contract §8.
+- **Manuscript.** The 32-page private draft remains the base. The 26-page delivery is a supplementary input with a `\rho` rendering defect. Private port notes are in `manuscript/v2_port_notes_2026-12-15.md` (not committed).
+
 ## Controlling completion checkpoint (2026-12-15)
 
 - [V2_COMPLETION_CONTRACT.md](V2_COMPLETION_CONTRACT.md) is the consolidated **proposed authoring and execution acceptance contract**; it does not authorize runs or supersede signed protocol decisions. Read it before undertaking further work. Prior review records retained.

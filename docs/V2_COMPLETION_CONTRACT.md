@@ -134,3 +134,13 @@ Formatting: consistent cohort labels and units, absolute vs signed percentage vs
 | R: release | Authors/coauthors/CCAO | Actual coauthor approval, relevant data/publication clearance, archive exact source/results and public aggregate-only artifacts |
 
 No new standalone rewrite after authoritative integration. No extra theorem or sweep unless fixes a material defect or answers the central comparator question. A high-quality negative result is valuable. Strongest paper depends on actual evidence, not a predicted platform score. Explicitly mark pending gates; no invented author decisions or unexecuted results. This plan is a consolidation and proposed technical acceptance contract; does not supersede signed protocol values or authorize jobs.
+
+## 8. Review notes, 2026-12-15 (proposed; not author decisions)
+
+From `docs/reviews/2026-12-15_outcomes_1_2_assessment.md`:
+
+- **(a) R7 bootstrap repair is done (FINDINGS R38).** VEI bounds move ≤ 0.042 pp and no conclusion changes. Report paired VEI intervals from `research/v2_r7_bootstrap_rerun_2026-12-15/out/pin_cluster_bootstrap_r7.csv`.
+- **(b) The optional strong-Direct strengths in §5.1 are exposure-selected.** 18.4207 and 24.4205 were chosen as forward-2025 guard passers (`docs/research/V2_HISTORICAL_AGGREGATE_AUDIT.md:16`). They skip the grid points 15.9986 and 21.2095, and forward 2025 is a Track P E period. Author decision: drop them, or use the contiguous segment {15.9986, 18.4207, 21.2095, 24.4205}. Either way, label the results "exposure-informed, B-only coverage" in the freeze record.
+- **(c) The score-sufficiency proposition is untested by the bank.** No comparator fits the weighted score-only target E[wY|S]/E[w|S]. Author decision: add one weighted score-only calibrator per Surrogate strength (C-fit, M-rematched), or disclaim and defer to W08.
+- **(d) The §5.4 transfer-vs-direction decomposition is order-dependent.** Report both orderings or the symmetric split.
+- **(e) Analysis B needs explicit decisions in the freeze record.** The COD reference and units (absolute COD points vs native) and the ordering (protocol §5 "smallest correction" vs R7 lexicographic) both need a dated decision.
