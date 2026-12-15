@@ -1,5 +1,12 @@
 # Collaboration handoff — initial import
 
+## Editorial-closure checkpoint (2026-12-15)
+
+- See [V2_EDITORIAL_SPEC.md](V2_EDITORIAL_SPEC.md) for the controlling proposed W21/W22 editorial specification after independent manuscript assessment at e2e8442.
+- [Historical level-convention audit](../research/v2_editorial_closure_2026-12-15/README.md) at f6c76c8: 332 path rows, same-convention comparisons. The five native Direct cohort-strength combinations satisfying three necessary guards become zero under either E-oracle level convention. This is aggregate arithmetic on exposed cohorts, not new fits or operational selection. Both selected Direct 2025 raw RMSE gains become small centered-RMSE increases. Report both methods and their signed accuracy effects; no universal empirical cost or superiority claim.
+- Private draft changes belong in the authoring workspace, not this public companion. The latest private Table 20 recovery and author decisions remain uninspected here; retain the disaggregated trace and sign-off gate. Track P not executed; its protocol is unchanged by this editorial work.
+
+
 ## Current checkpoint
 
 The repository is a public research companion to arXiv:2611.27009v1, not an official revision or production repository. All original experiment source scripts are available with matching original Git blob hashes. Of 77 archived research artifacts, 50 were imported byte-exactly, 19 were imported as text-extracted copies, and eight detailed/derived result tables remain archive-only. See [IMPORT_MANIFEST.tsv](IMPORT_MANIFEST.tsv) and [IMPORT.md](IMPORT.md). The separately delivered exact restoration ZIP (refinements_exact_artifacts.zip) contains all 77 original files; SHA-256:
