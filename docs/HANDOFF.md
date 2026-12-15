@@ -1,5 +1,12 @@
 # Collaboration handoff — initial import
 
+## Controlling completion checkpoint (2026-12-15)
+
+- [V2_COMPLETION_CONTRACT.md](V2_COMPLETION_CONTRACT.md) is the consolidated **proposed authoring and execution acceptance contract**; it does not authorize runs or supersede signed protocol decisions. Read it before undertaking further work. Prior review records retained.
+- [New cross-cohort and paired township audit](../research/v2_consolidated_completion_2026-12-15/README.md) at a06e764, with reproducible aggregate arithmetic and proposed R7 bootstrap repair. No new fit or private bootstrap rerun. Suppress legacy paired VEI intervals until exact R7 rerun. Historical Table 20 trace is closed. Both evidence histories are reconciled at 3f05c6a.
+- Private authoring delivery incorporates the latest historical evidence from the accessible earlier draft. Exact 32-page cluster manuscript and author-approved source require local integration. No manuscript files committed. P0 production and approval gates remain open; no substantive Track P launch.
+
+
 ## Consolidation checkpoint (2026-12-15)
 
 Two-parent reconciliation of cluster assessment 07059f9e2c2419b022a0f002da3db0c89da22cbf and editorial evidence eee74b227feef6194209336eb5294ca83ff926da (shared ancestor e222bb8396ed1612bb472620d8f1f1ebadc9349d). All nonconflicting editorial/evidence blobs copied byte-exactly; the sole divergent path is HANDOFF.md. Both parent ledgers preserved verbatim in [cluster snapshot](reviews/handoff_cluster_07059f9.md) and [editorial snapshot](reviews/handoff_editorial_eee74b2.md). Active historical handoff below remains the cluster version; consult the new completion contract for current gates. The remote Stage II ref was still e222bb8 at check time; 7409393 is reachable through cluster ancestry. No claims of new fits or permissions. Neither main nor the original research repository is modified. Table 20 trace closed; actual private manuscript and final integration pending. Track P runner not production-ready; no substantive launch.
