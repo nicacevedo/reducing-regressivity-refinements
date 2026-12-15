@@ -17,7 +17,10 @@
 | Cross-check of every number in `docs/FINDINGS.md` against the artifacts | All verifiable numbers match. One claim (E08's VEI .45% vs 7.50%) has no supporting artifact (§2.2). |
 | Comparison with the published paper (arXiv HTML v1: Sections 2–6 and Appendices A–F) | Used to judge novelty and value. **Appendix G (Tables 22–23) could not be retrieved**, so the external-county arithmetic was checked only for internal consistency. Paper numbers quoted below came from a delegated fetch of the arXiv HTML; check them against the PDF before citing. |
 
-**Not covered: the W07 neural pilot.** The review was done at commit `113690a`. The W07 neural pilot (`research/neural_w07_20261214`, PR #10; FINDINGS T11, E17, E18) was merged into `main` afterwards and was **not reviewed**. Its README summary looks consistent with §3.7: Direct's apparent advantage is mostly closed by a selected ordinary + affine reference, and Surrogate is +11% at the tested strengths. Its theory and numbers have not been checked here.
+**W07 addendum.** The main review was done at commit `113690a`. The W07 neural pilot (`research/neural_w07_20261214`, PR #10; FINDINGS T11, E17, E18) was merged into `main` afterwards (`44624f2`) and is reviewed separately in §3.14:
+- T11 was re-derived by hand and checked with an independent brute-force solver (`w07_mixed_checks.py`).
+- E17 and E18 were checked against the summary CSVs.
+- The MLP runs were **not** re-run, because torch is not installed in the review environment.
 
 Not done: no CCAO or ATTOM data were accessed; no public-data (Ames/King) re-run, because the CSVs are not in the repo; no `curvature.py` or `exact_split.py` re-run (their summaries were regenerated from archived tables only); no full-text prior-art review.
 
@@ -67,7 +70,7 @@ The findings that matter most, in order:
    - Exact leaves alone made the final objective *worse* (E04).
    - The split-scoring "improvement" (E05) was measured against a handicapped comparator (§3.6), not the paper's Direct.
    - Keep one remark about the diagonal Hessian. Defer the rest.
-8. **Minibatch and NN theory (T09) is correct but irrelevant to the current paper.** LightGBM computes the global C each iteration. Keep it for a separate NN paper.
+8. **Minibatch and NN theory (T09, T11; pilot E17, E18) is correct but irrelevant to the current paper.** LightGBM computes the global C each iteration. The W07 MLP pilot independently reproduces the T02 pattern: Direct is −0.17% against a selected ordinary + affine reference, and Surrogate is +11%. Keep it for a separate NN paper.
 
 ### 1.2 Value map
 
@@ -86,7 +89,7 @@ The findings that matter most, in order:
 | Band policy (E09) | Correct arithmetic; designed post hoc | H | Medium as a *competitor definition* | Add "minimal post-hoc spread within bands" as a baseline |
 | Diagonal-Hessian ascent (T07) | Yes | A/N/S | Low-medium | One remark, plus a hypothesis about Table 17 Direct at large ρ |
 | Exact split / leaves / MM (T06, T08, E04, E05) | Algebra correct | A/N/S | **Low** for v2 | Defer (W16) or drop |
-| Minibatch / NN (T09, E16) | Yes | A/N/arithmetic | **None** for v2 | Separate follow-on |
+| Minibatch / NN (T09, T11, E16–E18) | Yes (T11 verified independently) | A/N/arithmetic; S for MLPs | **None** for v2 (E17 is useful corroboration of T02) | Separate follow-on |
 | Repeat-sales audit (E10) | Correctly labelled non-estimate | H | Low | Drop from paper; keep as a caution |
 | Native parity (E01) | Yes (one configuration) | S | Low | One sentence |
 | Structured, local and moment-projection proposals (W12, W17) | Correct decompositions, standard | A (proposal) | Medium (W12 diagnostics) / Low (W17) | W12 diagnostics yes; W17 follow-on |
@@ -136,6 +139,9 @@ Each item was re-derived by hand. "Novelty" means plausibility only; no full-tex
 | E14 | **Verified** (worked example only) | Maximum discrepancy 0.0048 pp. Tie rules, the final PDF and canonical predictions are still pending. Note the paper itself calls the VEI band an *exposure-draft* proposal; v2 wording depends on W01. |
 | E15 | **Verified arithmetic** | 7.90 / 7.62 / 5.83 / 9.39 / 9.12 / 7.35%. The Table 22–23 inputs could not be checked against the paper (Appendix G not retrieved). Whether those "slopes" are β_log or PRB matters, and is unverified. |
 | E16 | **Verified arithmetic** | 23.37% and 96.94%; minimum batch of 66 at zero correction. |
+| T11 | **Correct** | Mixed objective E[e²] + αC²/2 + τE[e²c²]. The solution f = m_τ − αCa/(2w) and the limit C∞ = C∞,Sur/[1 + ((1−γ)/γ)E[a²/D]] were re-derived by hand. An independent BFGS check on 300 random finite-support cases matched (closed-form objective never above BFGS; predictions within 1e-6, the solver tolerance), and both limit examples matched to ~1e-9. Population or unrestricted only; B2P-Corr (2026) limits generic novelty. |
+| E17 | **Consistent with summary CSVs**; not re-run | Selected-family differences −0.174 / −0.241 / −0.322 / −0.330 / +11.134% and the win shares are in `selected_summary.csv`. **Caveat (T03):** the 18 "target/run pairs" use matched-development selection, so the 25% and 50% targets should pick the same direction. That means about 9 independent comparisons, not 18. This is expected from T03 and verified for stage 2, but not checkable for W07 because the seed-level table was not transferred to GitHub. |
+| E18 | **Consistent with summary CSVs**; not re-run | A gradient diagnostic at six frozen networks; correctly scoped by the authors. |
 
 ---
 
@@ -264,7 +270,7 @@ Together these give a principled explanation for the paper's finding that Surrog
 
 **Correctness.** Verified. The diagnostic arithmetic is verified.
 
-**Value to v2: none.** The paper uses full-batch LightGBM gradients; C is global. This is a sound basis for a *separate* NN or fairness-loss paper, because naive batch-squared covariance penalties are common in the fairness-loss literature. It needs actual training, and stochastic compositional optimization is prior art. Ridge or GAM tracks (W07) are only useful as T02 demonstrations, which E13 already shows by construction.
+**Value to v2: none.** The paper uses full-batch LightGBM gradients; C is global. This is a sound basis for a *separate* NN or fairness-loss paper, because naive batch-squared covariance penalties are common in the fairness-loss literature. Stochastic compositional optimization and B2P-Corr are prior art. Ridge or GAM tracks (W07) are only useful as T02 demonstrations, which E13 already shows by construction. The W07 MLP pilot is assessed in §3.14.
 
 ### 3.8 Synthetic benchmarks (E02, E03)
 
@@ -334,6 +340,33 @@ The decompositions are correct and standard. **W12 diagnostics** (within/between
 | W15 robust penalty selection | Reasonable, but after T02 the decision variable may simply be the post-hoc spread b; the selection logic transfers directly. |
 | W18–W20 | Separate projects: identification, tax microsimulation, GNNs. Keep out of v2. |
 
+### 3.14 W07 neural pilot addendum (T11, E17, E18; merged after the main review)
+
+**Correctness.**
+- **T11 (mixed Direct–Surrogate population solution and non-vanishing limit): correct.** I re-derived it by completing the weighted conditional square and solving the scalar fixed point for C. An independent brute-force optimizer agrees (§2.1).
+- **Key qualitative result:** a fixed-size naive minibatch penalty does not drive covariance to zero as ρ → ∞, and can even make it progressive (C∞ = 3γ/(4+γ) > 0 in the symmetric example). It is a clean, specific statement and the most defensible original element of W07, subject to the authors' own B2P-Corr comparison.
+
+**Empirical pilot.** 234 MLP fits on the stage-1 synthetic data-generating process, three seeds.
+- **Strengths:**
+  - Identical initializations and paired batch draws.
+  - Development-only selection.
+  - Signed and absolute slopes reported separately.
+  - Clear statement that a deterministic mixture is not minibatch training.
+- **Weaknesses:**
+  - Only two (large) penalty strengths.
+  - A fixed update budget is not compute-matched across batch sizes.
+  - Nine runs, with the 25%/50% targets probably duplicating directions (T03).
+  - The same synthetic data-generating process as stages 1 and 2.
+- **Most informative finding:** the apparent 5–6% Direct advantage over the full-batch ordinary MLP almost disappears against the selected ordinary + affine reference (−0.17%). This is the same under-fitting mechanism as in §3.1, now replicated in a third model family, and it corroborates T02.
+- **Robustness:** the unbiased U-statistic gave unstable signs at b = 32 (4/9 progressive), so variance matters more than bias in practice.
+
+**Value.** None for v2 beyond, at most, one sentence citing E17 as cross-family corroboration that in-training correction tracks post-hoc rescaling once the ordinary reference is tuned. As a separate paper it needs:
+- low and mid penalty strengths;
+- compute-matched budgets;
+- independent optimizer and data seeds;
+- a full comparison with B2P-Corr;
+- real chronological data.
+
 ---
 
 ## 4. Cross-cutting issues found in the repository
@@ -390,7 +423,10 @@ This is less "method wins" than v1, but every sentence is supported or testable.
 
 ## 6. Reproducibility notes for this review
 
-- Commit reviewed: `113690a56c84c69760ff3e0bb7939ae7687e1776` (branch `restore-exact-artifacts`).
+- Commits reviewed:
+  - `113690a56c84c69760ff3e0bb7939ae7687e1776` (main review). Its `research/` tree is identical to `main` apart from the W07 additions.
+  - `44624f2` (`main`, W07 addendum §3.14).
+- W07 check: `w07_mixed_checks.py` and `w07_mixed_checks_output.json` (numpy/scipy; torch MLP runs not repeated).
 - Environment: conda `fairness_env`, Python 3.13.5, numpy 2.3.5, pandas 2.2.3, LightGBM 4.6.0, scipy 1.17.0, Node 22.
 - Scripts and outputs: `research/review_checks_2026-12-14/`
   - `independent_checks.py` and `independent_checks_output.json`: new derivation checks, cost-formula table, T03 redundancy check, row counts.

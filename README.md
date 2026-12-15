@@ -9,6 +9,7 @@ Companion research workspace for [Fair Property Tax: Reducing Regressivity in Ma
 - [Theory register](docs/THEORY.md): exact formulations, assumptions, proof obligations and novelty caveats.
 - [Empirical protocols](docs/PROTOCOL.md): common chronological, matched-target and operational comparisons.
 - [Literature and data sources](research/consolidated/sources_and_data.md): targeted prior-art and public-data register.
+- [Critical review of all directions (2026-12-14)](docs/reviews/2026-12-14_critical_review.md): verification ledger, value-to-paper assessment and prioritized next steps.
 - [Manuscript edit register](research/consolidated/edit_register.md) and [candidate LaTeX](research/consolidated/candidate_additions.tex): proposed insertions, not a revised manuscript.
 - [Collaboration instructions](AGENTS.md): shared workflow for humans and coding/research agents.
 - [Import provenance](docs/IMPORT.md): original artifacts, transfer limitations and reproduction status.
@@ -27,6 +28,7 @@ See [the handoff and verification report](docs/HANDOFF.md) and the [nine researc
 | research/real_data | Ames and King County chronological comparisons, policy and repeat-sales audit | Historical public-data pilots; not independently rerun |
 | research/spatial_pilot | Smaller spatial ridge pilot | Historical exploratory result |
 | research/consolidated | Expanded spatial ridge, updated VEI example, minibatch diagnostic, literature and manuscript register | Exploratory results and numerical checks |
+| research/review_checks_2026-12-14 | Independent derivation checks, same-code LightGBM re-run comparison, W07 mixed-objective check | Review evidence; not new experiments on new data |
 
 | [research/neural_w07_20261214](research/neural_w07_20261214) | Mixed Direct–Surrogate population solution, limiting covariance, 234 MLP fits, gradient checks and matched comparisons | Executed synthetic pilot; real-data and retuned validation outstanding |
 
