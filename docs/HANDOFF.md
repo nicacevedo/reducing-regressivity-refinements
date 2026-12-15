@@ -135,14 +135,15 @@ Branch `research/closure-stage2-2026-12-15` (local; push pending author decision
 
 ## Branch and push ledger (updated 2026-12-15)
 
-Each branch stacks on the previous one. None is merged into `main` (`d8bac28`). "Pushed" means the head was confirmed on GitHub with `git ls-remote`.
+Each branch stacks on the previous one. The remote `review/v2-historical-core-delivery-2026-12-15` chain (external reviewer, `eee74b2`) branches from `e222bb8` and is not merged here. None is merged into `main` (`d8bac28`). "Pushed" means the head was confirmed on GitHub with `git ls-remote`.
 
 | Branch | Head | Base | Content | Remote |
 |---|---|---|---|---|
 | `review/consolidation-2026-12-14` | `abee3c4` | `main` | PR #16 (draft): clarifications, protocol v0.1, evidence status | pushed (PR #16 open) |
 | `research/canonical-data-map-2026-12-14` | `ada1fab` | `abee3c4` | Canonical data map; v1 Table 6/path recomputation | pushed by the owner (authorized 2026-12-14) |
 | `review/closure-package-2026-12-14` | `dae0bc3` | `ada1fab` | Review of assessments and the stage I package; dCor/N1/N8 checks | pushed by the owner |
-| `research/closure-stage2-2026-12-15` | see `git log` | `dae0bc3` | Stage I + II packages (verbatim), corrections, W01/W02/mechanism execution, Track P code (gated), protocol v0.3 | push authorized by the owner 2026-12-15; pending |
+| `research/closure-stage2-2026-12-15` | `7409393` | `dae0bc3` | Stage I + II packages (verbatim), corrections, W01/W02/mechanism execution, Track P code (gated), protocol v0.3 | pushed by the owner (authorized 2026-12-15) |
+| `review/v2-manuscript-assessment-2026-12-15` | see `git log` | `7409393` | W02 Table 20 recompute; independent recompute of the v2 manuscript; standards/township/bootstrap/binning extensions; assessment; manuscript table generators; FINDINGS R28–R35 | pushed by the owner (authorized 2026-12-15) |
 
 Not in Git by design:
 
