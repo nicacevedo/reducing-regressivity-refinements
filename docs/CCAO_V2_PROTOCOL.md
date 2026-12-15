@@ -29,7 +29,10 @@ A and B reuse **the same fits and predictions**. They differ only in the matchin
   - the 2025-forward set (26,641 sales).
 
   They are **exploratory/development cohorts only** and may not be described as confirmation.
-- **Confirmatory cohort.** A cohort no analysis has touched. The candidate is 2026 qualified sales from the same pipeline, if and when available. It must be designated and hashed before any access. If none is available, all results are reported as non-confirmatory.
+- **Fresh / confirmatory cohort.** A cohort no analysis has touched.
+  - **2026 qualified sales are the leading candidate for fresh CCAO validation.** Their suitability depends on access, verified prior non-exposure, as-of feature availability relative to the assessment cutoff, and the qualification rules.
+  - Later unseen periods, or independently obtained and appropriately qualified external cohorts, are alternatives.
+  - A cohort is confirmatory only if designated and hashed after this protocol is frozen and before any outcome inspection. If none qualifies, all results are reported as non-confirmatory.
 - **Chronological splits within the development period** (2016-01-01 to 2023-11-09):
   - training T: oldest 80%;
   - calibration C: next 10%;
@@ -52,7 +55,7 @@ A and B reuse **the same fits and predictions**. They differ only in the matchin
    - fixed budget: 7 leaves, 100 rounds, learning rate 0.05, at least 200 rows per leaf (**one** configuration plus one half-budget variant);
    - then matched as in 3.
 
-   Note: on CCAO this partly duplicates extra boosting capacity. It tests implementation performance, not information (C6).
+   Note: on CCAO this partly duplicates extra boosting capacity. That is why it is needed: it asks whether Surrogate retraining beats an alternative that can also use property characteristics. Interpret it as a comparison between competing implementations with controlled information and capacity, not as an isolated test of the value of information (C6).
 8. **Direct:** at most 8 strengths, taken from the v1 published grid (Table 5 strengths) and listed in the manifest at freeze.
 9. **Surrogate:** ≤ 8 strengths × the canonical configuration. Report all three forms from the **same fits**:
    - (a) native;
@@ -124,12 +127,17 @@ Secondary contrasts are Holm-adjusted within each endpoint.
 | COD | 0.5 point |
 | Shape | none (diagnostic) |
 
-**Uncertainty:**
+Margins are required for claims of practical noninferiority, equivalence or operational preference. They are not required for descriptive reporting of the full accuracy–correction frontier or for the mechanism analysis (A). Pending sign-off must not block those.
 
-- 999 paired bootstrap replicates on fixed predictions, clustered by PIN, with a month-block sensitivity;
-- refit uncertainty from 3 seeds for candidates 1, 3, 8 and 9 only.
+**Uncertainty** (separate components, reported separately):
 
-Fixed-prediction intervals exclude selection uncertainty, and the report must say so.
+- **Variation across evaluated sales:** 999 paired bootstrap replicates on fixed predictions.
+- **Repeated sales of the same property:** the same bootstrap, clustered by PIN.
+- **Spatial dependence:** sensitivity with spatial-block resampling (township blocks primary, fixed grid cells secondary).
+- **Temporal generalization:** month-block resampling within the test cohort, and results reported separately for each evaluation origin or period (held-out, 2025-forward and any fresh cohort). These are not pooled.
+- **Model-fitting and selection uncertainty:** refit and reselect for the principal operating points only (candidates 1, 3, 8, 9c at the selected settings), with 3 seeds.
+
+Fixed-prediction intervals, even PIN- or block-clustered, exclude fitting and selection uncertainty, and the report must say so.
 
 ## 7. Interpretation rules (from clarification C6)
 
@@ -137,7 +145,7 @@ Fixed-prediction intervals exclude selection uncertainty, and the report must sa
 - **An information claim** requires a design that varies only information:
   - the same model class and capacity, with or without non-score features;
   - or the W08 test of feature dependence after conditioning on the score and cross-fitted conditional moments.
-- **Equivalence** only when the paired interval lies within ±margin (two one-sided tests). Otherwise the result is inconclusive.
+- **Equivalence** only when the paired interval lies within ±margin. Primary procedure: TOST at α = 0.05, i.e. the 90% interval inside ±margin. Equivalent confidence-interval procedures are acceptable if fixed at freeze. Otherwise the result is inconclusive.
 - **Prior hypothesis (exploratory, synthetic origin):** rematched Surrogate has lower test log-RMSE than affine at the matched target. In the synthetic data this held at scale .5 (−1.02%, 6/6) and not at scale 1. It is **not** CCAO evidence and must not be reported as confirmed by the synthetic run.
 
 ## 8. Mechanism (W08), within the same bank

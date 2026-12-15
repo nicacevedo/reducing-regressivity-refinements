@@ -64,7 +64,10 @@ The v1 splits (Table 3) are:
 | 2025-forward | 2025-01-01 to 2025-12-29 | 26,641 |
 
 - Both test cohorts have been inspected (v1 tables and reviews), so they are **exploratory only**.
-- To this repo's knowledge, no analysis has touched 2026 sales, so they are the natural confirmatory cohort. Availability is unknown, and the cohort must be designated and frozen before access.
+- To this repo's knowledge, no analysis has touched 2026 sales.
+  - They are the **leading candidate** for fresh CCAO validation, subject to access and verification of prior exposure, feature availability, assessment cutoff and qualification.
+  - They are not the only possible cohort: later unseen periods or qualified external cohorts are alternatives.
+  - Any cohort must be designated and frozen before outcome inspection.
 - The exact split code, the same-PIN overlap share and the as-of feature audit are **missing** (W02).
 
 ## 6. Objective parity: pilot AVAILABLE; canonical BLOCKED

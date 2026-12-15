@@ -45,10 +45,12 @@ A direct slack check would take seconds on the existing maps. It has not been ru
 
 The cross-fitted gap is G = mean(affine OOF residual² − spline OOF residual²) on standardized Y. Within the knot range, the spline class contains the affine functions, so the population quantity is ≥ 0.
 
-A negative estimate reflects two things:
+Negative cross-fitted gaps can arise from:
 
 - **sampling variability**;
-- **the spline's out-of-fold estimation/generalization error.** Extra parameters add prediction variance. This biases the estimate downward, and the effect is largest when true nonlinear structure is weak.
+- **differential estimation and generalization error** between the affine and spline residual regressions. Both are estimated out of fold. The sign and size of any bias in the estimate depend on the difference between their excess prediction risks. No unconditional direction is claimed; a downward bias is plausible when true nonlinear structure is weak, because the spline has more parameters, but it is not guaranteed.
+
+Negative estimates do not imply negative population nonlinear structure.
 
 The first two review documents called negative values "pure sampling noise". That is too strong; they are not necessarily noise alone.
 
@@ -87,9 +89,26 @@ The post-hoc mean residual is not published, so the condition is plausible but u
 Let g have mean μ and be OLS-calibrated (Var g = Cov(g, Y) = A_g). Let B = Var(Y) and β₀ = −(B − A_g)/B.
 
 1. **Exact along the affine path.** The affine map of g with slope (1 − r)β₀ raises MSE by exactly the factor r²|β₀|/(1 − |β₀|). For any calibrated g this holds in-sample on the matching sample.
-2. **Minimum within an affine-closed class.** Let F be closed under f ↦ a + bf, and let g be the squared-loss global optimum over F. Then the affine path from g has the minimum risk within F at every covariance k > 0.
+2. **Minimum within an affine-closed class.**
 
-   *Proof.* For f ∈ F with mean μ and Cov(f, Y) = k: R(f) = Var(f) + B − 2k and Var(f) = k²/(corr(f, Y)² B). Global optimality plus affine closure imply corr(g, Y)² ≥ corr(f, Y)². Hence R(f) ≥ B − 2k + k²/A_g, which is the affine-path risk (T03). ∎
+   *Assumptions:*
+
+   - (i) Y and all f ∈ F have finite second moments, and B = Var(Y) > 0. Risk is R(f) = E(f − Y)² under one fixed distribution: the population, or the same empirical sample throughout.
+   - (ii) **Affine closure with intercept:** f ∈ F ⇒ a + bf ∈ F for every a ∈ ℝ and b > 0.
+   - (iii) **Global squared-loss optimality:** g ∈ F with R(g) ≤ R(f) for all f ∈ F.
+   - (iv) **Nondegeneracy:** Var(g) > 0 and A_g = Cov(g, Y) > 0.
+   - (v) **Feasible target:** k > 0. It is attained on the affine path by b = k/A_g > 0, a = μ − b·E[g].
+
+   *Claim.* Among f ∈ F with E[f] = μ and Cov(f, Y) = k, the affine image of g has minimum risk, B − 2k + k²/A_g.
+
+   *Proof.*
+
+   1. By (ii)–(iii), g is calibrated: E[g] = μ and Var(g) = A_g, so R(g) = B − A_g.
+   2. For any f ∈ F with Var(f) > 0 and Cov(f, Y) > 0, the best affine image of f (b = Cov(f, Y)/Var(f) > 0, which is in F by (ii)) has risk B − Cov(f, Y)²/Var(f) ≥ R(g) by (iii). Hence corr(f, Y)² ≤ corr(g, Y)².
+   3. For f with mean μ and Cov(f, Y) = k > 0, Var(f) > 0 necessarily, and R(f) = Var(f) + B − 2k with Var(f) = k²/(corr(f, Y)² B) ≥ k²/A_g.
+   4. So R(f) ≥ B − 2k + k²/A_g, which is the affine-path risk (T03). Equality holds iff corr(f, Y)² = corr(g, Y)². ∎
+
+   Elementary; no priority claim.
 3. **Minimum over all functions of X** holds only when F contains the Bayes predictor, i.e. g = E[Y|X].
 4. **Not a lower bound otherwise.** For a calibrated g that is not optimal in a class containing the alternatives, the rule is not a lower bound. Another predictor with higher correlation with Y, nonlinear in g or refit on X, can reach the same slope at lower cost.
 
@@ -108,6 +127,6 @@ The replacements are:
 - **Information claims** need a design in which information is the only varied factor. Examples:
   - the same model class and capacity, with and without access to non-score features;
   - the W08 test: does the realised Surrogate adjustment depend on features after conditioning on the ordinary score and cross-fitted conditional moments?
-- **Non-outperformance is not equivalence.** Equivalence may be claimed only for prespecified endpoints, using prespecified margins δ, when the paired interval of the difference lies within ±δ (two one-sided tests). Otherwise the result is inconclusive.
+- **Non-outperformance is not equivalence.** Equivalence may be claimed only for prespecified endpoints, using prespecified margins δ, when the paired interval of the difference lies within ±δ. Two one-sided tests (TOST), or the equivalent (1 − 2α) confidence-interval inclusion rule, are appropriate procedures, but not the only valid ones; the procedure is fixed in the protocol. Otherwise the result is inconclusive.
 
 The controlling statement of these rules is in [`docs/CCAO_V2_PROTOCOL.md`](../CCAO_V2_PROTOCOL.md) §7.
