@@ -1,0 +1,15 @@
+{
+  "seeds": [211, 307, 419, 521],
+  "regimes": ["homoskedastic", "heteroskedastic", "skewed"],
+  "n": [3500, 2000, 6000],
+  "configs": [
+    ["small", 35, 15, 40, 0.08, 4.0],
+    ["medium", 150, 15, 40, 0.08, 4.0],
+    ["large", 400, 31, 25, 0.05, 4.0],
+    ["regularized", 250, 15, 80, 0.05, 12.0]
+  ],
+  "strengths": {"direct": [0.125, 0.5, 2.0, 8.0], "surrogate": [0.25, 1.0, 4.0, 16.0]},
+  "targets": [0.25, 0.5],
+  "script_sha256": "dcbae05dd1229c48e23aa33c49325680d666f58715549e04ba0914ecaa4c6dac",
+  "lgb": "4.6.0"
+}

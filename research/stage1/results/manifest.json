@@ -1,0 +1,22 @@
+{
+  "args": {
+    "out": "/mnt/data/regressivity_research/results",
+    "seeds": [
+      71,
+      93,
+      117
+    ],
+    "ntrain": 2000,
+    "ndev": 1500,
+    "ntest": 4000
+  },
+  "native_custom_parity": {
+    "max_abs": 9.966276692807696e-09,
+    "rmse": 2.010481625172616e-09
+  },
+  "lightgbm": "4.6.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "python": "3.13.5",
+  "script_sha256": "4b04ac3c5c3d9ca373630b50775c65350193c9eeba51f9d124e7cf7acd21688e"
+}

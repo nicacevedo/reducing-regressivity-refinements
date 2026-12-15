@@ -1,0 +1,9 @@
+capacity,target,method,runs,mean_pct,wins
+all,0.25,direct,12,0.34004799072236597,2
+all,0.25,surrogate,11,4.642349204847332,0
+all,0.5,direct,12,1.4250707212547435,0
+all,0.5,surrogate,8,4.091125752591093,0
+small,0.25,direct,12,-3.107756677975478,12
+small,0.25,surrogate,8,3.545236246772637,0
+small,0.5,direct,12,-3.107756677975478,12
+small,0.5,surrogate,6,6.132812405273147,0

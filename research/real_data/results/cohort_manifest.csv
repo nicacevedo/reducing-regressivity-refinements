@@ -1,0 +1,5 @@
+cohort,training_pool,training_used,development,test,dev_prior_id_excluded,test_prior_id_excluded
+Ames 2008,463,463,555,533,0,0
+Ames 2009,1018,1018,533,561,0,0
+Ames 2010,1551,1551,561,301,0,0
+King 2015,14633,2500,2183,4024,45,82
