@@ -45,6 +45,29 @@ A [critical review](reviews/2026-12-14_critical_review.md) covers all directions
 - **Annotations:** in the [FINDINGS review section](FINDINGS.md#independent-review-annotations-2026-12-14).
 - **Paper-facing priorities:** post-hoc rescaling as the main comparator (T02 and published Table 17); calibration/β framing; the price-of-correction corollary; and the Surrogate-vs-monotone-post-hoc ΔNL experiment.
 
+## Second-pass checkpoint (2026-12-14)
+
+A [review response](reviews/2026-12-14_response.md) (PR #13) answered the critical review. A [second-pass review](reviews/2026-12-14_second_pass_review.md) (PR #14) verified it and re-analysed its synthetic shape benchmark.
+
+- **Reproduced:** all PR #13 artifacts (public King/Ames reruns, spatial level audit, shape benchmark). The E08 VEI provenance gap is closed (R05).
+- **Corrections to the first review** (commit `2a41242`), noted in FINDINGS and THEORY:
+  - Table 17 favours Surrogate on COD and dCor as well as ΔNL.
+  - ΔNL is normalised by each method's own error variance; report G, |G| and a common-baseline denominator.
+  - The cost rule is a minimum only at the Bayes predictor, not a universal lower bound.
+  - The price-scale point is not P0.
+- **Corrections to PR #13** (commit `7c029cd`):
+  - R08's "monotone" map never binds its order constraint in a selected map, so it is a shape-penalised score-only map.
+  - Signed-gap selection picks noise (15/36 negative development gaps).
+  - Shape gains do not reliably improve |VEI|/COD.
+  - E21: post-hoc beats Direct at 4/5 targets, not all.
+  - The IAAO ±10% band is §11.2.6.
+- **Still open for authors:** T12 text should state that monotonicity did not bind in R08, so the observed contrast concerns information and fitting target.
+- **Agreed next step:** no further synthetic sweeps, which are too weakly nonlinear to resolve shape. After W01/W04 (canonical 2026 metrics, baseline parity), run one pre-registered CCAO comparison as specified in second-pass §6. Use:
+  - no-correction, mean-only, affine, flexible score-only, score-plus-features and Direct;
+  - native, level-matched and mean-and-slope-matched Surrogate;
+  - noise-aware development selection with the full frontier reported;
+  - endpoints in this order: realised slope/PRB, |VEI|, COD, price errors, then shape.
+
 ## Next research action
 
 Restore exact historical artifacts, audit the 2026 standard and canonical baseline. Then freeze an information × correction comparison on development-only CCAO data while implementing the objective-consistent NN pilot independently. Preserve failed and null results. Revisit the scope only after evidence.
