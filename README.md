@@ -1,0 +1,41 @@
+# Fair Property Tax — research refinements
+
+Companion research workspace for [Fair Property Tax: Reducing Regressivity in Machine-Learning Valuation](https://arxiv.org/abs/2611.27009v1), Acevedo Villena, Lu, Wagner and Sparer (v1, 20 November 2026). This is a research extension, not the official paper repository or an assessor production system.
+
+## Start here
+
+- [Research findings and limitations](docs/FINDINGS.md): consolidated claim-to-evidence map, including unfavorable results.
+- [Prioritized research backlog](docs/ROADMAP.md): work packages, dependencies, acceptance gates and publication scope.
+- [Theory register](docs/THEORY.md): exact formulations, assumptions, proof obligations and novelty caveats.
+- [Empirical protocols](docs/PROTOCOL.md): common chronological, matched-target and operational comparisons.
+- [Literature and data sources](research/consolidated/sources_and_data.md): targeted prior-art and public-data register.
+- [Manuscript edit register](research/consolidated/edit_register.md) and [candidate LaTeX](research/consolidated/candidate_additions.tex): proposed insertions, not a revised manuscript.
+- [Collaboration instructions](AGENTS.md): shared workflow for humans and coding/research agents.
+- [Import provenance](docs/IMPORT.md): original artifacts, transfer limitations and reproduction status.
+
+## Research packages
+
+| Path | Contents | Evidence status |
+|---|---|---|
+| research/stage1 | Synthetic LightGBM pilot, native weighting parity, matched recalibration, latent-value scenarios | Exploratory executed experiments |
+| research/stage2 | Retuning, exact matched directions, curvature and tree split prototypes, sensitivity analysis | Exploratory executed experiments and checked mathematics |
+| research/majorizer | Trace-minimal diagonal-majorizer verification | Mathematical construction; not a trained method benchmark |
+| research/real_data | Ames and King County chronological comparisons, policy and repeat-sales audit | Historical public-data pilots; not independently rerun |
+| research/spatial_pilot | Smaller spatial ridge pilot | Historical exploratory result |
+| research/consolidated | Expanded spatial ridge, updated VEI example, minibatch diagnostic, literature and manuscript register | Exploratory results and numerical checks |
+
+## Research priorities
+
+1. Freeze published evidence, verify the final IAAO standard and audit metrics, temporal feature availability and test exposure.
+2. Reproduce the original CCAO baseline; compare existing and historically enriched information sets with independently retuned ordinary, Direct, Surrogate and simple calibration alternatives.
+3. Separate learned-direction tests at equal development mean/covariance from operational selection using equity, accuracy, level, uniformity and local guardrails.
+4. Test objective-consistent ridge/GAM/MLP and minibatch neural variants; investigate conditional moments explaining Surrogate.
+5. Establish defensible latent-value sensitivity, fresh administrative validation and official workflow evidence.
+
+## Important boundaries
+
+No restricted CCAO or ATTOM data, parcel-level predictions, unpublished source drafts, credentials or raw public transaction records are distributed here. Public source URLs and hashes are recorded in the research packages. Previous test periods were inspected during development; they are not confirmatory. No claim of official compliance, actual tax-burden effects, identified transaction-noise shares, universal method superiority or certified mathematical priority is made. A checked formula, synthetic experiment, historical pilot, full independent reproduction and prospective institutional validation are distinct evidence levels.
+
+Do not optimize for a third-party paper score. The objective is scientifically defensible results, including negative results. See individual packages for reproduction commands and limitations; preserve archived results before rerunning scripts that overwrite output.
+
+Initial research import: December 2026. Review and contributions welcome. Licensing of new code and institutional artifacts requires owner/coauthor approval; no new license is inferred by this import.
