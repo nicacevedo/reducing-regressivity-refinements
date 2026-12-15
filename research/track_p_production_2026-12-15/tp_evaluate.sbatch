@@ -29,10 +29,19 @@ if [[ "$TECHNICAL_SMOKE" == "1" ]]; then SMOKE=(--technical-smoke); elif [[ "$TE
 IDX=()
 case "$EVAL_STEP" in
   prepare|gather) ;;
-  boot) : "${SLURM_ARRAY_TASK_ID:?boot must run as an array task}"; IDX=(--task-index "$SLURM_ARRAY_TASK_ID") ;;
+  boot) : "${SLURM_ARRAY_TASK_ID:?boot must run as an array task}" ;;
   *) echo "EVAL_STEP must be prepare, boot or gather" >&2; exit 2 ;;
 esac
 echo "host=$(hostname) job=${SLURM_JOB_ID} step=$EVAL_STEP array=${SLURM_ARRAY_JOB_ID:-}_${SLURM_ARRAY_TASK_ID:-} restart=${SLURM_RESTART_COUNT:-0} start=$(date -Is)"
-"$HOME/.conda/envs/fairness_env/bin/python3" -I "$CODE_DIR/tp_evaluate.py" "$EVAL_STEP" --orig-root "$ORIG_ROOT" --protocol "$PROTOCOL" \
-  --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --priv-root "$PRIV_ROOT" --agg-out "$AGG_OUT" "${IDX[@]}" "${SMOKE[@]}"
+run_step() {
+  "$HOME/.conda/envs/fairness_env/bin/python3" -I "$CODE_DIR/tp_evaluate.py" "$EVAL_STEP" --orig-root "$ORIG_ROOT" --protocol "$PROTOCOL" \
+    --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --priv-root "$PRIV_ROOT" --agg-out "$AGG_OUT" "$@" "${SMOKE[@]}"
+}
+if [[ "$EVAL_STEP" == boot ]]; then
+  # BOOT_BUNDLE plan jobs per array task (default 1): task t runs indices t*K .. t*K+K-1 (QOS submit-limit friendly)
+  K=${BOOT_BUNDLE:-1}
+  for ((i = SLURM_ARRAY_TASK_ID * K; i < (SLURM_ARRAY_TASK_ID + 1) * K; i++)); do run_step --task-index "$i"; done
+else
+  run_step
+fi
 echo "end=$(date -Is)"

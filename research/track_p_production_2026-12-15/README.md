@@ -1,13 +1,20 @@
 # Track P production pipeline (2026-12-15)
 
-**Status.**
+**Status (updated 2026-12-15, lead).**
 
-- Implemented and tested: 8/8 synthetic test groups, 327 checks.
-- A full technical smoke has passed end to end through the real Slurm wrappers. Its outputs are labelled **not for analysis**.
-- The substantive pilot base fits have been launched: `p1-20261215`, heldout_primary, seed 2025, 22 tasks, two replicas.
-- **No substantive select or evaluate has been run.** That waits for the lead's code review.
-- No results are claimed here.
-- All origins were previously exposed, so this is retrospective and exploratory, not confirmatory.
+- Implemented and tested: 8/8 synthetic test groups, 338 checks. The count grew after the lead review added Holm for A2–A5, the exposure-informed label and the B1core companion.
+- **Technical smokes:** passed end to end through the real Slurm wrappers. Outputs are labelled **not for analysis** and committed under `out/run=smoke-*`.
+- **Lead and independent code review:** no blockers. The fixes are applied.
+- **Substantive run `p1-20261215`:**
+  - The pilot (heldout_primary, seed 2025) passed the R9 QC gate.
+  - All 9 origin × seed banks were then launched, as the freeze authorizes.
+- **Results are unpublished.** Substantive aggregates under `out/run=p*` are git-excluded until a publication decision.
+- `tp_summarize.py OUT RUN PROTOCOL` writes cross-bank aggregate tables to `out/run=<id>/summary/`.
+- All origins were previously exposed, so this is retrospective, not confirmatory.
+- **Queue limits.** Fits use 1 CPU and 6G each.
+  - Two replicas are run where the QoS per-user submit limits allow. These limits are ou_sloan_batch 128, mit_preemptable 256 and mit_normal 448 queued jobs, mit_normal at most 96 running CPUs, and 500 queued jobs per association.
+  - The bootstrap array bundles 3 plan jobs per task (`BOOT_BUNDLE`).
+  - `PART_A`, `PART_EVAL` and `REPLICAS` route banks to partitions with headroom.
 
 ## Scientific question
 

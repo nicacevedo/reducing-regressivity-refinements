@@ -28,14 +28,19 @@ LOG=$PRIV_ROOT/logs/run=$RUN_ID/origin=$ORIGIN/seed=$SEED
 mkdir -p "$LOG"
 EXP="ALL,ORIG_ROOT=$ORIG_ROOT,PROTOCOL=$PROTOCOL,RUN_ID=$RUN_ID,ORIGIN=$ORIGIN,SEED=$SEED,PRIV_ROOT=$PRIV_ROOT,CODE_DIR=$CODE_DIR,AGG_OUT=$AGG_OUT,TECHNICAL_SMOKE=$TECHNICAL_SMOKE"
 sb() { sbatch --parsable "$@"; }
-A=$(sb --job-name=tp_fit_A --partition=ou_sloan_batch,sched_mit_sloan_batch --export="$EXP" --output="$LOG/%x_%A_%a.out" "$CODE_DIR/tp_fit.sbatch")
-B=$(sb --job-name=tp_fit_B --partition=mit_preemptable,mit_normal --export="$EXP" --output="$LOG/%x_%A_%a.out" "$CODE_DIR/tp_fit.sbatch")
+PA=${PART_A:-ou_sloan_batch,sched_mit_sloan_batch}; PB=${PART_B:-mit_preemptable,mit_normal}
+PEVAL=${PART_EVAL:+--partition=$PART_EVAL}
+A=$(sb --job-name=tp_fit_A --partition=$PA --export="$EXP" --output="$LOG/%x_%A_%a.out" "$CODE_DIR/tp_fit.sbatch")
+if [[ "${REPLICAS:-2}" == 2 ]]; then
+  B=$(sb --job-name=tp_fit_B --partition=$PB --export="$EXP" --output="$LOG/%x_%A_%a.out" "$CODE_DIR/tp_fit.sbatch"); DEP="afterok:$A?afterok:$B"
+else B=none; DEP="afterok:$A"; fi
 echo "run=$RUN_ID origin=$ORIGIN seed=$SEED smoke=$TECHNICAL_SMOKE fit_A=$A fit_B=$B"
 if [[ "$STAGES" == all ]]; then
-  S=$(sb --dependency="afterok:$A?afterok:$B" --export="$EXP" --output="$LOG/%x_%j.out" "$CODE_DIR/tp_select.sbatch")
-  P=$(sb --dependency=afterok:$S --job-name=tp_eval_prepare --export="$EXP,EVAL_STEP=prepare" --output="$LOG/%x_%j.out" "$CODE_DIR/tp_evaluate.sbatch")
+  S=$(sb --dependency="$DEP" $PEVAL --export="$EXP" --output="$LOG/%x_%j.out" "$CODE_DIR/tp_select.sbatch")
+  P=$(sb --dependency=afterok:$S --job-name=tp_eval_prepare $PEVAL --export="$EXP,EVAL_STEP=prepare" --output="$LOG/%x_%j.out" "$CODE_DIR/tp_evaluate.sbatch")
   # 45 = 3 cluster types x (5 A + 8 A6 + B1 + optional B1core); indices beyond the actual plan exit 0
-  BT=$(sb --dependency=afterok:$P --job-name=tp_eval_boot --array=0-44 --mem=2G --export="$EXP,EVAL_STEP=boot" --output="$LOG/%x_%A_%a.out" "$CODE_DIR/tp_evaluate.sbatch")
-  G=$(sb --dependency=afterany:$BT --job-name=tp_eval_gather --mem=2G --export="$EXP,EVAL_STEP=gather" --output="$LOG/%x_%j.out" "$CODE_DIR/tp_evaluate.sbatch")
+  K=${BOOT_BUNDLE:-3}; NT=$(( (45 + K - 1) / K - 1 ))   # bundle K plan jobs per task (QOS per-user submit limits)
+  BT=$(sb --dependency=afterok:$P --job-name=tp_eval_boot --array=0-$NT --mem=2G $PEVAL --export="$EXP,EVAL_STEP=boot,BOOT_BUNDLE=$K" --output="$LOG/%x_%A_%a.out" "$CODE_DIR/tp_evaluate.sbatch")
+  G=$(sb --dependency=afterany:$BT --job-name=tp_eval_gather --mem=2G $PEVAL --export="$EXP,EVAL_STEP=gather" --output="$LOG/%x_%j.out" "$CODE_DIR/tp_evaluate.sbatch")
   echo "select=$S prepare=$P boot=$BT gather=$G"
 fi
