@@ -1,0 +1,2 @@
+# Preserve historical research artifact bytes, including CSV line endings.
+research/** -text
