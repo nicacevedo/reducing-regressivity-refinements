@@ -79,18 +79,27 @@ A [review response](reviews/2026-12-14_response.md) (PR #13) answered the critic
   - the interpretation rules, which replace second-pass §6.7.
 - The still-open T12 item above is addressed by C1.
 - [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md) v0.1 is the controlling draft for the principal comparison. It is not frozen; [SIGN-OFF] values need the authors.
-- [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS.md) lists what is available and what is blocked for W01/W02/W04.
+- [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS.md) inventories canonical evidence, including the **original research project** (`soft-vertical-equity-constrained-mass-appraisal`, P0/P1 at `9049764`). That project contains:
+  - v1 Table 17's source (all 30 values reproduced from its matched-beta table);
+  - ρ = 0 parity and reproduction reports (W04 largely answered);
+  - exposure audits and a Tier-B0 claim map for a pre-v1 draft (W02);
+  - ED2-based VEI inference, which must be redone under the approved standard (W01);
+  - hashed but untracked ρ = 0 per-sale predictions.
+
+  The v1 source, positive-ρ predictions and the CCAO extract remain blocked.
 
 ## Next research action
 
 Restore exact historical artifacts, audit the 2026 standard and canonical baseline. Then freeze an information × correction comparison on development-only CCAO data while implementing the objective-consistent NN pilot independently. Preserve failed and null results. Revisit the scope only after evidence.
 
-**Superseded 2026-12-14 (consolidation pass).** The parallel NN pilot (W07) is deferred: no new neural or exact-boosting experiments. The next actions are the minimum steps in [CANONICAL_EVIDENCE_STATUS.md §8](CANONICAL_EVIDENCE_STATUS.md#8-minimum-executable-next-steps):
+**Superseded 2026-12-14 (consolidation pass).** The parallel NN pilot (W07) is deferred: no new neural or exact-boosting experiments.
 
-1. Ask the authors about stored predictions, code, cohorts and sign-off.
-2. W01 `assessr` parity and VEI grouping tests.
-3. W02 claim-to-evidence trace.
-4. W04 parity.
-5. Freeze [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md).
+The next actions are in [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS.md) §D–§E:
+
+1. Recover the original project's untracked artifacts and the v1 source (questions to authors, §D).
+2. W02: re-anchor the existing Tier-B0 claim/numeric maps to the v1 text.
+3. W01: final-standard VEI inference and `assessr` parity.
+4. W04: cite the existing parity report; check weighted scaling.
+5. Freeze [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md) on the existing matched-beta infrastructure.
 
 The text above is kept for the record.

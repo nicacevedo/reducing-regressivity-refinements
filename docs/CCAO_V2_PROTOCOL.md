@@ -13,6 +13,7 @@
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-12-14 | First consolidated draft |
+| v0.1 (amended) | 2026-12-14 | Implementation note on reusing the original project's matched-beta, parity and exposure infrastructure (§4, §9); qualifications from clarifications C3/C5/C6 |
 
 ## 1. Questions
 
@@ -67,6 +68,8 @@ A and B reuse **the same fits and predictions**. They differ only in the matchin
 Candidate budget: at most 8 settings per family. No grid extension after any test access.
 
 ## 4. Analysis A (matched direction)
+
+*Implementation note.* The original project's P0 matched-beta infrastructure already implements the core of this analysis: Direct, Surrogate and C-posthoc at frozen D1 targets, with no interpolation and origin-identity QC, and it is the source of v1 Table 17. Analysis A should extend it with the missing comparators rather than re-implement it. Whether its seven-fold D1 coordinate may replace the T/C/V split below is an author decision. See [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS.md) §A5 and §D.
 
 - **Target:** β\* = (1 − r) β_ord,V, with r = 0.25 as primary and 0.50 as a magnitude check. By T03 both select the same direction, so 0.50 is not a second test.
 - **Matching:** exact on V by construction. Tolerance is |mean diff| ≤ 1e-6 and |β_V − β\*| ≤ 1e-6, and failures are reported. Candidates not matched to the target (1, 2, 9a, 9b) are reported but not ranked.
@@ -154,7 +157,7 @@ Cross-fit conditional variance and skewness of Y given the ordinary score on C. 
 
 ## 9. Freeze conditions (all required before test access)
 
-1. W01: 2026 metric implementation passes tie and grouping tests, with PRB/COD parity against `assessr` (VEI has no `assessr` function; parity is against the IAAO text).
+1. W01: 2026 metric implementation passes tie and grouping tests, with PRB/COD parity against `assessr` (VEI has no `assessr` function; parity is against the IAAO text). VEI inference must follow the **approved** E.3 Step 6 procedure, not the Exposure Draft test used in the original P1 (evidence status §A2).
 2. W04: native vs custom-zero objective parity on the canonical configuration.
 3. [SIGN-OFF] values agreed and recorded.
 4. A manifest is committed containing:
