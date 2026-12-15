@@ -37,10 +37,13 @@ See [the handoff and verification report](docs/HANDOFF.md) and the [nine researc
 
 ## Research priorities
 
+Current controlling documents (2026-12-14): [CCAO_V2_PROTOCOL.md](docs/CCAO_V2_PROTOCOL.md) for the principal CCAO comparison, [CANONICAL_EVIDENCE_STATUS.md](docs/CANONICAL_EVIDENCE_STATUS.md) for W01/W02/W04 status, and the latest [HANDOFF](docs/HANDOFF.md) checkpoint. The list below is the original backlog order.
+
+
 1. Freeze published evidence, verify the final IAAO standard and audit metrics, temporal feature availability and test exposure.
 2. Reproduce the original CCAO baseline; compare existing and historically enriched information sets with independently retuned ordinary, Direct, Surrogate and simple calibration alternatives.
 3. Separate learned-direction tests at equal development mean/covariance from operational selection using equity, accuracy, level, uniformity and local guardrails.
-4. Test objective-consistent ridge/GAM/MLP and minibatch neural variants; investigate conditional moments explaining Surrogate.
+4. Test objective-consistent ridge/GAM/MLP and minibatch neural variants; investigate conditional moments explaining Surrogate. *(2026-12-14: neural/MLP work deferred; conditional moments run inside the CCAO protocol, W08.)*
 5. Establish defensible latent-value sensitivity, fresh administrative validation and official workflow evidence.
 
 ## Important boundaries

@@ -1,5 +1,7 @@
 # Common empirical protocol (proposed; freeze before new test access)
 
+> **2026-12-14:** for the principal CCAO comparison (W06/W08/W11/W12), [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md) is controlling and prevails where they differ. This file remains the broader research protocol and backlog.
+
 ## Target and information
 Primary task: frozen assessment-date valuation; all sale labels/features available before a common cutoff, with verified availability dates and versioned property records. Separate rolling transaction prediction as a sensitivity. No using current test-year transactions in frozen comparables. Report qualified sales, parcel duplicates, filters, dates, sold inventory and full eligible inventory separately. No future-informed filtering; recompute thresholds on each training origin. Identify test exposures; reused 2025/2014–15 are exploratory. Use fresh eligible unseen period or jurisdiction; 2026 availability not assumed. Immutable manifest: original commit, extraction/snapshot hashes, qualification rules, splits, feature list, seed/config and artifact hashes.
 
@@ -16,6 +18,7 @@ Primary endpoint and margins require assessor/coauthor agreement before fresh ou
 Interaction Γ=[M(penalized,I1)−M(ordinary,I1)]−[M(penalized,I0)−M(ordinary,I0)] using matched protocols. Report uncertainty and direction; not causal without design.
 
 ## E4 NN / mechanism
+*Status 2026-12-14: the NN part is deferred (P2); no new neural experiments before the CCAO protocol is executed. The mechanism part (conditional moments) runs inside CCAO_V2_PROTOCOL §8.*
 MLP first; two to four layers, standardized training inputs, comparable embeddings if needed, tuned learning rate/regularization, multiple seeds. Compare full-data/chunked global gradient, naive minibatch fixed global mean, finite-population corrected U-statistic, explicit Surrogate and ordinary/affine. Batch 32/128/512/2048, track actual compute, convergence, gradient variance and full empirical objective. Match parameter-update budgets where feasible; correct dropout/normalization semantics. No claim before training. Crossfit conditional m,v,k3; shrink moments, compare to realized Surrogate adjustments and low-mid-price troughs, negative controls.
 
 ## E5 diagnostics and inference

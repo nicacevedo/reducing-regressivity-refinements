@@ -1,5 +1,7 @@
 # Second-pass review: PR #13 response, external assessment and refinements 3.1–3.4 (2026-12-14)
 
+> **Clarified 2026-12-14:** see [dated clarifications](2026-12-14_clarifications.md) (C1–C6). They qualify the "binds" check, "pure sampling noise", the ΔNL numerator ratios, the cost-rule scope and the §6.7 interpretation rules, which are withdrawn. The text below is unchanged.
+
 **Status labels.** Everything here is one of four kinds, and each statement is marked:
 
 - **verified**: recomputed or re-executed by this reviewer;
