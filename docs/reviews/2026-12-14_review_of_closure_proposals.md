@@ -106,6 +106,12 @@ The decomposition reproduces the v1 PRB exactly in 12/12 cases (6 configurations
 
 **Implication.** Once the linear term is neutralized, PRB stays about −0.02 because of ratio convexity and tails, which no slope correction targets. This is the strongest new mechanistic result, and it is prediction-only.
 
+> **Correction (2026-12-15).** Two statements above are wrong.
+> 1. **Units.** −0.020 to −0.024 is the *covariance-numerator* contribution. In PRB units the remainder is −0.029 to −0.039.
+> 2. **Attribution.** "Convexity" does not explain the remainder. Under a moment-matched joint-Gaussian reference the same remainder is ≈ 0 (−0.0014 to +0.0020 PRB), and at linear neutrality the reference PRB is *positive*.
+>
+> On canonical arrays the remainder is a **between-price-decile** effect (−0.035 to −0.046 PRB; within-decile +0.005 to +0.008), led by the lowest price decile and by sales with ratio > 2× the median. See [stage II execution](../../research/closure_stage2_execution_2026-12-15/README.md) §4.
+
 ### 3.2 R03 attribution: A1 is right, and the orthogonality term dominates
 
 β = −MSE/B + mean(e)²/B + Cov(e,f)/B:

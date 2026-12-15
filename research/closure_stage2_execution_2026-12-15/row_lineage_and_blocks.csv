@@ -1,0 +1,55 @@
+check,value,ok
+canonical_counts,344607/38290/26641,True
+archived_fold_hashes_verified,7,True
+id_augmented_load_same_order_development,344607,True
+id_augmented_load_same_order_heldout,38290,True
+id_augmented_load_same_order_forward_2025,26641,True
+heldout_row_id_is_position,38290,True
+heldout_max_abs_logprice_diff,0.0,True
+heldout_sale_date_sequence_equal,38290,True
+heldout_doc_pin_key_unique,38290,True
+heldout_document_num_unique,38290,True
+heldout_private_map_digest,47577fcfb25eb4bae3bba300a84f87cae52490acbe84f7a74027ed2119fb4dd4,
+forward_2025_row_id_is_position,26641,True
+forward_2025_max_abs_logprice_diff,0.0,True
+forward_2025_sale_date_sequence_equal,26641,True
+forward_2025_doc_pin_key_unique,26641,True
+forward_2025_document_num_unique,26641,True
+forward_2025_private_map_digest,0c3f1a299542efd0d109998c203a013af2e84c7e862316ec13194daa3e3eba57,
+development_pool_in_sample_row_id_is_position,344607,True
+development_pool_in_sample_max_abs_logprice_diff,0.0,True
+development_pool_in_sample_doc_pin_key_unique,344607,True
+development_pool_in_sample_document_num_unique,344607,True
+development_pool_in_sample_private_map_digest,c04f76bb1d6b38bcdd6365337766c4a462abc84c581550aaa4e2f1c3a0eb8e38,
+production_2016_2024_in_sample_row_id_is_position,382897,True
+production_2016_2024_in_sample_max_abs_logprice_diff,0.0,True
+production_2016_2024_in_sample_doc_pin_key_unique,382897,True
+production_2016_2024_in_sample_document_num_unique,382897,True
+eligible_sales_2016,44299,
+eligible_sales_2017,44612,
+eligible_sales_2018,45350,
+eligible_sales_2019,43621,
+eligible_sales_2020,45344,
+eligible_sales_2021,46658,
+eligible_sales_2022,43531,
+eligible_sales_2023,35491,
+eligible_sales_2024,33991,
+eligible_sales_2025,26641,
+"block_count heldout_primary T [2016-01-01,2021-01-01)",223226,True
+"block_count heldout_primary C [2021-01-01,2022-01-01)",46658,True
+"block_count heldout_primary M [2022-01-01,2023-01-01)",43531,True
+"block_count heldout_primary V [2023-01-01,2023-11-09)",31150,True
+"block_count heldout_primary E [2023-11-09,2025-01-01)",38332,True
+sales_on_E_start_date heldout_primary 2023-11-09,148,
+"block_count forward_2025 T [2016-01-01,2022-01-01)",269884,True
+"block_count forward_2025 C [2022-01-01,2023-01-01)",43531,True
+"block_count forward_2025 M [2023-01-01,2024-01-01)",35491,True
+"block_count forward_2025 V [2024-01-01,2025-01-01)",33991,True
+"block_count forward_2025 E [2025-01-01,2026-01-01)",26641,True
+sales_on_E_start_date forward_2025 2025-01-01,16,
+"block_count earlier_2022 T [2016-01-01,2019-01-01)",134261,True
+"block_count earlier_2022 C [2019-01-01,2020-01-01)",43621,True
+"block_count earlier_2022 M [2020-01-01,2021-01-01)",45344,True
+"block_count earlier_2022 V [2021-01-01,2022-01-01)",46658,True
+"block_count earlier_2022 E [2022-01-01,2023-01-01)",43531,True
+sales_on_E_start_date earlier_2022 2022-01-01,6,

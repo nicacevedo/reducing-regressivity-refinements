@@ -176,3 +176,98 @@ Cross-fit conditional variance and skewness of Y given the ordinary score on C. 
 The public repository receives only aggregate tables (per candidate × cohort × endpoint), manifests, hashes and code. It receives no parcel-level predictions, raw sales or restricted extracts.
 
 Which analyses need stored predictions and which need new fits is listed in [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS.md).
+
+---
+
+## v0.3 reconciliation (2026-12-15; DRAFT, not frozen; earlier text kept)
+
+Sources: Stage I [EXECUTION_PROTOCOL.md](research/EXECUTION_PROTOCOL.md) (v0.2), Stage II [CLOSURE_STAGE2_EXECUTION.md](research/CLOSURE_STAGE2_EXECUTION.md) with `track_p_proposal.json`, the [2026-12-14 review](reviews/2026-12-14_review_of_closure_proposals.md) §4, and the [execution record](../research/closure_stage2_execution_2026-12-15/README.md). Where this section conflicts with v0.1 above, this section is the proposal for freeze.
+
+**R1. Tracks.** H (historical reconstruction from frozen arrays; prediction-only), P (controlled retrospective comparison with new base fits), F (fresh cohort; not available). Never mix their predictions.
+
+**R2. Blocks (Track P).** T / C / M / V / E, half-open calendar dates, scored by **one** T-fitted generator per candidate.
+
+- C fits post-hoc maps.
+- M sets the common target and freezes exact positive affine rematching.
+- V selects.
+- E evaluates only, after selections are written.
+
+Verified eligible counts (`row_lineage_and_blocks.csv`):
+
+| Origin | T | C | M | V | E |
+|---|---|---|---|---|---|
+| held-out (2016–20 / 2021 / 2022 / 2023-01-01–11-08 / 2023-11-09–2024) | 223,226 | 46,658 | 43,531 | 31,150 | 38,332 |
+| 2025 (2016–21 / 2022 / 2023 / 2024 / 2025) | 269,884 | 43,531 | 35,491 | 33,991 | 26,641 |
+| 2022 (2016–18 / 2019 / 2020 / 2021 / 2022) | 134,261 | 43,621 | 45,344 | 46,658 | 43,531 |
+
+- The held-out E includes all 148 sales of 2023-11-09, so it is **not** v1's held-out set.
+- Origins overlap: the 2025 origin's C is the held-out origin's M. They are not independent replicates.
+- T is ~35% smaller than v1's development pool, so Track P numbers are comparable only within Track P.
+
+**R3. Information set.** The v1 95 predictors from the 2025 extract snapshot, the same as v1. The extract is not an as-of dataset, so feature vintages are a stated limitation; W05 is separate.
+
+**R4. Bank (one origin, one seed first).** Base fits:
+
+- native ordinary, custom-zero;
+- Direct and Surrogate at the 8 strengths in `track_p_proposal.json`.
+
+That is 18 fits, ~3 CPU-min each. Post-hoc candidates:
+
+- mean-only, affine;
+- monotone moment-neutral quadratic (λ ∈ {0, 1, 10, 100}) and hinge (knots {5, 9} × λ);
+- every trained direction in native, level-only (M mean) and exact M-rematched forms.
+
+**Still to implement before freeze:** isotonic, and the score-only vs score + features residual LightGBM pair (equal rows, budget and capacity). K-segment only if a faithful reproduction is available.
+
+**R5. Analysis A (mechanism).**
+
+- Target: β* = 0.75 β_native,M (0.50 as a magnitude check, not a second test).
+- Primary endpoint, reported jointly: paired E log-MSE difference vs the frozen affine, the realized E slope, and the deviation from β*. Accuracy is no longer ranked below slope deviation (v0.1 §6 item 1 replaced).
+- Diagnostics: level/spread split, signed G with the common affine denominator, historical ΔNL, N8 PRB decomposition, τ.
+- No rematching on V or E.
+
+**R6. V selection rule: defect and fix.** The stage II rule makes candidates eligible if |β_V − β*| ≤ 0.02 and RMSE_V ≤ 1.02 × affine, and otherwise "falls back to affine". In the smoke test the affine *itself* violated the slope tolerance, because M→V drift was 0.028.
+
+*Proposed fix:* measure slope eligibility against the **affine candidate's realized V slope** (common drift removed): |β_V(g) − β_V(affine)| ≤ τ_β. Record "target not transferable" when |β_V(affine) − β*| > τ_β. Never label a failing reference as a passing fallback. Calibrate τ_β (0.01–0.02) and check it in the one-origin pilot before freeze.
+
+**R7. Analysis B (operational).** Select on V among all candidates plus no-correction:
+
+- approved-VEI point |VEI| ≤ 10% (R7, with the Step 6 interval reported);
+- |PRB| ≤ 0.05;
+- log-RMSE ≤ 1.02 × native;
+- median ratio 0.90–1.10;
+- COD increase ≤ 1 point;
+- lexicographic: V loss, then RMS displacement from native, then simplicity.
+
+Report infeasibility honestly. On the historical paths, VEI acceptability needed Direct ρ ≥ 7.9 or Surrogate ρ ≥ 1.1–1.7, so infeasibility at the 2% budget is plausible.
+
+**R8. Inference.**
+
+- Approved Step 6 for official VEI statements.
+- Paired PIN-cluster bootstrap (999 replicates) for differences, now possible because the private PIN map passed the lineage gate.
+- Township-block and month-block sensitivities.
+- 3 seeds × 3 origins as model-variability sensitivity only.
+- Holm within secondary families.
+- Margins (TOST) only for equivalence or noninferiority claims.
+
+**R9. QC gate after the one-origin pilot (fail closed).**
+
+- lineage identical across 18 tasks;
+- block counts equal R2;
+- custom-zero vs native difference reported (W04);
+- M matching ≤ 1e-9;
+- C maps satisfy moment and monotonicity constraints (KKT audit);
+- selection files written before any E metric;
+- every failed or fallback candidate listed.
+
+**R10. Sign-off items (authors/assessor).**
+
+1. Block dates (R2).
+2. The 8 + 8 strengths.
+3. Target fraction 0.25.
+4. τ_β and the R6 fix.
+5. Operational constraints (R7).
+6. Practical margins: RMSE 0.5%, |PRB| 0.01, |VEI| 1 pp, COD 0.5.
+7. Implementing the isotonic and residual-learner pair.
+8. Publication of Track P aggregates.
+9. Archival of the unpushed v1 history and `extra_corrections/`.
