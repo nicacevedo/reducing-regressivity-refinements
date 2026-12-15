@@ -1,0 +1,33 @@
+% Candidate paragraphs, NOT standalone final v2. Insert after reviewing exact v43 source.
+% Keep existing notation and bibliography keys; citations indicated as TODO until keys resolved.
+% Historical results only; no unexecuted Track P claims.
+
+% Intro positioning (replace rather than append redundant contribution paragraphs)
+The distinction between improving the information available to a valuation model and modifying its predictions at a fixed information set is important for interpreting accuracy--equity tradeoffs. Richer information may improve both prediction and measured vertical equity, while correcting a given predictor can require a departure from its squared-error optimum. We study the latter problem within the residential valuation workflow of the Cook County Assessor's Office (CCAO), comparing training-time covariance penalties with calibration of ordinary predictions. The comparison distinguishes valuation level, first-order residual--value dependence, and nonlinear residual structure, as well as the implications of each for assessor-facing measures.
+
+% Data provenance (v1 section 4.1)
+The 2016 observations were obtained from the public CCAO residential modeling file released in 2025, while the subsequent observations come from the revised extract provided by CCAO. The two sources contain different feature vintages: among overlapping 2017--2024 records, 30 of the 95 predictors differ for at least some observations, and the outlier eligibility flag differs for approximately 1\% of records. We apply the recorded qualification procedure to the combined extract. The resulting evaluation is chronological with respect to transaction dates, but the retrospective feature snapshot does not establish that every predictor was available at the corresponding historical assessment date.
+
+% Theory after affine frontier, optional short main-text paragraph; full proof appendix
+For a fixed evaluation distribution, write $B=\operatorname{Var}(Y)$, $k=\operatorname{Cov}(f,Y)>0$, $W=\operatorname{Var}(f)>0$, and $A_f=k^2/W$. Completing the square gives
+\begin{equation}
+\mathbb E[(f-Y)^2]=(B-A_f)+\frac{(k-A_f)^2}{A_f}+(\mathbb E[f-Y])^2.
+\end{equation}
+The first term is the smallest risk attainable by positively affine recalibrating this prediction direction on the evaluation distribution; the remaining terms reflect its spread and level, respectively. This decomposition is descriptive on an evaluation sample: the optimal affine coefficients estimated from its outcomes are not available at prediction time.
+
+% Approved standard result (v1 table 6 replacement interpretation)
+At the historical Nash-selected Surrogate strength, the magnitude of PRB falls by 48.6\% on the held-out cohort and 39.4\% on 2025 sales relative to the unpenalized custom-objective fit, while log-price RMSE rises by 3.1\% and 1.7\%, respectively. Under the approved September 2026 VEI procedure, all configurations in the historical selected-model comparison remain classified as unacceptably regressive on both cohorts. Thus the reductions are substantial on the measured diagnostics, but they do not establish attainment of the reference standard.
+
+% Shape result (observed historical paths only)
+Positive affine expansion scales the population nonlinear conditional-mean gap by the square of the expansion factor. For the finite fitted models, we separate this mechanical component from the interaction with changes in the prediction direction and the nonlinear component of those changes. On the historical CCAO paths, the Surrogate's interaction term counteracts the baseline nonlinear structure at moderate penalty strengths, whereas its own nonlinear component grows at stronger strengths. Direct remains closer to the affine reference, although its deviations are not uniformly reinforcing across evaluation cohorts. These are properties of the observed fitted paths, not guarantees for future models.
+
+% PRB result
+The targeted log-residual slope and PRB need not move together. An exact decomposition of PRB separates the first-order log covariance, the residual variance contribution induced by the value proxy, and nonlinear ratio and proxy terms. Across the historical configurations examined, the exponential-ratio remainder contributes approximately $-0.029$ to $-0.039$ in PRB units, predominantly through differences between fixed price groups. A Gaussian reference with the same first and second moments does not reproduce this contribution. Diagnostic exclusion of extreme ratios substantially changes PRB, but we retain the complete qualified sample for the primary evaluation.
+
+% Final limitations (add to existing rather than repeat)
+The controlled retrospective comparison uses common chronological training, calibration, matching, and selection blocks. Matching fixes the first-order target on its designated block, not on subsequent evaluations. The historical cohorts have already been inspected, and the feature vintages do not support a claim of prospective assessment-date validation. Moreover, observed sale prices are imperfect proxies for market value; the results concern measured valuation ratios, rather than identified latent-value inequity or realized tax incidence.
+
+% TODO Track P results: render only from frozen selected-policy aggregate files.
+% Report both relative log-RMSE and realized signed beta, with paired uncertainty.
+% If no eligible policy, explicitly say so. No dominance/equivalence from non-significance.
+% TODO final abstract and conclusion after Track P; no placeholders in submitted PDF.
