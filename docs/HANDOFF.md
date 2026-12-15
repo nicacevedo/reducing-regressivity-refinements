@@ -112,3 +112,22 @@ PR #16's blockers on storage, positive-ρ predictions and the v1 source are reso
 2. W01 approved-standard VEI inference on the existing arrays.
 3. W02 v1-anchored claim map.
 4. W06 missing comparators under a frozen protocol, reported as exploratory on these cohorts.
+
+## Stage II checkpoint (2026-12-15)
+
+Branch `research/closure-stage2-2026-12-15` (local; push pending author decision). Stage I and II packages are integrated verbatim, with corrections in a separate commit and status labels in [docs/research/README.md](research/README.md).
+
+**Executed** (record: [closure_stage2_execution_2026-12-15](../research/closure_stage2_execution_2026-12-15/README.md); FINDINGS R20–R26):
+
+- **W01.** Approved VEI on all 336 arrays. Point estimates are unchanged (R7 exact), but Step 6 classifies every v1 Table 6 configuration as *unacceptable regressivity*. MKI has no approved band.
+- **W02.** Lineage gate passed: positional `row_id` proven, private stable map built. The 2016 rows are proven to come from CCAO's public file, and the feature vintage is mixed (30/95 predictors).
+- **Mechanisms.** The PRB ratio remainder (−0.03 to −0.04 PRB) is between price deciles and non-Gaussian, not convexity. Direct vs Surrogate shape polarization separates cleanly. Transfer factors are summarized.
+- **Track P.** Adapter, post-hoc runner and Slurm wrappers exist, gated on a frozen protocol. A technical smoke run found a selection-rule defect (protocol v0.3 R6).
+
+**Next executable sequence** (after 21:00 maintenance end and author sign-off of protocol v0.3 R10):
+
+1. Implement isotonic and the score-only / score + features residual-learner pair in `track_p_posthoc.py`.
+2. Write a FROZEN protocol JSON with all sign-offs true.
+3. `sbatch --export=ALL,ORIG_ROOT=…,PROTOCOL=…,ORIGIN=heldout_primary,PRIV_OUT=…,REPO=… research/closure_stage2_execution_2026-12-15/track_p_one_origin.sbatch`
+4. `sbatch --dependency=afterok:<jobid> --export=ALL,…,STAGE2_CODE=…,AGG_OUT=… …/track_p_posthoc.sbatch`
+5. Apply the R9 QC gate; only then run more origins and seeds.
