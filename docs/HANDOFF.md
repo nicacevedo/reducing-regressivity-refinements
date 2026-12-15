@@ -150,3 +150,11 @@ Not in Git by design:
 - **Untracked `reviews/`:** the two package zips (sha256 recorded in commits `ed76271` and `234a1b1`).
 
 No pull request has been opened for the last three branches; `gh` is not installed. Open a PR by comparing each branch with its base on GitHub.
+
+## v2 manuscript assessment checkpoint (2026-12-15, research cluster)
+
+Branch `review/v2-manuscript-assessment-2026-12-15` (local; stacks on `research/closure-stage2-2026-12-15` at `7409393`). Review: [reviews/2026-12-15_v2_manuscript_assessment.md](reviews/2026-12-15_v2_manuscript_assessment.md); run record: [v2_manuscript_assessment_2026-12-15](../research/v2_manuscript_assessment_2026-12-15/README.md); FINDINGS R28–R34.
+
+- The remote v2 historical-core package (`review/v2-historical-core-delivery-2026-12-15`, `eee74b2`) is numerically accurate except three external-table cells; Table 20 gate closed (R28).
+- The private manuscript drafts live under `manuscript/` (excluded locally via `.git/info/exclude`; unpublished author drafts must never be committed).
+- Track P remains gated on protocol v0.3 R10 sign-off (items 8–9 need coauthors/assessor). No base fits submitted.
