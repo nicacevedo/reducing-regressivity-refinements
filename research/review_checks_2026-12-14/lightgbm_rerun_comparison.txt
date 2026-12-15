@@ -1,0 +1,7 @@
+stage2/results/exact_target.csv (144, 37) (144, 37) max abs diff 4.3655745685100555e-11 nonnum equal True
+stage2/results/paths.csv (432, 26) (432, 26) max abs diff 1.6007106751203537e-10 nonnum equal True
+stage2/results/raw_matched.csv (81, 33) (81, 33) max abs diff 4.3655745685100555e-11 nonnum equal True
+stage1/results/paths.csv (387, 23) (387, 23) max abs diff 1.3096723705530167e-09 nonnum equal True
+stage1/results/selected.csv (243, 16) (243, 16) max abs diff 1.0018652574217413e-12 nonnum equal True
+stage1/results/latent.csv (648, 11) (648, 11) max abs diff 1.609823385706477e-15 nonnum equal True
+{'max_abs': 9.966276692807696e-09, 'rmse': 2.010481625172616e-09}
