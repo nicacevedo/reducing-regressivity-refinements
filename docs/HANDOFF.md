@@ -1,5 +1,12 @@
 # Collaboration handoff — initial import
 
+## Publication-readiness checkpoint (2026-12-15)
+
+- [Publication-readiness contract](V2_PUBLICATION_READINESS.md) consolidates final authoring/release gates and clarifies the existing editorial spec. [Final targeted check](reviews/2026-12-15_editorial_final_check.md) qualifies the finite expansion range and published 994-tree tuning claim.
+- [Exact evaluation-matched direction audit](../research/v2_publication_readiness_2026-12-15/README.md) at 1120b94: 328 positive historical cohort/config rows, matching each candidate's achieved evaluation mean and covariance with an affine custom-zero oracle. Selected Direct risk differences small, selected Surrogate shape gap 15–26% lower at higher matched log error. Arithmetic only, no new fits, E-label oracle not a policy, no equivalence or dominance claim. Independent local rerun requested.
+- Authoritative v43, private rev1 and reported Table 20 recovery still uninspected. Track P unexecuted, protocol unchanged. Integrate the historical core privately; do not publish draft text.
+
+
 ## Editorial-closure checkpoint (2026-12-15)
 
 - See [V2_EDITORIAL_SPEC.md](V2_EDITORIAL_SPEC.md) for the controlling proposed W21/W22 editorial specification after independent manuscript assessment at e2e8442.
