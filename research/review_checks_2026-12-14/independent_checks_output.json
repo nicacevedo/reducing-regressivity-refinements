@@ -1,0 +1,124 @@
+{
+ "affine_closed_formula_minus_bruteforce_max": 0.0,
+ "scale_cap_counterexample_J_gap": 0.10260947025981304,
+ "surrogate_formula_max_abs_err_empirical": 2.393918396847994e-16,
+ "latent_break_even_equivalence_holds": true,
+ "trace_minimal_diagonal_not_beaten": true,
+ "minibatch_iid_rel_err": 0.00021201200912680763,
+ "spatial_remainders": [
+  [
+   "2014-11",
+   "static",
+   -0.00405
+  ],
+  [
+   "2014-11",
+   "comparables",
+   -0.01057
+  ],
+  [
+   "2015-03",
+   "static",
+   0.01036
+  ],
+  [
+   "2015-03",
+   "comparables",
+   0.00589
+  ]
+ ],
+ "cost_formula_vs_observed": [
+  [
+   "2014-11",
+   "comparables",
+   0.25,
+   0.349,
+   -0.128
+  ],
+  [
+   "2014-11",
+   "comparables",
+   0.5,
+   1.389,
+   0.913
+  ],
+  [
+   "2014-11",
+   "static",
+   0.25,
+   0.866,
+   0.664
+  ],
+  [
+   "2014-11",
+   "static",
+   0.5,
+   3.421,
+   2.967
+  ],
+  [
+   "2015-03",
+   "comparables",
+   0.25,
+   0.47,
+   -3.663
+  ],
+  [
+   "2015-03",
+   "comparables",
+   0.5,
+   1.868,
+   -2.688
+  ],
+  [
+   "2015-03",
+   "static",
+   0.25,
+   1.069,
+   0.004
+  ],
+  [
+   "2015-03",
+   "static",
+   0.5,
+   4.21,
+   2.448
+  ],
+  [
+   "CCAO D1 root",
+   "published",
+   0.928,
+   7.187,
+   6.116
+  ],
+  [
+   "CCAO bmax",
+   "published",
+   1.21,
+   11.936,
+   10.574
+  ]
+ ],
+ "stage2_share_same_direction_across_targets": 1.0,
+ "stage2_sign_rmse_vs_corr_agreement": 0.8854166666666666,
+ "stage2_test_gain_means": {
+  "0.25_baseline": 25.59,
+  "0.25_direct": 25.63,
+  "0.25_surrogate": 25.0,
+  "0.5_baseline": 51.16,
+  "0.5_direct": 51.19,
+  "0.5_surrogate": 50.49
+ },
+ "row_counts": {
+  "stage1_paths": 387,
+  "stage1_selected": 243,
+  "stage1_matched": 36,
+  "stage2_paths": 432,
+  "stage2_exact": 144
+ },
+ "stage1_direct_wins_logrmse": 9,
+ "stage1_surrnorm_wins_logrmse": 1,
+ "stage1_price_better_log_worse_share": 0.5792349726775956,
+ "stage1_latent_direct50_worsen_q0": "6/9",
+ "stage1_latent_direct50_improve_q1": "9/9"
+}

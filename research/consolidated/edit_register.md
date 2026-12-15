@@ -1,5 +1,5 @@
 # Revision register — arXiv:2611.27009v1 (20 November 2026)
-Basis: exact 60-page published PDF; not the older paper_v15.tex. Proposed patches only. P0 = correctness/interpretation, P1 = high-value evidence, P2 = conditional/follow-on. New pilots are exploratory and use public King County, not CCAO.
+Basis: exact 60-page published PDF; not the older paper_v15.tex. Proposed patches only. E21–E25 were added by the [2026-12-14 review](../../docs/reviews/2026-12-14_critical_review.md). P0 = correctness/interpretation, P1 = high-value evidence, P2 = conditional/follow-on. New pilots are exploratory and use public King County, not CCAO.
 
 | ID | Location in published v1 | Exact action | Status/gate |
 |---|---|---|---|
@@ -23,6 +23,11 @@ Basis: exact 60-page published PDF; not the older paper_v15.tex. Proposed patche
 | E18 | 6.2 | Prioritize official shadow assessment, frozen future data, full inventory support, local safeguards and measurement error; keep tax simulation separate. | P1/P2; access dependent |
 | E19 | Data/code statement p60 | Versioned authorized aggregates, synthetic data, environments, source hashes, claims-to-evidence register, reproduction report; no redistribution of restricted data. | P0/P1; independent rerun and licenses |
 | E20 | Results structure | Retain main CCAO results, matched competitors and critical qualification; detailed paths, external counties and diagnostics appendix. | P1; do not insert all speculative extensions |
+| E21 | Main results table (Table 6), 5.6, Table 17 | Review 2026-12-14: report post-hoc affine (and monotone post-hoc) as the primary comparator next to Direct and Surrogate at matched development targets. State that at an ideal optimum Direct equals post-hoc rescaling (E05 theorem) and that published Table 17 shows post-hoc at least as accurate (RMSE_log .2920 vs Direct .3170, Surrogate .3094). | P0; existing published evidence; verify numbers against PDF |
+| E22 | Section 2.3/3 (framing) | Review: for calibrated predictors β_log = −MSE/Var(Y). β is the training surrogate; VEI/PRB bands are the targets. β→0 overshoots VEI (Table 16: β −.0106, VEI +14.77%). | P1; elementary, cite regression-dilution prior art |
+| E23 | Section 3.4 / after Prop. 3 | Review: price-of-correction corollary r²\|β₀\|/(1−\|β₀\|) with the Table 16 consistency check (predicted +7.2/+11.9% vs reported +6.1/+10.6% RMSE). | P1; THEORY.md review additions; candidate_additions.tex |
+| E24 | 5.6, Appendix C.2 | Review: the Surrogate's remaining distinctive claim is ΔNL. Add the T04 mechanism and a matched comparison with monotone nonlinear post-hoc calibration on ΔNL. If monotone post-hoc matches it, say so. | P1; requires CCAO predictions (W06/W08) |
+| E25 | 6.1/B (refines E11/E15) | Review: express latent break-even thresholds as transaction-noise SD (≈0.21 log points for Table 16 using implied Var(Y); recompute with actual Var(Y)). Read Hou (2026) in full before novelty language. Downgrade E16 split/MM text to one remark (exact solver converges to post-hoc by E05; prototype evidence weak). | P1; arithmetic only |
 
 ## Minimum release gates
 - Verify final IAAO document and metric code (20–50 halves, 51–500 quartiles, 501+ deciles; small sample/rounding/ties exact protocol). Ames 2010 previous decile result is descriptive, not standard VEI.

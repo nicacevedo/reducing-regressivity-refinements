@@ -37,6 +37,14 @@ The exact 77-file ZIP was built from the four prior research archives and the tw
 
 No full synthetic model refit, independent complete public-data rerun, or restricted CCAO replication was performed as part of this import. Checks were on local exact archive copies. They are not GitHub Actions CI results, independent peer review, or new empirical validation.
 
+## Review checkpoint (2026-12-14)
+
+A [critical review](reviews/2026-12-14_critical_review.md) covers all directions, including W07.
+- **Formal claims:** T01–T11 were re-derived by hand.
+- **Re-runs:** stage 1 and stage 2 LightGBM experiments reproduced (same code, ≤1.3e-9). The full commands and outputs are in [research/review_checks_2026-12-14](../research/review_checks_2026-12-14/).
+- **Annotations:** in the [FINDINGS review section](FINDINGS.md#independent-review-annotations-2026-12-14).
+- **Paper-facing priorities:** post-hoc rescaling as the main comparator (T02 and published Table 17); calibration/β framing; the price-of-correction corollary; and the Surrogate-vs-monotone-post-hoc ΔNL experiment.
+
 ## Next research action
 
 Restore exact historical artifacts, audit the 2026 standard and canonical baseline. Then freeze an information × correction comparison on development-only CCAO data while implementing the objective-consistent NN pilot independently. Preserve failed and null results. Revisit the scope only after evidence.
