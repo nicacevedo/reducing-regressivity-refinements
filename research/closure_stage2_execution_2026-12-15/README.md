@@ -99,6 +99,28 @@ Outputs: `prb_mechanism_summary.csv`, `prb_mechanism_groups.csv`, `shape_polariz
 
   v1's 2016 rows (11.6% of the eligible 2016–2024 sample) therefore carry the older public vintage, while 2017–2025 rows carry the later CCAO revision. This is a disclosure item for v1 §4.1 and a candidate Track P sensitivity (T without 2016), not evidence of an error.
 
+## 7. W02 v1 table trace (`w02_v1_table_trace/`)
+
+Every numeric cell of the 24 v1 tables (the 24th is the long external table brought in via `\input`) was parsed from the LaTeX and matched, semantically, to aggregate artifacts:
+
+| Outcome | Cells |
+|---|---|
+| Traced | 1,835 |
+| Counts verified | 35 |
+| Untraced | 10 |
+| Ambiguous | 0 |
+| **Disagreement** | **1** |
+
+Table 1's 27 reference constants are normative, not artifact-derived.
+
+- **Disagreement.** Table 5, 2025 panel, Surrogate ρ ≈ 10 (10.48), MKI: v1 prints **0.948**, while the frozen array and path table give **0.9665**. I independently recomputed this from the array. The rest of that row traces. The error dates from the v29 draft.
+- **Untraced.** 10 Table 20 cells (Direct ρ = 2.223, Surrogate ρ = 0.409: c_med, median-calibrated and smeared R²) exist only in a generator's stdout log, computed from row-level files.
+- **Caveats.**
+  - Tables 8 and 23 trace only with the corrected Maricopa Direct anchor file (`maricopa_direct_change.csv`), because `p0_changes.csv` still holds the superseded value.
+  - Most source CSVs are git-ignored in the original project; their sha256 hashes are recorded.
+  - The local `params.yaml` hash differs from the one in the linear-baseline reproducibility record, although both list 95 predictors.
+- **Reproduction:** set `V1_SOURCE_DIR` and `ORIG_ROOT`, then run `python3 -I trace_v1_tables.py`. This trace was run by a delegated agent and spot-verified here: the disagreement and the Table 6 provenance.
+
 ## Limitations
 
 - Shape polarization and transfer use evaluation-cohort quantities, so they are descriptive.

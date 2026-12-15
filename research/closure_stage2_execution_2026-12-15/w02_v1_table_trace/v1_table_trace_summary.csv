@@ -1,0 +1,25 @@
+table_number_in_v1,table_label,n_numeric_cells,traced,count_verified,ambiguous,untraced,disagrees,not_artifact_derived,main_source
+1,tab:assessment_metrics_summary,0,0,0,0,0,0,27,none (normative reference constants)
+2,tab:ccao_baseline_results,32,32,0,0,0,0,0,analysis/linear_baseline_reproduction_v1/tables/lb_table1_main_baseline.csv
+3,tab:ccao_samples,4,0,4,0,0,0,0,analysis/linear_baseline_reproduction_v1/tables/lb_table1_main_baseline.csv
+4,tab:feature_groups,8,0,8,0,0,0,0,params.yaml
+5,tab:path_anchor_frozen,182,181,0,0,0,1,0,output/paper_v12_lower_rho_extension_994_v2/analysis/data_id=d4929d43ec19badf/split_id=3d464d4a611b131b/penalty_path_analysis/transition_regions_paper_assets_v4_delta_nl_bends/tables/combined_path_table_v4_analysis_view.csv
+6,tab:cv_selected_comparison,162,162,0,0,0,0,0,output/paper_v12_lower_rho_extension_994_v2/analysis/data_id=d4929d43ec19badf/split_id=3d464d4a611b131b/penalty_path_analysis/transition_regions_paper_assets_v4_delta_nl_bends/tables/combined_path_table_v4_analysis_view.csv
+7,tab:joint_posthoc_comparison,176,176,0,0,0,0,0,output/paper_v12_lower_rho_extension_994_v2/analysis/data_id=d4929d43ec19badf/split_id=3d464d4a611b131b/penalty_path_analysis/transition_regions_paper_assets_v4_delta_nl_bends/tables/combined_path_table_v4_analysis_view.csv;analysis/p0_major_revision_validation/tables/matched_beta_comparison.csv;paper_final_revision/analysis/combined_posthoc_profiles/interim_metrics.csv
+8,tab:external_summary,36,36,0,0,0,0,0,paper_final_revision/cleaned_external_v3/analysis/v29c_simplify/tables/p0_changes.csv;paper_final_revision/maricopa_anchor_fix_v1/tables/maricopa_direct_change.csv
+9,tab:rho_zero_control,26,26,0,0,0,0,0,analysis/p0_major_revision_validation/tables/zero_control_full.csv;analysis/p0_major_revision_validation/tables/zero_reference_reproduction_qc.csv
+10,tab:ccao_baseline_complementary,32,32,0,0,0,0,0,analysis/linear_baseline_reproduction_v1/tables/lb_table2_complementary_baseline.csv
+11,tab:fold_structure,14,0,14,0,0,0,0,analysis/p0_major_revision_validation/tables/objective_scaling_audit.csv;analysis/p0_major_revision_validation/tables/zero_control_full.csv
+12,tab:candidate_region_rule,26,26,0,0,0,0,0,analysis/ccao_results_figures_v27/exports/regions_selections.json;output/paper_v12_lower_rho_extension_994_v2/analysis/data_id=d4929d43ec19badf/split_id=3d464d4a611b131b/penalty_path_analysis/rho_screening_candidate_regions_v2_1_surrogate_harm_nl/tables/rho_lofo_endpoints_v2_1.csv;output/paper_v12_lower_rho_extension_994_v2/analysis/data_id=d4929d43ec19badf/split_id=3d464d4a611b131b/penalty_path_analysis/rho_screening_candidate_regions_v2_1_surrogate_harm_nl/tables/surrogate_candidate_region_v2_1.csv
+13,tab:candidate_region_points,110,110,0,0,0,0,0,paper_final_revision/analysis/v38_appendix/tables/ccao_band_points.csv
+14,tab:cv_selection_rules,56,56,0,0,0,0,0,paper_final_revision/selection_study_v1/results_beta/joint_ccao_sel.csv;paper_final_revision/selection_study_v1/results/ccao_cons.csv
+15,tab:cv_selection_ci,78,78,0,0,0,0,0,paper_final_revision/selection_study_v1/results/deviation_band_protocols.csv
+16,tab:centered_spread,132,132,0,0,0,0,0,analysis/p0_major_revision_validation/tables/centered_spread_path.csv
+17,tab:matched_beta,138,138,0,0,0,0,0,analysis/p0_major_revision_validation/tables/matched_beta_comparison.csv
+18,tab:matched_beta_ext,42,42,0,0,0,0,0,analysis/p0_major_revision_validation/tables/matched_beta_ext_targets.csv
+19,tab:smearing_matched_beta,15,15,0,0,0,0,0,analysis/p1_inferential_reporting/tables/smearing_apply_invariance.csv
+20,tab:level_cv_selected,35,25,0,0,10,0,0,output/paper_v12_lower_rho_extension_994_v2/analysis/data_id=d4929d43ec19badf/split_id=3d464d4a611b131b/penalty_path_analysis/transition_regions_paper_assets_v4_delta_nl_bends/tables/combined_path_table_v4_analysis_view.csv;extra_corrections/experiments/final_publication_closure/output/metrics/level_offsets.csv;extra_corrections/experiments/final_publication_closure/output/metrics/oos_metrics.csv
+21,tab:townships,72,72,0,0,0,0,0,paper_final_revision/experiments/subregion_errors_v1/appendix_v1/township_table_v2.csv;paper_final_revision/experiments/subregion_errors_v1/appendix_v1/township_table.csv
+22,tab:external_baselines,54,45,9,0,0,0,0,paper_final_revision/cleaned_external_v3/analysis/forward_2025/tables/forward_baseline_summary.csv;paper_final_revision/cleaned_external_v3/analysis/posthoc_addendum/tables/posthoc_forward_2025.csv
+23,tab:external_full,216,216,0,0,0,0,0,paper_final_revision/cleaned_external_v3/analysis/v29c_simplify/tables/p0_changes.csv;paper_final_revision/maricopa_anchor_fix_v1/tables/maricopa_direct_change.csv
+24,tab:external_selected_full,235,235,0,0,0,0,0,paper_final_revision/analysis/v38_appendix/tables/external_selected_v38.csv
