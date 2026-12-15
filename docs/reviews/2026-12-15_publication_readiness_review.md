@@ -114,3 +114,14 @@ The result compiles in Tectonic to 14 pages with 0 warnings; pages were rendered
 2. Restore the v1 ratio-profile figure and the paired-difference intervals. Adopt a path figure (rev1 provides one) and rebalance the abstract accordingly.
 3. Resolve R3: inspect `7409393` / the Table 20 recovery.
 4. Obtain author sign-offs (R9). Track P stays as specified and unexecuted until the frozen run exists.
+
+## Addendum (2026-12-15, later): corrections
+
+See `2026-12-15_publication_readiness_final_pass.md`. Four corrections to this review:
+
+1. **PRB reduction range.** The selected PRB reductions span 22–49% (2025 Surrogate constrained: 21.9%), not 24–49%.
+2. **PRB remainder.** The ratio remainder is observed across the 12 audited configurations; it is not a lower bound. The linear PRB term is C + Var(e)/2, not the slope: at b = 1.07 held-out, β ≈ −0.088.
+3. **3% sensitivity.** The counts here omitted the Surrogate passes under normalization (held-out 1/1, 2025 0/2). The held-out normalized minima slightly favor Surrogate.
+4. **Dominance counts.** These should use |VEI| (centered held-out: 54/69).
+
+Separately, published v1 already contains path and ratio-profile figures (Figures 1, 3, 4, 6 and 7). The v2 path figure should replace v1 Figures 3 and 6 rather than be described as missing evidence.
