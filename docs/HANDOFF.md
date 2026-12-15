@@ -122,6 +122,7 @@ Branch `research/closure-stage2-2026-12-15` (local; push pending author decision
 - **W01.** Approved VEI on all 336 arrays. Point estimates are unchanged (R7 exact), but Step 6 classifies every v1 Table 6 configuration as *unacceptable regressivity*. MKI has no approved band.
 - **W02.** Lineage gate passed: positional `row_id` proven, private stable map built. The 2016 rows are proven to come from CCAO's public file, and the feature vintage is mixed (30/95 predictors).
 - **Mechanisms.** The PRB ratio remainder (−0.03 to −0.04 PRB) is between price deciles and non-Gaussian, not convexity. Direct vs Surrogate shape polarization separates cleanly. Transfer factors are summarized.
+- **W02 table trace.** 1,835 of 1,881 v1 table cells trace to aggregate artifacts. There is 1 transcription error (Table 5, 2025, Surrogate ρ ≈ 10, MKI 0.948 should be 0.967) and 10 cells untraceable (Table 20). See FINDINGS R27.
 - **Track P.** Adapter, post-hoc runner and Slurm wrappers exist, gated on a frozen protocol. A technical smoke run found a selection-rule defect (protocol v0.3 R6).
 
 **Next executable sequence** (after 21:00 maintenance end and author sign-off of protocol v0.3 R10):
