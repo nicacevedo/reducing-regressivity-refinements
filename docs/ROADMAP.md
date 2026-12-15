@@ -54,6 +54,13 @@ Review 2026-12-14 ([critical review](reviews/2026-12-14_critical_review.md)) rec
 - W05: spatial information comparison remains high-value on CCAO; use mean-only reference, historically verified features, fresh dates. Public reproduction is not new validation.
 - W07/W16 remain follow-on; no further algorithm expansion before principal comparison.
 
+### Canonical-data update (2026-12-14)
+
+- W02: v1 source located (R10); Table 6 and the path table traced (R11). Remaining: re-anchor Tier-B0 to `arxiv_upload_v43/source/main.tex`.
+- W01: `assessr` parity done (R12). Remaining: approved-standard VEI CI and R6/R7 on the existing 336 arrays (no refit), plus v1 wording that still cites the exposure draft.
+- W06: the authors already ran (Oct 2026, unpublished) second-order post-hoc, S+L, blends and level calibration on CCAO (R15). Add only the missing comparators (isotonic/spline score-only, score-plus-features) and report level-free error, realized PRB and common-denominator ΔNL.
+- W10: use R13 variances. W13 remains blocked (no 2026 cohort).
+
 ## Scope
 Current-paper essentials: standards, baseline/reproducibility, credible comparisons and calibration, population characterization, measurement-error sensitivity, stronger uncertainty/local diagnostics and concise communication. Conditional: spatial information and neural validation if completed, official shadow and fresh external. Follow-on: full identification, multimoment/local theory, exact boosting/MM, robust operational policies, unsold inventory and tax bills, specialized architecture. No further penalty grids or unrelated datasets solely for volume.
 

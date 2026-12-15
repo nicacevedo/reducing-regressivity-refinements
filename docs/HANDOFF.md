@@ -103,3 +103,12 @@ The next actions are in [CANONICAL_EVIDENCE_STATUS.md](CANONICAL_EVIDENCE_STATUS
 5. Freeze [CCAO_V2_PROTOCOL.md](CCAO_V2_PROTOCOL.md) on the existing matched-beta infrastructure.
 
 The text above is kept for the record.
+
+## Canonical-data checkpoint (2026-12-14, research cluster)
+
+PR #16's blockers on storage, positive-ρ predictions and the v1 source are resolved; see [CANONICAL_DATA_MAP.md](CANONICAL_DATA_MAP.md) and FINDINGS R10–R16. Verification ran as Slurm arrays on the frozen arrays; nothing was refit. Next, in order:
+
+1. Authors decide on archiving the unpushed history and `extra_corrections/`, and on whether R15 enters v2.
+2. W01 approved-standard VEI inference on the existing arrays.
+3. W02 v1-anchored claim map.
+4. W06 missing comparators under a frozen protocol, reported as exploratory on these cohorts.

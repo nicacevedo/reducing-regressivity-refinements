@@ -37,7 +37,7 @@ See [the handoff and verification report](docs/HANDOFF.md) and the [nine researc
 
 ## Research priorities
 
-Current controlling documents (2026-12-14): [CCAO_V2_PROTOCOL.md](docs/CCAO_V2_PROTOCOL.md) for the principal CCAO comparison, [CANONICAL_EVIDENCE_STATUS.md](docs/CANONICAL_EVIDENCE_STATUS.md) for W01/W02/W04 status, and the latest [HANDOFF](docs/HANDOFF.md) checkpoint. The list below is the original backlog order.
+Current controlling documents (2026-12-14): [CCAO_V2_PROTOCOL.md](docs/CCAO_V2_PROTOCOL.md) for the principal CCAO comparison, [CANONICAL_EVIDENCE_STATUS.md](docs/CANONICAL_EVIDENCE_STATUS.md) for W01/W02/W04 status, [CANONICAL_DATA_MAP.md](docs/CANONICAL_DATA_MAP.md) for data availability and verification by claim, and the latest [HANDOFF](docs/HANDOFF.md) checkpoint. The list below is the original backlog order.
 
 
 1. Freeze published evidence, verify the final IAAO standard and audit metrics, temporal feature availability and test exposure.

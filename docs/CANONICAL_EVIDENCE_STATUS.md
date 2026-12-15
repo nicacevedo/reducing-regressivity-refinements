@@ -186,3 +186,13 @@ Other provenance files on the P0/P1/integration branches likely contain the same
 - Decide whether these details are acceptable in a public repository.
 - If not, scrub them on the affected branches. Removing them from history requires a history rewrite, which is the owner's decision.
 - Keep these values out of this repository. Refer to the files by path only, as this note does.
+
+## G. Addendum 2026-12-14: research-cluster access (supersedes availability in §A1, §A6, §D; earlier text kept)
+
+A later pass ran on the research cluster, read-only. Details and evidence: [CANONICAL_DATA_MAP.md](CANONICAL_DATA_MAP.md) and [research/canonical_data_map_2026-12-14](../research/canonical_data_map_2026-12-14/README.md).
+
+- **§A1, v1 source: MISSING → VERIFIED.** The arXiv v1 e-print equals `paper_final_revision/arxiv_upload_v43/` at commit `7f8b3db1`, byte for byte (21/21 files). That commit is one of 178 on `paper-major-revision-write` that were never pushed to the public remote.
+- **§A6, positive-ρ predictions: UNKNOWN → VERIFIED present.** All 83 ρ × Direct/Surrogate have per-sale predictions on 7 CV folds, held-out and 2025 forward; all 336 test arrays exist. The 118 P0 large-artifact hashes all match. v1 Table 6 (80/80) and the canonical path table (22,680 values; ΔNL 1,480 values) reproduce from these arrays with independent code.
+- **§A7, extract.** The hash `b1fc00b5…` matches. The extract is a CCAO-provided 2017–2025 file plus 48,212 sales from 2016 appended from a file matching CCAO's public 2025 release (append manifest; size and partial-byte match).
+- **§A2, `assessr` parity: done.** COD/PRD/PRB agree to ≤ 5e-14. MKI differs by +0.0007 from sale-price tie ordering. The VEI inference recomputation is still open.
+- **§D.** Q1–Q3 are answered. Q4–Q5 remain, plus three new questions; see CANONICAL_DATA_MAP §5.

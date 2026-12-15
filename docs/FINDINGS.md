@@ -74,6 +74,20 @@ See [response](reviews/2026-12-14_response.md) and [new artifacts](../research/r
 | R09 | Published Table 17 verified across all five nonzero targets: affine lower held-out RMSE 4/5, Surrogate lower ΔNL 5/5. Sufficient condition for lower absolute nonlinear gap derived from reported RMSE/ΔNL and unknown affine mean residual. Appendix G labels and sensitivity inputs verified; corrected signs unavailable. | A/published aggregates; no reconstructed raw predictions. |
 | T12 | Weighted score-only vs full-feature optimum: excess weighted risk equals E[w(h_w−f_w)^2], zero iff full optimum measurable in ordinary score. | A; standard projection identity, not metric dominance or priority claim. Clarification 2026-12-14 ([C1](reviews/2026-12-14_clarifications.md)): monotonicity had no material numerical effect on the selected R08 policies; R08 varies information, capacity, objective and data use jointly and does not isolate any of them. |
 
+## Canonical-data verification (2026-12-14, research cluster)
+
+Run record: [research/canonical_data_map_2026-12-14](../research/canonical_data_map_2026-12-14/README.md); map: [CANONICAL_DATA_MAP.md](CANONICAL_DATA_MAP.md). Reproduced from the authors' frozen arrays; no new fits; cohorts previously inspected.
+
+| ID | Finding | Evidence / caveat |
+|---|---|---|
+| R10 | arXiv v1 source = authors' v43 bundle (commit `7f8b3db1`, unpushed), 21/21 files byte-identical | Hash check |
+| R11 | v1 Table 6 reproduces 80/80 at published precision. The canonical path table reproduces in 22,680 values (≤ 2.8e-12 relative) and ΔNL in 1,480 (≤ 4.2e-15), all with code written from the v1 formulas and the ΔNL spec | Reproduced (same arrays), not a refit |
+| R12 | `assessr` 0.6.0: COD/PRD/PRB identical. MKI +0.0007 from sale-price tie order (93% of held-out sales tied); v1's rule gives the lowest MKI | W01 parity; VEI not in `assessr` |
+| R13 | Actual Var(log P): 0.494 held-out, 0.503 2025. The R03 implied 0.568/0.483 is off because ρ = 0 is not calibrated (mean residual −0.058/−0.034). D1 break-even noise SD is 0.197/0.217, not 0.212/0.213 | Supersedes R03 numbers; T10 needs the level term |
+| R14 | Own-variance ΔNL normalization understates the gap by up to ~36% relative to a common ρ = 0 denominator. No raw gap is negative on CCAO (0/1,508) | Second-pass (ii) quantified; C3 does not bind here |
+| R15 | Authors' unpublished second-order post-hoc of the ρ = 0 fit (b = 1.13, c = −0.06) re-derived exactly: held-out ΔNL 0.082 vs Surrogate ρ = 2.56 0.091; log-RMSE 0.2971 vs 0.3094. **Most of that RMSE gap is level** (residual SD 0.2960 vs 0.2980). At near-matched development slope the map realizes less test PRB correction (−0.049 vs −0.020) | Exploratory; post-hoc chosen points; grid edge; neither dominates |
+| R16 | Extract composition: 48,212 sales from 2016 come from a file matching CCAO's public 2025 release. The outlier filter column is populated with a comparable flag rate | v1 §4.1 "provided directly by CCAO" needs a qualifier |
+
 ## Scientific direction
 
 The most defensible story is that measured equity depends on information, fitted predictive direction, correction target, optimization and the value benchmark. Improving information and stronger ordinary learners can reduce the need for explicit correction; regularization may still improve nonlinear/local equity. Do not frame unfavorable matched results as failures to hide. Global slope, PRB, VEI, group disparity, latent equity and tax bills are different endpoints. Review 2026-12-14 adds two points. First, at an ideal optimum Direct equals post-hoc affine rescaling (T02); published Table 17 and tuned pilots provide empirical comparisons consistent with this limitation, not universal equality. Post-hoc rescaling should therefore be the primary comparator, and any Surrogate advantage must be shown on nonlinear shape and dispersion (\|G\|, ΔNL, COD) and on realised VEI/PRB against flexible post-hoc calibration (score-only and score-plus-features, at matched development mean and slope). Second, for calibrated predictors β_log = −MSE/Var(Y), so zero β conflicts with calibration and can overshoot VEI, as observed in Table 16.
