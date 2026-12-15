@@ -1,0 +1,67 @@
+{
+  "random_quadratic_cases": 200,
+  "max_solution_covariance_error": 1.7763568394002505e-15,
+  "two_pass_gradient_max_error": 8.881784197001252e-16,
+  "limits": [
+    {
+      "example": "symmetric",
+      "batch": 2,
+      "limit": 0.3333333333333333,
+      "at_rho_1e8": 0.33333332740740756
+    },
+    {
+      "example": "symmetric",
+      "batch": 8,
+      "limit": 0.09090909090909091,
+      "at_rho_1e8": 0.09090908561983473
+    },
+    {
+      "example": "symmetric",
+      "batch": 32,
+      "limit": 0.023255813953488372,
+      "at_rho_1e8": 0.023255808876870405
+    },
+    {
+      "example": "symmetric",
+      "batch": 128,
+      "limit": 0.005847953216374269,
+      "at_rho_1e8": 0.005847948196938115
+    },
+    {
+      "example": "symmetric",
+      "batch": 512,
+      "limit": 0.0014641288433382138,
+      "at_rho_1e8": 0.001464123838461381
+    },
+    {
+      "example": "adverse_skew",
+      "batch": 2,
+      "limit": -1.25,
+      "at_rho_1e8": -1.2499999966666666
+    },
+    {
+      "example": "adverse_skew",
+      "batch": 8,
+      "limit": -0.4166666666666667,
+      "at_rho_1e8": -0.41666667703703675
+    },
+    {
+      "example": "adverse_skew",
+      "batch": 32,
+      "limit": -0.11363636363636363,
+      "at_rho_1e8": -0.11363638082644596
+    },
+    {
+      "example": "adverse_skew",
+      "batch": 128,
+      "limit": -0.029069767441860465,
+      "at_rho_1e8": -0.029069786709932918
+    },
+    {
+      "example": "adverse_skew",
+      "batch": 512,
+      "limit": -0.007309941520467836,
+      "at_rho_1e8": -0.0073099613355672435
+    }
+  ]
+}
