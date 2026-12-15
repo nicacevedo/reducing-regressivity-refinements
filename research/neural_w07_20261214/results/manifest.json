@@ -1,0 +1,37 @@
+{
+  "regimes": [
+    "homoskedastic",
+    "heteroskedastic",
+    "skewed"
+  ],
+  "seeds": [
+    1701,
+    1811,
+    1933
+  ],
+  "batches": [
+    32,
+    128,
+    512
+  ],
+  "strengths": [
+    4.0,
+    32.0
+  ],
+  "n": [
+    2048,
+    1536,
+    4096
+  ],
+  "steps": 400,
+  "lr": 0.005,
+  "architecture": "6-32-tanh-32-tanh-1",
+  "optimizer": "Adam",
+  "normalization": "training mean/std; fixed global centered outcome",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "script_sha256": "389c030baeeac3f397bd3b3ddd5b62f775e1b23a6b3561d1e0e4cfc6fc4c875e",
+  "exhaustive_max_error": 8.881784197001252e-16,
+  "task": "synthetic; independent splits; fixed-budget pilot; no test selection"
+}

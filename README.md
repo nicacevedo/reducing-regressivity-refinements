@@ -28,6 +28,8 @@ See [the handoff and verification report](docs/HANDOFF.md) and the [nine researc
 | research/spatial_pilot | Smaller spatial ridge pilot | Historical exploratory result |
 | research/consolidated | Expanded spatial ridge, updated VEI example, minibatch diagnostic, literature and manuscript register | Exploratory results and numerical checks |
 
+| [research/neural_w07_20261214](research/neural_w07_20261214) | Mixed Direct–Surrogate population solution, limiting covariance, 234 MLP fits, gradient checks and matched comparisons | Executed synthetic pilot; real-data and retuned validation outstanding |
+
 ## Research priorities
 
 1. Freeze published evidence, verify the final IAAO standard and audit metrics, temporal feature availability and test exposure.
