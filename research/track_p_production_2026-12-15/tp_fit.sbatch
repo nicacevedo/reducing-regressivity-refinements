@@ -9,11 +9,13 @@
 #   sbatch --export=ALL,ORIG_ROOT=...,PROTOCOL=...,RUN_ID=...,ORIGIN=...,SEED=...,PRIV_ROOT=...,CODE_DIR=...,TECHNICAL_SMOKE=0 \
 #          --output=$PRIV_ROOT/logs/%x_%A_%a.out tp_fit.sbatch
 #SBATCH --job-name=tp_fit
-#SBATCH --partition=ou_sloan_batch,sched_mit_sloan_batch,mit_normal,mit_preemptable
+#SBATCH --partition=ou_sloan_batch,mit_normal,mit_preemptable
+# rocky8 only: sched_mit_sloan_batch is CentOS 7 (bash 4.2, glibc 2.17 libm): excluded for bit reproducibility
+#SBATCH --constraint=rocky8
 #SBATCH --array=0-21
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=6G
-#SBATCH --time=01:00:00
+#SBATCH --time=02:00:00
 #SBATCH --requeue
 set -euo pipefail
 : "${ORIG_ROOT:?ORIG_ROOT is required}"
@@ -31,5 +33,5 @@ SMOKE=()
 if [[ "$TECHNICAL_SMOKE" == "1" ]]; then SMOKE=(--technical-smoke); elif [[ "$TECHNICAL_SMOKE" != "0" ]]; then echo "TECHNICAL_SMOKE must be 0 or 1" >&2; exit 2; fi
 echo "host=$(hostname) job=${SLURM_JOB_ID} array=${SLURM_ARRAY_JOB_ID:-}_${SLURM_ARRAY_TASK_ID} restart=${SLURM_RESTART_COUNT:-0} start=$(date -Is)"
 "$HOME/.conda/envs/fairness_env/bin/python3" -I "$CODE_DIR/tp_fit.py" --orig-root "$ORIG_ROOT" --protocol "$PROTOCOL" \
-  --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --task "$SLURM_ARRAY_TASK_ID" --priv-root "$PRIV_ROOT" "${SMOKE[@]}"
+  --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --task "$SLURM_ARRAY_TASK_ID" --priv-root "$PRIV_ROOT" ${SMOKE[@]+"${SMOKE[@]}"}
 echo "end=$(date -Is)"

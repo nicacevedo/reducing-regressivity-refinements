@@ -4,7 +4,9 @@
 #   AGG_OUT  aggregate output dir (repo: research/track_p_production_2026-12-15/out)
 # Submit after the 22 fits: sbatch --dependency=afterok:<fit array id> --export=ALL,... --output=$PRIV_ROOT/logs/%x_%j.out tp_select.sbatch
 #SBATCH --job-name=tp_select
-#SBATCH --partition=ou_sloan_batch,sched_mit_sloan_batch,mit_normal,mit_preemptable
+#SBATCH --partition=ou_sloan_batch,mit_normal,mit_preemptable
+# rocky8 only: sched_mit_sloan_batch is CentOS 7 (bash 4.2, glibc 2.17 libm): excluded for bit reproducibility
+#SBATCH --constraint=rocky8
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=6G
 #SBATCH --time=01:00:00
@@ -25,5 +27,5 @@ SMOKE=()
 if [[ "$TECHNICAL_SMOKE" == "1" ]]; then SMOKE=(--technical-smoke); elif [[ "$TECHNICAL_SMOKE" != "0" ]]; then echo "TECHNICAL_SMOKE must be 0 or 1" >&2; exit 2; fi
 echo "host=$(hostname) job=${SLURM_JOB_ID} restart=${SLURM_RESTART_COUNT:-0} start=$(date -Is)"
 "$HOME/.conda/envs/fairness_env/bin/python3" -I "$CODE_DIR/tp_select.py" --orig-root "$ORIG_ROOT" --protocol "$PROTOCOL" \
-  --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --priv-root "$PRIV_ROOT" --agg-out "$AGG_OUT" "${SMOKE[@]}"
+  --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --priv-root "$PRIV_ROOT" --agg-out "$AGG_OUT" ${SMOKE[@]+"${SMOKE[@]}"}
 echo "end=$(date -Is)"

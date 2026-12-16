@@ -6,7 +6,9 @@
 # Required environment: ORIG_ROOT PROTOCOL RUN_ID ORIGIN SEED PRIV_ROOT CODE_DIR AGG_OUT TECHNICAL_SMOKE(0|1) EVAL_STEP
 # Normally submitted by submit_bank.sh (prepare afterok:select; boot --array=0-44 afterok:prepare; gather afterany:boot).
 #SBATCH --job-name=tp_evaluate
-#SBATCH --partition=ou_sloan_batch,sched_mit_sloan_batch,mit_normal,mit_preemptable
+#SBATCH --partition=ou_sloan_batch,mit_normal,mit_preemptable
+# rocky8 only: sched_mit_sloan_batch is CentOS 7 (bash 4.2, glibc 2.17 libm): excluded for bit reproducibility
+#SBATCH --constraint=rocky8
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=6G
 #SBATCH --time=01:00:00
@@ -26,7 +28,7 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 MKL_CBWR=COMPA
 export NPY_DISABLE_CPU_FEATURES="AVX512F AVX512CD AVX512_SKX AVX512_CLX AVX512_CNL AVX512_ICL AVX512_SPR"  # cross-node bit reproducibility (see tp_freeze.NUMERIC_ENV)
 SMOKE=()
 if [[ "$TECHNICAL_SMOKE" == "1" ]]; then SMOKE=(--technical-smoke); elif [[ "$TECHNICAL_SMOKE" != "0" ]]; then echo "TECHNICAL_SMOKE must be 0 or 1" >&2; exit 2; fi
-IDX=()
+
 case "$EVAL_STEP" in
   prepare|gather) ;;
   boot) : "${SLURM_ARRAY_TASK_ID:?boot must run as an array task}" ;;
@@ -35,7 +37,7 @@ esac
 echo "host=$(hostname) job=${SLURM_JOB_ID} step=$EVAL_STEP array=${SLURM_ARRAY_JOB_ID:-}_${SLURM_ARRAY_TASK_ID:-} restart=${SLURM_RESTART_COUNT:-0} start=$(date -Is)"
 run_step() {
   "$HOME/.conda/envs/fairness_env/bin/python3" -I "$CODE_DIR/tp_evaluate.py" "$EVAL_STEP" --orig-root "$ORIG_ROOT" --protocol "$PROTOCOL" \
-    --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --priv-root "$PRIV_ROOT" --agg-out "$AGG_OUT" "$@" "${SMOKE[@]}"
+    --run-id "$RUN_ID" --origin "$ORIGIN" --seed "$SEED" --priv-root "$PRIV_ROOT" --agg-out "$AGG_OUT" "$@" ${SMOKE[@]+"${SMOKE[@]}"}
 }
 if [[ "$EVAL_STEP" == boot ]]; then
   # BOOT_BUNDLE plan jobs per array task (default 1): task t runs indices t*K .. t*K+K-1 (QOS submit-limit friendly)

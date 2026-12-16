@@ -2,7 +2,9 @@
 # Fail-closed demonstrations on COPIES of a technical-smoke run (never on the originals). Each case must exit 3
 # (REFUSED). Required env: ORIG_ROOT PROTOCOL RUN_ID ORIGIN SEED PRIV_ROOT CODE_DIR AGG_OUT
 #SBATCH --job-name=tp_failclosed
-#SBATCH --partition=ou_sloan_batch,sched_mit_sloan_batch,mit_normal,mit_preemptable
+#SBATCH --partition=ou_sloan_batch,mit_normal,mit_preemptable
+# rocky8 only: sched_mit_sloan_batch is CentOS 7 (bash 4.2, glibc 2.17 libm): excluded for bit reproducibility
+#SBATCH --constraint=rocky8
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=16G
 #SBATCH --time=01:00:00

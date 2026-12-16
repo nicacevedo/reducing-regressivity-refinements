@@ -7,14 +7,22 @@
 - **Lead and independent code review:** no blockers. The fixes are applied.
 - **Substantive run `p1-20261215`:**
   - The pilot (heldout_primary, seed 2025) passed the R9 QC gate.
-  - All 9 origin × seed banks were then launched, as the freeze authorizes.
+  - All 9 origin × seed banks were then launched, as the freeze authorizes. Round 1 left 8 banks incomplete for technical reasons (see "Production round 2"), and they were resubmitted with fixed wrappers.
+  - **Complete (2026-12-15, 20:11).** All 9 banks are fitted, selected, sealed and evaluated.
+    - Every bank passed every R9 QC gate, and no selection read E before sealing.
+    - All 217 candidates per bank were scored on E, with no failed candidate and no bootstrap conflict file.
+    - The 198 verification-replica fits all match their published fits on predictions, data, alignment, config and features (`code_sha256` differs only where noted below).
+    - Round 2 had 0 failed jobs: 132 + 132 fits, 8 selects, 8 prepares, 120 bootstrap tasks and 8 gathers.
+    - Cross-bank aggregates are in `out/run=p1-20261215/summary/` (git-excluded).
 - **Results are unpublished.** Substantive aggregates under `out/run=p*` are git-excluded until a publication decision.
 - `tp_summarize.py OUT RUN PROTOCOL` writes cross-bank aggregate tables to `out/run=<id>/summary/`.
 - All origins were previously exposed, so this is retrospective, not confirmatory.
 - **Queue limits.** Fits use 1 CPU and 6G each.
   - Two replicas are run where the QoS per-user submit limits allow. These limits are ou_sloan_batch 128, mit_preemptable 256 and mit_normal 448 queued jobs, mit_normal at most 96 running CPUs, and 500 queued jobs per association.
   - The bootstrap array bundles 3 plan jobs per task (`BOOT_BUNDLE`).
-  - `PART_A`, `PART_EVAL` and `REPLICAS` route banks to partitions with headroom.
+  - `PART_A`, `PART_B`, `PART_EVAL` and `REPLICAS` route banks to partitions with headroom. `FIT_ARRAY` refits a subset of tasks, `EXCLUDE_NODES` skips degraded nodes, and stage `chain` runs select → gather for a bank whose fits exist.
+  - All jobs run on `--constraint=rocky8` nodes only.
+- **Do not edit any `tp_*.py` or `helpers/*.py` while fits are running.** `code_sha256` hashes all of them, so a mid-run edit gives one bank mixed code hashes, and `tp_select` correctly refuses such a bank. README, sbatch and submit-script edits do not change the hash.
 
 ## Scientific question
 
@@ -88,12 +96,12 @@ The fit and select stages, in more detail:
 
 | Job | CPUs | Mem | Walltime | Partitions | Measured in smoke |
 |---|---|---|---|---|---|
-| fit replica A, 22 tasks | 1 | 6G | 1:00:00 | ou_sloan_batch, sched_mit_sloan_batch | 20–53 s per task, MaxRSS ≈ 2.8 GB (20 trees) |
-| fit replica B, 22 tasks | 1 | 6G | 1:00:00 | mit_preemptable, mit_normal (`--requeue`) | same |
-| select | 1 | 6G | 1:00:00 | all four | 38 s, 1.3 GB |
-| evaluate prepare | 1 | 6G | 1:00:00 | all four | 56 s, 1.6 GB |
-| bootstrap array 0–41 | 1 | 2G | 1:00:00 | all four | 20–44 s per task, ≈ 130 MB |
-| gather | 1 | 2G | 1:00:00 | all four | seconds |
+| fit replica A, 22 tasks | 1 | 6G | 2:00:00 (round 2) | ou_sloan_batch, mit_normal (rocky8; was sched_mit_sloan_batch in round 1) | 20–53 s per task, MaxRSS ≈ 2.8 GB (20 trees) |
+| fit replica B, 22 tasks | 1 | 6G | 2:00:00 (round 2) | mit_preemptable (`--requeue`; rocky8) | same |
+| select | 1 | 6G | 1:00:00 | `PART_EVAL` per bank (mit_normal or mit_preemptable) | 38 s, 1.3 GB |
+| evaluate prepare | 1 | 6G | 1:00:00 | `PART_EVAL` | 56 s, 1.6 GB |
+| bootstrap array 0–14 (3 plan jobs per task) | 1 | 2G | 1:00:00 | `PART_EVAL` | 20–44 s per task, ≈ 130 MB |
+| gather | 1 | 2G | 1:00:00 | `PART_EVAL` | seconds |
 
 How the jobs are chained:
 
@@ -244,6 +252,36 @@ Replica B results:
 - **All 22 checks match bit-for-bit**: predictions file, development and E content, alignment, config and code, across 17 distinct node pairs.
 - The records are in `$PRIV/run=p1-20261215/origin=heldout_primary/seed=2025/redundant_checks/`.
 
+## Production round 2 (2026-12-15, evening)
+
+Round 1 incidents (all technical; no QC gate, selection or E outcome was involved):
+
+- **CentOS 7 nodes.** All jobs that landed on sched_mit_sloan_batch failed at the wrapper before Python started. Every node in that partition runs CentOS 7, whose bash 4.2 aborts on an empty `"${SMOKE[@]}"` under `set -u`. That killed 110 fit tasks (five banks), 2 selects and 9 gathers.
+  - Fix: the wrappers use `${SMOKE[@]+"${SMOKE[@]}"}`, and every job carries `--constraint=rocky8`. That also keeps CentOS 7's glibc 2.17 libm out of bit-reproducible work.
+  - sched_mit_sloan_batch was removed from all partition lists.
+  - A probe then confirmed that the partition cannot run this pipeline at all: on node964, `fairness_env` fails to load LightGBM (`/lib64/libm.so.6: version GLIBC_2.27 not found`, glibc 2.17). The probe is in `$PRIV/probe_centos7/`, run as 2 jobs on sched_mit_sloan_batch plus a rocky8 control.
+  - The usable Sloan partition is ou_sloan_batch (rocky8). A capped router (`$PRIV/route_to_ou.sh`, log `route_to_ou.log`) adds ou_sloan_batch to pending critical-path jobs (select, prepare, gather, bootstrap, then fit A) as fits free room under its 128-job cap. mit_normal and mit_preemptable kept jobs pending on Priority because other users have hundreds of queued jobs there.
+- **Degraded nodes.** In heldout_primary seed 2026, fit tasks 11–13 timed out at 1 h in both replicas. Replica A ran on node2621 and replica B on node2435.
+  - On those nodes the CPU-bound data split took 19 s and 178 s, against about 0.5–2 s elsewhere, at normal memory use and CPU time ≈ elapsed time.
+  - Fix: those nodes are excluded (`EXCLUDE_NODES`), and the fit walltime is now 2 h.
+- **Mixed code hash.** The incomplete heldout_primary seed 2026 bank had two code hashes: tasks 0–10 and 19–21 had `cb7545b84a48`, tasks 14–18 had `50523f4d112a`.
+  - The only per-file difference is `tp_summarize.py`, added during the run. It is not used by fitting.
+  - The bank never reached selection, and its E labels were never opened.
+  - It was moved, not deleted, to `$PRIV/superseded/run=p1-20261215/origin=heldout_primary/seed=2026`, with a `NOTE.json`. The bank was refitted in full under one hash.
+- **Code hashes across banks.** heldout_primary 2025 (pilot) has `86fa7f82e3ef`. heldout_primary 2027 and forward_2025 2025 have `cb7545b84a48`. Banks fitted in round 2 have `50523f4d112a`.
+  - These differ only in `tp_evaluate.py` (pilot fits predate the review fixes) and `tp_summarize.py`, neither of which is used by fitting.
+  - Redundant checks in the banks that span two hashes match on predictions, development and E content, alignment, data, config and features; only `code_sha256` differs.
+  - All evaluations, the pilot's included, ran with the same `tp_evaluate.py` (pilot `evaluate_code_sha256` = `cb7545b84a48`).
+
+Round 2 submissions (`$PRIV/logs/run=p1-20261215/submit_round2_*.txt`):
+
+- **Fits:** heldout_primary 2026, forward_2025 2026/2027 and earlier_2022 2025/2026/2027, each with two replicas.
+  - Replica A runs on ou_sloan_batch,mit_normal (the sixth bank on mit_normal only, because of the ou_sloan_batch 128 cap).
+  - Replica B runs on mit_preemptable.
+  - Each bank's select → gather chain is routed alternately to mit_preemptable and mit_normal.
+- **Chain only:** heldout_primary 2027 and forward_2025 2025 (sealed and prepared in round 1).
+- **Queue counts:** 408 of 500. ou_sloan_batch 110/128, mit_normal 204/448, mit_preemptable 204/256.
+
 ## Deviations and implementation decisions (for review)
 
 1. **Code-hash scope.** `code_sha256` must be identical across all 22 tasks. Select and evaluate record their own code hash and do not require it to equal the fit's code hash.
@@ -256,7 +294,7 @@ Replica B results:
 8. **Transfer flag.** `target_transfer_failed` uses 0.02 at both τ, per the protocol string. The τ-dependent flag is also stored.
 9. **A5 and A6 contrasts.** These contrast the rematched forms whatever their A eligibility; the eligibility is reported alongside.
 10. **A3 reference set.** A3's "best score-only" set excludes weighted isotonic, as the specification says.
-11. **Bootstrap extension.** `paired_cluster_ext` reproduces `closure.paired_cluster` exactly (tested) and adds 95% intervals and percentile-bootstrap p-values. Holm is applied only across ρ in A6. Failed replicates still raise.
+11. **Bootstrap extension.** `paired_cluster_ext` reproduces `closure.paired_cluster` exactly (tested) and adds 95% intervals and percentile-bootstrap p-values. Holm is applied across ρ in A6 and, after the lead review, across A2–A5 as one family (A1 is the unadjusted primary; B1 is separate). Failed replicates still raise.
 12. **Fresh-origin protocols.** These are refused outright (`all_origins_exposed` must be true).
 13. **Smoke aggregates.** The smoke aggregates are written to `out/run=smoke-*/` with `NOT_FOR_ANALYSIS.txt` markers.
 14. **Township source.** The township comes from the loader's `meta_township_code`, which comes from the same parquet; there is no separate join with the extract.
