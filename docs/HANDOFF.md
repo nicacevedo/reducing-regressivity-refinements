@@ -1,5 +1,31 @@
 # Collaboration handoff — initial import
 
+## v2 extension S1–S4 checkpoint (2026-12-15, late evening; branch `research/v2-s1-s4-extension-2026-12-15`)
+
+- **Freeze first.** The owner approved the S1–S4 addendum, with three amendments, before any new E computation.
+  - Record: [freeze record](V2_EXTENSION_FREEZE_2026-12-15.md); `research/v2_extension_s1_s4_2026-12-15/addendum_frozen.json`, committed at `0b5067e`.
+  - The exposure declaration was broadened after the decision: Oct 2026 author experiments had applied affine and quadratic maps to historical trained predictions on overlapping cohorts.
+- **Executed** as run `ext-20261215` on the p1 bank, without new generator fits. Integrity facts are in FINDINGS R43; incidents are in the [run README](../research/v2_extension_s1_s4_2026-12-15/README.md).
+  - **S1:** 4,374 candidates; all reproduction gates passed.
+  - **S2:** the shared-draw parity gate passed in 9/9 banks.
+  - **S3:** frontier over the p1 ledger.
+  - **S4:** level trend sealed pre-E, then evaluated.
+- **Theory.** The four sufficiency statements are corrected in the private revision (FINDINGS R42; `theory_checks.py`, with counterexamples). Independent human proof review is still required.
+- **Private manuscript revision.** `manuscript/CCAO_v2_revision_2026-12-15/` is not committed and leaves the earlier folder untouched. It contains:
+  - the theory patch, crosswalk and exact diff;
+  - the S1–S4 results with generated tables and figures;
+  - the mandatory corrections (A3 asymmetry, spatial fragility, transfer attribution, E-isolation wording);
+  - a claim verifier for every new number.
+- **Results are unpublished.** Aggregates are git-excluded.
+- **Still open:**
+  - author review of the S1–S4 text;
+  - the ~19-page compression and final abstract (separate pass, by decision);
+  - human proof review;
+  - the adopted-standard check;
+  - coauthor/CCAO release;
+  - W05 as-of features;
+  - fresh data.
+
 ## Track P execution checkpoint (2026-12-15, evening; branch `review/v2-outcomes-assessment-2026-12-15`)
 
 - **Author decisions taken and frozen** before any substantive fit: [freeze record](TRACK_P_FREEZE_2026-12-15.md), `research/track_p_production_2026-12-15/protocol_frozen.json`.

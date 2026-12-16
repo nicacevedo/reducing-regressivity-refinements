@@ -162,6 +162,8 @@ def plot(C, F, cross, od):
                         filled = cell.endswith("_f")
                         ax.plot(xx.loc[cell, "E_rmse_rel_native_affine_pct"], abs(xx.loc[cell, f"E_{ycol}"]), marker=mk, ms=6,
                                 color=INK, mfc=INK if filled else "white", ls="none", zorder=5)
+                xs = pd.concat([f.affine_E_rmse_rel_native_affine_pct, f.flex_E_rmse_rel_native_affine_pct]).dropna()
+                ax.set_xlim(xs.min() - 0.5, xs.max() + 0.5)
                 ax.set_title(f"{o.replace('_', ' ')}, seed {s}", fontsize=8.5, color=INK)
                 ax.grid(color=GRID, lw=0.6)
                 ax.tick_params(labelsize=7, colors=INK2)
@@ -178,10 +180,12 @@ def plot(C, F, cross, od):
               Line2D([], [], color=ORANGE, ls="-", marker="o", label="Direct, flexible (V-selected)"),
               Line2D([], [], color=INK, ls="none", marker="s", mfc="white", label="native (open affine, filled flexible)"),
               Line2D([], [], color=INK, ls="none", marker="D", mfc="white", label="custom-zero (open affine, filled flexible)"),
-              Line2D([], [], color="#c8c8c8", ls="none", marker="o", label="all S1 candidates")]
+              Line2D([], [], color="#c8c8c8", ls="none", marker="o", label="all S1 candidates (x-axis clipped to the path range)")]
         fig.legend(handles=hd, loc="lower center", ncol=4, fontsize=7.5, frameon=False)
         fig.tight_layout(rect=(0, 0.06, 1, 1))
         fig.savefig(os.path.join(od, fname))
+        if os.environ.get("EXT_PNG_DIR"):
+            fig.savefig(os.path.join(os.environ["EXT_PNG_DIR"], fname.replace(".pdf", ".png")), dpi=70)
         plt.close(fig)
 
 
