@@ -1,5 +1,25 @@
 # Collaboration handoff — initial import
 
+## Track P execution checkpoint (2026-12-15, evening; branch `review/v2-outcomes-assessment-2026-12-15`)
+
+- **Author decisions taken and frozen** before any substantive fit: [freeze record](TRACK_P_FREEZE_2026-12-15.md), `research/track_p_production_2026-12-15/protocol_frozen.json`.
+- **P0 and P1 are closed.**
+  - The production pipeline passes 8/8 test groups (338 checks), two technical smokes, and lead plus independent code review.
+  - The primary bank (held-out origin, seed 2025) passed the R9 QC gate.
+- **P2 is executed.** All 9 origin × seed banks are evaluated, and all pass R9 QC; FINDINGS R41 has the integrity facts.
+  - Round-1 technical failures and the round-2 rerun are documented in the [pipeline README](../research/track_p_production_2026-12-15/README.md).
+- **Results are unpublished.**
+  - Substantive aggregates are git-excluded under `research/track_p_production_2026-12-15/out/run=p*` until the authors approve publication.
+  - The private manuscript (`manuscript/CCAO_v2_final_2026-12-15/`, not committed) integrates them through generated tables and a claim verifier.
+- **Still open:**
+  - author review of the Track P text;
+  - publication approval for the aggregates;
+  - independent human proof review (H3);
+  - the adopted-standard check for range attributions;
+  - coauthor and CCAO release (R);
+  - W05 as-of features;
+  - fresh data (F).
+
 ## Outcomes assessment checkpoint (2026-12-15, branch `review/v2-outcomes-assessment-2026-12-15`)
 
 - [Assessment of Outcome 1 / Outcome 2](reviews/2026-12-15_outcomes_1_2_assessment.md) lists, claim by claim, what was verified.

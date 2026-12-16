@@ -164,3 +164,16 @@ The 7409393 helpers (`validate_bank`, `select_v`, Analysis B, `write_once`) addr
    - use an order-free or symmetric risk decomposition, if used at all;
    - render every page.
 4. **Not to do:** no new synthetic sweeps, neural or exact-curvature work, or further general assessments.
+
+## 7. Status update (2026-12-15, evening)
+
+The recommended next steps in §6 have been carried out.
+
+- **Author decisions.** All four were taken, each with the recommended option, and frozen before any substantive fit: [TRACK_P_FREEZE_2026-12-15.md](../TRACK_P_FREEZE_2026-12-15.md).
+- **Track P pipeline.** The pipeline was rebuilt with the §4 defects addressed: `research/track_p_production_2026-12-15/`, 8/8 tests, smokes passed, lead and independent code review.
+  - The primary bank passed R9 QC.
+  - All 9 origin × seed banks were then executed and pass R9 QC (FINDINGS R41).
+- **Manuscript.** The private integrated draft now carries the Track P results through generated tables.
+  - A Track P claim verifier and the existing historical verifier both pass.
+  - The risk decomposition is reported in both orderings, as recommended in §6.3.
+- **Unpublished.** Substantive Track P results are not in this repository until the authors approve publication.
