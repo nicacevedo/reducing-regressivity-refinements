@@ -58,7 +58,9 @@ sbatch --mem=16G --export=ALL,STAGE=s4_evaluate,ORIG_ROOT=$ORIG,PRIV_ROOT=$PRIV,
 - **S4.**
   - Fit stage: development sale dates must lie in their blocks' half-open intervals; the mean shift equals p1 `mean_only`; the schedule is sealed before E.
   - Evaluate stage: the extract-derived E sale months must equal the sealed `sale_month`.
-- **E isolation.** The S1 and S4 fit stages never reference the sealed E artifacts (static test). `tp_select.load_dev` drops E prediction rows after the lineage check.
+- **E isolation.** The S1 and S4 fit stages never reference the sealed E artifacts (static test).
+  - `tp_select.load_dev` reads each full `predictions.parquet` but drops the E rows before any value is used. Only the key/block order digest touches E keys.
+  - The frozen E-mutation gate was run post hoc with `tests/e_mutation_check.py` (see Independent audit).
 
 ## Deviations and incidents (recorded, not hidden)
 
@@ -74,3 +76,20 @@ sbatch --mem=16G --export=ALL,STAGE=s4_evaluate,ORIG_ROOT=$ORIG,PRIV_ROOT=$PRIV,
 
 - **Track P modules, imported read-only and unmodified:** `tp_core`, `tp_select`, `tp_evaluate.contrast_seed`, `tp_freeze`, `tp_data` and the helpers.
 - **Shared-draw routine:** adapted from the private reference scaffold `shared_draw_reference.py` (sha256 `e55c0b23…`). It uses the draw algorithm of `tp_core.paired_cluster_ext`.
+
+## Independent audit (2026-12-15)
+
+A separate agent reviewed the code against the addendum, without being given the lead's conclusions.
+
+**Independently recomputed, exact match:** for held-out 2025, from the sealed artifacts using its own map-application code:
+- all 18 per-source selections;
+- the focal point estimates and their PIN, township and month intervals;
+- the shared-draw seeds and all 999 draw hashes per cluster.
+
+**Findings:**
+1. **E-mutation gate.** The frozen gate (`S1.reproduction_gates.e_isolation`) had been implemented only as a static scan. It was then run post hoc as `tests/e_mutation_check.py` on all 9 banks, mutating every E prediction value and permuting and shifting the E labels; the result is recorded below. It is a deviation in timing: the test ran after evaluation, not before sealing.
+   - **Result:** 9/9 banks gave candidate ledger, maps, selection and QC byte-identical to the sealed selection (run-identity fields excluded), after mutating every E prediction value (843,304 values in the held-out 2025 bank) and permuting and shifting the E labels.
+2. **S3 map-diagnostic grid.** The grid spans the C∪E native score range, not C∪V∪E as frozen. The same check found 0–5 V sales per bank outside that grid, by at most a few thousandths of a log unit. This is immaterial to the descriptive diagnostic, and it is not recomputed, so the frozen S3 output is not overwritten.
+3. **Note.** In held-out 2025 the selected `hinge|free|k=5|lam=0` maps for custom-zero and Surrogate are identical to their monotone variants. The constraint does not bind, and the tie is broken by id.
+
+Not independently checked: other banks beyond QC flags, VEI/PRB/COD intervals, isotonic/LightGBM maps, and the S4 trend.
