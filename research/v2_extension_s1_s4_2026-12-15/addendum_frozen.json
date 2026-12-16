@@ -1,0 +1,135 @@
+{
+  "schema_version": "v2_extension_addendum/1",
+  "status": "FROZEN",
+  "frozen_on": "2026-12-15",
+  "decided_by": "repository owner (git user nicacevedo), interactive decision 2026-12-15; see docs/V2_EXTENSION_FREEZE_2026-12-15.md",
+  "nature": "post-outcome-motivated retrospective extension of Track P run p1-20261215; not a replacement of the frozen A1 primary analysis; not fresh confirmation",
+  "derived_from": {
+    "revision_contract": {"file": "FINAL_REVISION_CONTRACT.md (private package)", "sha256": "1f5556e36a21a3cf3f97d84b506b072bfafa807af2db337ef73403516f4099cb"},
+    "freeze_template": {"file": "S1_FREEZE_TEMPLATE.json (private package)", "sha256": "2958530292ddcb27a36905598d7ad8617c3251ad452b1de4cdfd2804d7813dee"},
+    "shared_draw_reference": {"file": "shared_draw_reference.py (private package)", "sha256": "e55c0b2393a0bb829cb929979a7ac3356853d73b3d013c9a11b19f1efde7b1bc"}
+  },
+  "original_protocol": {"path": "research/track_p_production_2026-12-15/protocol_frozen.json", "sha256": "48bb27dcca0f7e25406f899fe2b100a3c514c623dfc01df1838e15aa9d4c8543", "unchanged": true},
+  "source_run": {"run_id": "p1-20261215", "code_sha256": "86fa7f82e3efb501d85843b293233429f46e4605ab99e798036e9eb197fca79f"},
+  "run_id": "ext-20261215",
+  "origins": ["heldout_primary", "forward_2025", "earlier_2022"],
+  "seeds": [2025, 2026, 2027],
+  "no_new_base_fits": true,
+  "publish": false,
+
+  "exposure_declaration": {
+    "p1_E_scored": "All 217 original candidates per bank (incl. affine-rematched native, custom-zero, Direct and Surrogate at every strength, and the 26 flexible maps of the NATIVE score) were scored on E in p1; aggregate A1-A6/B results were inspected by the authors and agents before this addendum.",
+    "known_related_E_quantities": "Surrogate(rho=0.1, affine) vs custom-zero(affine) E log-RMSE was already computed (+0.29% primary bank) in recomputed_bank_comparisons.csv.",
+    "new_cells": "C-fitted flexible maps (quadratic, hinge, isotonic, score-only residual LightGBM) of custom-zero, Direct and Surrogate scores of the p1 run were never fitted or scored before this addendum.",
+    "related_prior_author_experiments": "Oct 2026 exploratory author experiments (~/RA/soft-vertical-equity-paper-write/extra_corrections, not in Git) evaluated outcome-free affine (S+L, D+L) and quadratic (S+Q, D+Q) maps of historical v29 Direct/Surrogate predictions on the v1 held-out and 2025 cohorts, which overlap the heldout_primary and forward_2025 E blocks. Those are different fits and different (non-C-fitted) maps, but closely related; S1 is therefore not blind to the general question.",
+    "S3_reselection": "The S3 V-only reselection chooses among the 217 p1 candidates whose E metrics already exist on disk (computed in p1; not specifically inspected for the candidate it will select).",
+    "S4": "Native E level drift (E median ratio ~0.78 primary bank) was inspected before this addendum; the S4 trend specification is fixed here without E data."
+  },
+
+  "S1": {
+    "core_tasks": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    "excluded_tasks": {"18-21": "exposure-informed strong Direct (Analysis B only in the original protocol)"},
+    "r": 0.25,
+    "tau": 0.02,
+    "rmse_budget_vs_native_affine": 0.02,
+    "matching_tolerance": 1e-9,
+    "C_target": "(1-r)*beta_native,C (native-anchored, common to all scores) for quadratic/hinge maps",
+    "M_rematch": "exact positive affine rematch of every map output on M to (1-r)*beta_native,M (native-anchored, common); mean and slope error <= 1e-9",
+    "map_pool": {
+      "quad": {"lambdas": [0, 1, 10, 100], "variants": ["mono", "free"]},
+      "hinge": {"lambdas": [0, 1, 10, 100], "knots": [5, 9], "variants": ["mono", "free"]},
+      "isotonic": "ordinary isotonic regression of y on the source score on C, clipped tails",
+      "resid_score": "LightGBM on y - s (input [s]) on C; original protocol residual_learners.params; random_state = run seed",
+      "excluded": ["weighted isotonic", "feature-aware residual learner"],
+      "settings_per_source": 26
+    },
+    "affine_reference": "positive affine rematch of the raw source score on M (identical to the p1 rematched/affine candidate for that task)",
+    "monotone_audit": "as p1: monotone variants must have min diff >= -1e-8 on a 4001-point grid over the source score's C/M/V range, else failed candidate",
+    "selection_per_source": {
+      "eligible": "status ok AND |beta_V(g) - beta_V(native affine)| <= tau + 1e-12 AND RMSE_V(g) <= (1 + budget) * RMSE_V(native affine) + 1e-12",
+      "rank": ["V log-RMSE", "abs(beta_V(g) - beta_V(native affine))", "stable id"],
+      "no_eligible": "flexible arm recorded unavailable for that source; affine reference shown separately; never substituted"
+    },
+    "expected_counts": {"sources": 162, "flexible_attempts": 4212, "affine_attempts": 162, "total": 4374},
+    "fixed_cross_sources": {"native": 0, "custom_zero": 1, "selected_direct": "p1 Analysis A selection at r=0.25, tau=0.02 for that bank", "selected_surrogate": "p1 Analysis A selection at r=0.25, tau=0.02 for that bank (rho=0.1 in all nine banks)"},
+    "all_strength_frontier": "descriptive; every candidate and every per-source V-selected map on V and E; no E-based selection of strength or map; Pareto envelopes on E are descriptive only",
+    "reproduction_gates": {
+      "native_maps": "for task 0, all 26 map specs must equal the p1 maps.json specs (canonical JSON) and every V metric must match the p1 ledger (rtol 1e-9, atol 1e-12); else STOP",
+      "affine_references": "for every task, the recomputed affine reference V metrics must match the p1 ledger (rtol 1e-9, atol 1e-12); else STOP",
+      "e_isolation": "the selection stage never opens E labels or E prediction rows; a mutation test on E fixtures must leave selection bytes unchanged"
+    },
+    "focal": {
+      "bank": {"origin": "heldout_primary", "seed": 2025},
+      "quantity": "mean over E of (y - S_f)^2 - (y - Z_f)^2, log sale price; S_f = V-selected flexible map of Surrogate rho=0.1 (task 10), Z_f = V-selected flexible map of custom-zero (task 1)",
+      "primary_interval": "paired PIN-cluster 95% percentile interval, conditional on fits, maps and selections",
+      "companion": "relative log-RMSE S_f/Z_f - 1, 90% interval versus +/-0.5% margin",
+      "sensitivity": ["township clusters", "sale_month clusters", "other origins and seeds (descriptive)"],
+      "if_unavailable": "report unavailable; no replacement comparison",
+      "status": "focal estimand of the exploratory extension, not a replacement of A1"
+    },
+    "interpretation_table": "verbatim from FINAL_REVISION_CONTRACT.md section 2 (seven rows), frozen"
+  },
+
+  "S2_shared_bootstrap": {
+    "reps": 999,
+    "master_seed": 20251215,
+    "seed_rule": "int.from_bytes(sha256(f'S1-shared-v1|{master_seed}|{origin}/{seed}|{cluster}').digest()[:8], 'little')",
+    "clusters": ["pin", "township", "sale_month"],
+    "draw_algorithm": "np.unique(cluster, return_inverse) -> stable argsort groups -> rng=np.random.default_rng(seed); each replicate concatenates groups[rng.integers(K, size=K)] (identical to tp_core.paired_cluster_ext)",
+    "shared": "one index vector per replicate used for every cell of the bank and cluster type",
+    "metric": "closure.metrics with approved R7 VEI, recomputed on the sampled rows every replicate (groups and proxies recomputed); invalid replicate raises, never dropped",
+    "cells": ["N_a", "N_f", "Z_a", "Z_f", "D_a", "D_f", "S_a", "S_f"],
+    "cell_definition": "N native, Z custom-zero, D p1-selected Direct strength, S p1-selected Surrogate strength; _a affine reference, _f V-selected flexible map",
+    "contrasts": {
+      "focal": "S_f - Z_f",
+      "objective_controls": ["S_a - Z_a", "D_a - Z_a", "S_f - Z_f", "D_f - Z_f", "Z_a - N_a", "Z_f - N_f", "S_f - N_f", "D_f - N_f", "S_a - N_a", "D_a - N_a"],
+      "metrics_per_contrast": ["mse_diff", "relative_rmse", "beta_diff", "abs_prb_diff", "abs_vei_diff_pp", "cod_diff_pp"],
+      "calibration_gain": "G_j = MSE(j_a) - MSE(j_f), j in N,Z,D,S",
+      "interactions": {"primary_descriptive": ["G_S - G_Z", "G_D - G_Z"], "secondary": ["G_S - G_N", "G_D - G_N", "G_Z - G_N"]}
+    },
+    "intervals": [0.90, 0.95],
+    "relative_rmse_margin": 0.005,
+    "multiplicity": "none; all S2 contrasts and interactions are descriptive secondary quantities with conditional percentile intervals",
+    "parity_gate": "with seed = tp_evaluate.contrast_seed('A1_surrogate_vs_affine','pin') and cells {S_a, N_a}, the shared routine must reproduce the p1 A1 PIN interval endpoints and point (all six metrics) exactly; else STOP",
+    "unavailable_arm": "contrasts involving an unavailable flexible arm are reported unavailable"
+  },
+
+  "S3": {
+    "inputs": "p1 sealed candidate_ledger.json (V) and prepared e_metrics.json (E), all 217 candidates, nine banks",
+    "frontiers": "V and E: every candidate's RMSE relative to native and to mean_only, |PRB|, |VEI|, absolute COD, median ratio; strong Direct marked exposure-informed",
+    "scorecard": "original B (r=0.25) selection, its five guards on V and E, native fallback labelled V-infeasible; B1core where applicable",
+    "reselection": {
+      "enabled": true,
+      "pool": "all p1 candidates eligible for B at r=0.25 except exposure-informed strong Direct",
+      "guards": "original B guards with the RMSE guard replaced by RMSE_V(g) <= 1.02 * RMSE_V(mean_only) (+1e-12); COD guard still vs native",
+      "rank": "original B rank: V log-RMSE, RMS displacement, complexity, stable id",
+      "none_feasible": "native fallback labelled infeasible",
+      "status": "pre-declared sensitivity; original B remains the reported operational selection"
+    },
+    "map_diagnostics": "for selected operational maps: derivative sign over observed C/V/E score range (4001-point grid), count/share of E native scores outside the C range by E price quintile, Spearman rank correlation with native on E, ratio quantiles (1,5,95,99%)"
+  },
+
+  "S4": {
+    "data": "native task-0 predictions and outcomes on M and V; sale dates read by stable key from the canonical extract (date column only, no price)",
+    "residual": "y - s0 (log), native score",
+    "monthly": "calendar month means of residuals over M and V rows",
+    "min_months": 12,
+    "min_sales_per_month": 30,
+    "trend": "equal-month-weight OLS of monthly mean residual on month index (months since 2016-01), M and V months only",
+    "centering": "delta(t) = gamma * (t - tbar_M), tbar_M = sale-weighted mean month index over M rows (preserves the original M mean-shift anchoring)",
+    "conventions": {
+      "primary": "sale-month time-indexed forecast: delta(t_i) at each E sale month (forecasting diagnostic; uses the sale month, so not a fixed-date assessment)",
+      "companion": "fixed date: delta(t0) for all E rows, t0 = month index of the E start date (valuation cutoff)"
+    },
+    "policies": ["mean_only (M mean shift)", "original B selection at r=0.25 (B1core where applicable); if V-infeasible, native fallback and mean_only reported separately"],
+    "schedule": "full monthly delta schedule over the E calendar months (from protocol dates, not E data) sealed before E is opened",
+    "uncertainty": ["OLS standard error of gamma (months as units)", "leave-one-month-out jackknife range of delta at the E median calendar month", "pre-E backtest: trend fit on M only forecasting V monthly means vs flat forecast"],
+    "secondary_V_only_fit": false,
+    "evaluation": "recompute every E metric (rmse, beta, prb, vei, cod, median ratio) and the five B guards for unadjusted and adjusted policies; paired PIN bootstrap (999) adjusted minus unadjusted, descriptive",
+    "external_index": "not used",
+    "limitations": "V reused for selection and trend fit; mixed-vintage features and eligibility flags; outcome-date-restricted retrospective forecasting only; no official time-adjusted ratio study"
+  },
+
+  "stop_conditions": ["any lineage/hash mismatch", "native map or affine reference reproduction failure", "parity gate failure", "E access before seal", "S4 too few valid months or incompatible dates"],
+  "acceptable_outcomes": "scientific infeasibility, unavailable arms and unfavorable comparisons are results, not QC failures; never rerun because a result is unfavorable"
+}
